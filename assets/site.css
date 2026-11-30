@@ -919,3 +919,4 @@ img,svg,video,iframe{max-width:100%}
 .st-t td{padding:12px 16px;border-bottom:1px solid #F3F0FF}.st-t tr:last-child td{border-bottom:0}
 @media (max-width:900px){.st-tool{grid-template-columns:1fr}.st-out{position:static}}
 @media (max-width:600px){.st-row{grid-template-columns:1fr}.st-in,.st-out{padding:18px}.st-big b{font-size:48px}.st-pr{grid-template-columns:1fr auto}.st-pr i{grid-column:1/-1;order:3}}
+.st-brief{margin:-70px 0 110px}.st-brief[hidden]{display:none}
