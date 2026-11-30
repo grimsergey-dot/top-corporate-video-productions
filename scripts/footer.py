@@ -8,7 +8,7 @@ G=[
  ('Ranking',[('/','Top 20 studios of 2026'),('/#also','All qualified studios'),('/scores/','Full scores'),('/industries/','By industry'),('/industries/healthcare-pharma/','Healthcare & Medical'),('/industries/technology-saas/','B2B Tech & SaaS'),('/industries/manufacturing-industrial/','Manufacturing & Industrial'),('/government-video-production-companies/','Government video companies')]),
  ('Video types',[('/video-types/','All video types'),('/video-types/explainer-videos/','Explainer Videos'),('/video-types/brand-films-commercials/','Brand Films & Commercials'),('/video-types/animation-3d/','Animation & 3D'),('/video-types/ai-video/','AI Video Production')]),
  ('Prices & timing',[('/corporate-video-prices/','Corporate video prices'),('/corporate-video-prices/explainer-video-cost/','Explainer video cost'),('/corporate-video-prices/animated-video-production-cost/','Animated video cost'),('/corporate-video-prices/commercial-video-production-cost/','Commercial & brand film cost'),('/corporate-video-prices/government-video-contracts/','Government video contracts'),('/how-long-does-video-production-take/','How long video production takes')]),
- ('Tools',[('/tools/','All tools'),('/video-script-timer/','Video script timer'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','Video production RFP template')]),
+ ('Tools',[('/tools/','All tools'),('/video-script-timer/','Video script timer'),('/video-storyboard-template/','Video storyboard template'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','Video production RFP template')]),
  ('Guides',[('/guides/b2b-video-marketing/','B2B video marketing'),('/guides/saas-video-marketing/','SaaS video marketing'),('/guides/healthcare-video-marketing/','Healthcare video marketing')]),
  ('About',[('/methodology/','Methodology'),('/methodology/#video-analysis','How we analyze videos'),('/feedback/','Suggest a correction'),('/feedback/','Nominate a studio'),('/feedback/','Contact'),('/privacy/','Privacy policy')]),
 ]
@@ -34,7 +34,7 @@ def footer():
      '  <div class="ftr-in2">'+wide+'</div>\n'
      '  <div class="ftr-b"><span>Published by Lava Media, which is ranked #3 under the same criteria as every other studio. No studio paid to be listed.</span><span>Spot a factual error? <a href="/feedback/" style="display:inline;color:#fff;text-decoration:underline">Send us the public source</a> — we correct facts, never scores on request.</span></div>\n</footer>')
 
-TOOLS=[('/video-script-timer/','Video script timer'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','Video production RFP template'),('/tools/','All tools')]
+TOOLS=[('/video-script-timer/','Video script timer'),('/video-storyboard-template/','Video storyboard template'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','Video production RFP template'),('/tools/','All tools')]
 def nav():
     return ('<nav class="nav" aria-label="Main">\n'
      '    <a class="navlink" href="/#shortlist">Top 20</a>\n'
