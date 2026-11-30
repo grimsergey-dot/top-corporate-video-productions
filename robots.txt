@@ -3,4 +3,5 @@ Allow: /
 Disallow: /b/
 Disallow: /my-brief/
 Disallow: /data/
+Disallow: /scripts/
 Sitemap: https://topcorporatevideoproduction.com/sitemap.xml
