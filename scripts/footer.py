@@ -8,7 +8,8 @@ G=[
  ('Ranking',[('/','Top 20 studios of 2026'),('/#also','All qualified studios'),('/scores/','Full scores'),('/industries/','By industry'),('/industries/healthcare-pharma/','Healthcare & Medical'),('/industries/technology-saas/','B2B Tech & SaaS'),('/industries/manufacturing-industrial/','Manufacturing & Industrial'),('/government-video-production-companies/','Government video companies')]),
  ('Video types',[('/video-types/','All video types'),('/video-types/explainer-videos/','Explainer Videos'),('/video-types/brand-films-commercials/','Brand Films & Commercials'),('/video-types/animation-3d/','Animation & 3D'),('/video-types/ai-video/','AI Video Production')]),
  ('Prices & timing',[('/corporate-video-prices/','Corporate video prices'),('/corporate-video-prices/explainer-video-cost/','Explainer video cost'),('/corporate-video-prices/animated-video-production-cost/','Animated video cost'),('/corporate-video-prices/commercial-video-production-cost/','Commercial & brand film cost'),('/corporate-video-prices/government-video-contracts/','Government video contracts'),('/how-long-does-video-production-take/','How long video production takes')]),
- ('Plan your video',[('/video-script-timer/','Video script timer'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','Video production RFP template'),('/guides/healthcare-video-marketing/','Healthcare video marketing'),('/guides/saas-video-marketing/','SaaS video marketing'),('/guides/b2b-video-marketing/','B2B video marketing')]),
+ ('Tools',[('/tools/','All tools'),('/video-script-timer/','Video script timer'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','Video production RFP template')]),
+ ('Guides',[('/guides/b2b-video-marketing/','B2B video marketing'),('/guides/saas-video-marketing/','SaaS video marketing'),('/guides/healthcare-video-marketing/','Healthcare video marketing')]),
  ('About',[('/methodology/','Methodology'),('/methodology/#video-analysis','How we analyze videos'),('/feedback/','Suggest a correction'),('/feedback/','Nominate a studio'),('/feedback/','Contact'),('/privacy/','Privacy policy')]),
 ]
 WIDE=[
@@ -33,6 +34,29 @@ def footer():
      '  <div class="ftr-in2">'+wide+'</div>\n'
      '  <div class="ftr-b"><span>Published by Lava Media, which is ranked #3 under the same criteria as every other studio. No studio paid to be listed.</span><span>Spot a factual error? <a href="/feedback/" style="display:inline;color:#fff;text-decoration:underline">Send us the public source</a> — we correct facts, never scores on request.</span></div>\n</footer>')
 
+TOOLS=[('/video-script-timer/','Video script timer'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','Video production RFP template'),('/tools/','All tools')]
+def nav():
+    return ('<nav class="nav" aria-label="Main">\n'
+     '    <a class="navlink" href="/#shortlist">Top 20</a>\n'
+     '    <div class="dd"><a class="navlink" href="/industries/">Industries ▾</a><div class="dd-menu"><a href="/industries/healthcare-pharma/">Healthcare &amp; Medical</a><a href="/industries/technology-saas/">B2B Tech &amp; SaaS</a><a href="/industries/manufacturing-industrial/">Manufacturing &amp; Industrial</a></div></div>\n'
+     '    <div class="dd"><a class="navlink" href="/video-types/">Video types ▾</a><div class="dd-menu"><a href="/video-types/explainer-videos/">Explainer Videos</a><a href="/video-types/brand-films-commercials/">Brand Films &amp; Commercials</a><a href="/video-types/animation-3d/">Animation &amp; 3D</a><a href="/video-types/ai-video/">AI Video Production</a></div></div>\n'
+     '    <a class="navlink" href="/best-videos/">Best videos</a>\n'
+     '    <a class="navlink" href="/corporate-video-prices/">Prices</a>\n'
+     '    <div class="dd"><a class="navlink" href="/tools/">Tools ▾</a><div class="dd-menu">'+links(TOOLS)+'</div></div>\n'
+     '    <a class="navlink" href="/video-brief-template/">Write a brief</a>\n'
+     '    <a class="btn btn-dark btn-sm" href="/methodology/">Methodology</a>\n  </nav>')
+def mnav():
+    return ('<nav id="mnav" class="mnav" aria-label="Mobile"><div class="mnav-in">\n'
+     '  <a href="/#shortlist">Top 20</a>\n'
+     '  <div class="mgrp">Industries</div><a class="sub" href="/industries/healthcare-pharma/">Healthcare &amp; Medical</a><a class="sub" href="/industries/technology-saas/">B2B Tech &amp; SaaS</a><a class="sub" href="/industries/manufacturing-industrial/">Manufacturing &amp; Industrial</a>\n'
+     '  <div class="mgrp">Video types</div><a class="sub" href="/video-types/explainer-videos/">Explainer Videos</a><a class="sub" href="/video-types/brand-films-commercials/">Brand Films &amp; Commercials</a><a class="sub" href="/video-types/animation-3d/">Animation &amp; 3D</a><a class="sub" href="/video-types/ai-video/">AI Video Production</a>\n'
+     '  <div class="mgrp">Tools</div>'+''.join('<a class="sub" href="%s">%s</a>'%(u,E(t)) for u,t in TOOLS)+'\n'
+     '  <a href="/best-videos/">Best videos of 2026</a>\n'
+     '  <a href="/corporate-video-prices/">Corporate video prices</a>\n'
+     '  <a href="/video-brief-template/">Write a video brief</a>\n'
+     '  <a href="/methodology/">Methodology</a>\n'
+     '  <a href="/feedback/">Feedback</a>\n</div></nav>')
+
 def all_urls():
     out=set(u.split('#')[0] for _,L in G for u,_ in L)
     for _,hu,_,subs in WIDE:
@@ -45,6 +69,10 @@ if __name__=='__main__':
         h=open(f).read(); a=h.find('<footer class="ftr">'); b=h.find('</footer>',a)
         if a<0: continue
         h2=h[:a]+F+h[b+9:]
+        x=h2.find('<nav class="nav" aria-label="Main">')
+        if x>=0: y=h2.find('</nav>',x)+6; h2=h2[:x]+nav()+h2[y:]
+        x=h2.find('<nav id="mnav"')
+        if x>=0: y=h2.find('</nav>',x)+6; h2=h2[:x]+mnav()+h2[y:]
         if h2!=h: open(f,'w').write(h2); n+=1
     sm=open(ROOT+'/sitemap.xml').read()
     paths=set(re.sub(r'^https://topcorporatevideoproduction\.com','',u) for u in re.findall(r'<loc>([^<]+)</loc>',sm))

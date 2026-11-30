@@ -66,10 +66,26 @@
     h+='<div class="st-cta">'+(T?'<a href="'+T.price+'" target="_blank" rel="noopener">What '+esc(plural)+' cost →</a>':'<a href="/corporate-video-prices/" target="_blank" rel="noopener">What corporate videos cost →</a>')+'<a class="btn btn-dark btn-sm" href="#brief-examples" id="st-brief">Get quotes for this video</a></div>';
     out.innerHTML=h;
     if(words>0){var bw=$('st-brief-wrap');if(bw&&bw.hidden){bw.hidden=false;track('script_timer_brief_shown');}}
+    attach(c.n,words?words/p.med*60:0,label);
     var vt=document.querySelector('#st-brief-wrap input[name=vtype]');
     if(vt&&!vt.dataset.touched){if(!vt._st){vt._st=1;vt.addEventListener('input',function(){vt.dataset.touched=1;});}
       vt.value=(T?T.label:'Video')+(words?', about '+mmss(words/p.med*60):(g?', '+mmss(g):''));}
     var key=t+'|'+d+'|'+g+'|'+(words>0);if(key!==last){last=key;track('script_timer',{type:t||'other',deliv:d||'',goal:g,has_words:words>0});}
+  }
+  /* attach the script to the brief (only if the person keeps the box ticked) */
+  var MAXS=6000;
+  function attach(n,sec,label){
+    var f=document.querySelector('#st-brief-wrap form.briefform');if(!f)return;
+    var box=document.getElementById('st-att');
+    if(!box){var foot=f.querySelector('.bf-foot');if(!foot)return;
+      box=document.createElement('label');box.id='st-att';box.className='st-att';
+      box.innerHTML='<input type="checkbox" id="st-att-cb" checked><span>Attach my script (<b id="st-att-n">0</b> words) to this brief. It is sent only when you submit and confirm the brief, and only to the studios you select and the publisher, as described below.</span>';
+      foot.parentNode.insertBefore(box,foot);
+      document.getElementById('st-att-cb').addEventListener('change',function(){render();track('script_timer_attach',{on:this.checked});});}
+    box.hidden=!n;document.getElementById('st-att-n').textContent=n;
+    var on=document.getElementById('st-att-cb').checked&&n>0,t=(tx.value||'').trim();
+    if(on){var cut=t.length>MAXS;f.setAttribute('data-context','SCRIPT ('+n+' words, about '+mmss(sec)+' as a typical '+label+'):\n'+(cut?t.slice(0,MAXS)+'\n[Script shortened here. The full script has '+n+' words; ask the client for it.]':t));}
+    else f.removeAttribute('data-context');
   }
   var tm;[tx,wn].forEach(function(e){e.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(render,150);});});
   [ty,dv,gl].forEach(function(e){e.addEventListener('change',render);});
