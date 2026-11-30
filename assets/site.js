@@ -80,13 +80,13 @@
       ppAttach(src,title,extra);}
     /* ---------- video passport (AI analysis data, lazy-loaded) ---------- */
     var PPp=null;
-    function ppLoad(){if(!PPp)PPp=fetch('/assets/passport.json?v=1796110000').then(function(r){return r.json();}).catch(function(){return null;});return PPp;}
+    function ppLoad(){if(!PPp)PPp=fetch('/assets/passport.json?v=1796130000').then(function(r){return r.json();}).catch(function(){return null;});return PPp;}
     function ppEsc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
     function ppId(src){var m=/(?:embed\/|watch\?v=|youtu\.be\/)([\w-]{11})/.exec(src||'');return m&&m[1];}
     var PPC={h:'#FFC94D',p:'#CFC4FF',s:'#5B3BEB',f:'#2B1078',b:'#8B74F5',B:'#3F80FD',w:'#14A38B',u:'#E0457B',i:'#9FC2FF',r:'#1C0A45',t:'#FF8139',m:'#B9A9FF',e:'#7FD6C5',j:'#FFB4C8',d:'#6B5C99'};
     function ppRows(L){return L.map(function(x){var v=x[1];return '<div class="pp-row"><div class="pp-k">'+ppEsc(x[0])+'</div>'+(Array.isArray(v)?'<div class="pp-chips">'+v.map(function(c){return '<span class="pp-chip">'+ppEsc(c)+'</span>';}).join('')+'</div>':'<div class="pp-v">'+ppEsc(v)+'</div>')+'</div>';}).join('');}
     function ppHtml(p,M){
-      var T=[['g','At a glance'],['s',p.t.an?'How it\u2019s made':'How it\u2019s shot'],['t','How it\u2019s told']].filter(function(x){return p.t[x[0]]&&p.t[x[0]].length;}),on=T.some(function(x){return x[0]==='s';})?'s':(T[0]||[''])[0];
+      var T=[['g','At a glance'],['s',p.t.an?'How it\u2019s made':(p.t.ai?'How it\u2019s made':'How it\u2019s shot')],['t','How it\u2019s told']].filter(function(x){return p.t[x[0]]&&p.t[x[0]].length;}),on=T.some(function(x){return x[0]==='s';})?'s':(T[0]||[''])[0];
       var h='<section class="pp" aria-label="Video passport"><div class="pp-head"><h4 class="pp-h">Video passport</h4><div class="pp-tabs" role="tablist">'+
         T.map(function(x){return '<button type="button" role="tab" class="pp-tab'+(x[0]===on?' on':'')+'" aria-selected="'+(x[0]===on)+'" data-pp="'+x[0]+'">'+x[1]+'</button>';}).join('')+'</div></div>';
       h+='<div class="pp-facts">'+p.f.map(function(x){return '<div class="pp-fact"><div class="pp-k">'+ppEsc(x[0])+'</div><b>'+ppEsc(x[1])+'</b></div>';}).join('')+'</div>';
