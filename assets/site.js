@@ -76,7 +76,39 @@
       frame.innerHTML=src?'<iframe src="'+src+'" title="'+(title||'Showreel')+'" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>':'';frame.hidden=!src;
       var old=modal.querySelector('.vinfo');if(old)old.remove();
       if(extra){modal.appendChild(extra);modal.classList.add('has-info');}else modal.classList.remove('has-info');
-      modal.hidden=false;document.body.style.overflow='hidden';requestAnimationFrame(function(){modal.classList.add('show');});}
+      modal.hidden=false;document.body.style.overflow='hidden';requestAnimationFrame(function(){modal.classList.add('show');});
+      ppAttach(src,title,extra);}
+    /* ---------- video passport (AI analysis data, lazy-loaded) ---------- */
+    var PPp=null;
+    function ppLoad(){if(!PPp)PPp=fetch('/assets/passport.json?v=1796110000').then(function(r){return r.json();}).catch(function(){return null;});return PPp;}
+    function ppEsc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+    function ppId(src){var m=/(?:embed\/|watch\?v=|youtu\.be\/)([\w-]{11})/.exec(src||'');return m&&m[1];}
+    var PPC={h:'#FFC94D',p:'#CFC4FF',s:'#5B3BEB',f:'#2B1078',b:'#8B74F5',B:'#3F80FD',w:'#14A38B',u:'#E0457B',i:'#9FC2FF',r:'#1C0A45',t:'#FF8139',m:'#B9A9FF',e:'#7FD6C5',j:'#FFB4C8',d:'#6B5C99'};
+    function ppRows(L){return L.map(function(x){var v=x[1];return '<div class="pp-row"><div class="pp-k">'+ppEsc(x[0])+'</div>'+(Array.isArray(v)?'<div class="pp-chips">'+v.map(function(c){return '<span class="pp-chip">'+ppEsc(c)+'</span>';}).join('')+'</div>':'<div class="pp-v">'+ppEsc(v)+'</div>')+'</div>';}).join('');}
+    function ppHtml(p,M){
+      var T=[['g','At a glance'],['s',p.t.an?'How it\u2019s made':'How it\u2019s shot'],['t','How it\u2019s told']].filter(function(x){return p.t[x[0]]&&p.t[x[0]].length;}),on=T.some(function(x){return x[0]==='s';})?'s':(T[0]||[''])[0];
+      var h='<section class="pp" aria-label="Video passport"><div class="pp-head"><h4 class="pp-h">Video passport</h4><div class="pp-tabs" role="tablist">'+
+        T.map(function(x){return '<button type="button" role="tab" class="pp-tab'+(x[0]===on?' on':'')+'" aria-selected="'+(x[0]===on)+'" data-pp="'+x[0]+'">'+x[1]+'</button>';}).join('')+'</div></div>';
+      h+='<div class="pp-facts">'+p.f.map(function(x){return '<div class="pp-fact"><div class="pp-k">'+ppEsc(x[0])+'</div><b>'+ppEsc(x[1])+'</b></div>';}).join('')+'</div>';
+      T.forEach(function(x){h+='<div class="pp-panel" role="tabpanel" data-pp="'+x[0]+'"'+(x[0]===on?'':' hidden')+'>'+ppRows(p.t[x[0]])+'</div>';});
+      if(p.b&&p.b.length&&p.l){var seg='',seen={},leg='';p.b.forEach(function(b,i){var st=b[0],en=i+1<p.b.length?p.b[i+1][0]:p.l,w=Math.max(en-st,1),lab=M.bt[b[1]],c=PPC[b[1]]||'#E3DBFF';
+          var mm=Math.floor(st/60)+':'+('0'+st%60).slice(-2);
+          seg+='<span class="pp-seg" style="flex:'+w+' 1 0;background:'+(lab?c:'#E3DBFF')+'"'+(lab?' title="'+mm+' '+ppEsc(lab)+'"':'')+'></span>';
+          if(lab&&!seen[b[1]]){seen[b[1]]=1;leg+='<span><i style="background:'+c+'"></i>'+ppEsc(lab)+' '+mm+'</span>';}});
+        h+='<div class="pp-beats"><div class="pp-ribbon">'+seg+'</div><div class="pp-legend"><b>Story beats</b>'+leg+'</div></div>';}
+      var sim=(p.sl||[]).map(function(i){var s=M.sl[i];return s?'<a class="pp-sim" href="'+s[0]+'" target="_blank" rel="noopener">'+ppEsc(s[1])+'</a>':'';}).join('');
+      if(p.c||sim)h+='<div class="pp-foot">'+(p.c?'<div class="pp-cmp">'+p.c+'</div>':'<div></div>')+(sim?'<div class="pp-sims"><span>Find similar:</span>'+sim+'</div>':'')+'</div>';
+      return h+'<p class="pp-note">Passport data comes from TCVP\u2019s AI analysis of the published video. <a href="/methodology/#video-analysis" target="_blank" rel="noopener">How we analyze videos</a></p></section>';}
+    function ppAttach(src,title,extra){var id=ppId(src);if(!id)return;
+      ppLoad().then(function(D){if(!D||!D.v[id]||modal.hidden)return;var fr=frame.querySelector('iframe');if(!fr||ppId(fr.getAttribute('src'))!==id)return;
+        var host=extra&&extra.parentNode===modal?extra:null;
+        if(!host){if(modal.querySelector('.vinfo'))return;host=document.createElement('div');host.className='vinfo vinfo-pp';host.innerHTML='<div class="vi-title">'+ppEsc(title||'')+'</div>';modal.appendChild(host);modal.classList.add('has-info');}
+        var wrap=document.createElement('div');wrap.innerHTML=ppHtml(D.v[id],D.m);var sec=wrap.firstChild;
+        var before=host.querySelector('.vi-note,.vi-brief');if(before)host.insertBefore(sec,before);else host.appendChild(sec);
+        sec.addEventListener('click',function(e){var b=e.target.closest('.pp-tab');if(!b)return;var k=b.getAttribute('data-pp');
+          sec.querySelectorAll('.pp-tab').forEach(function(x){var o=x===b;x.classList.toggle('on',o);x.setAttribute('aria-selected',o);});
+          sec.querySelectorAll('.pp-panel').forEach(function(x){x.hidden=x.getAttribute('data-pp')!==k;});track('passport_tab',{tab:k});});
+        track('passport_view',{id:id});});}
     function close(){modal.classList.remove('show');setTimeout(function(){modal.hidden=true;frame.innerHTML='';var o=modal.querySelector('.vinfo');if(o)o.remove();document.body.style.overflow='';},300);}
     window.tcvpModal={open:open,close:close};
     document.addEventListener('click',function(e){var el=e.target.closest('[data-video]');if(!el)return;
