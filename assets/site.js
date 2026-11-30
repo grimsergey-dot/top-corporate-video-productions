@@ -45,13 +45,19 @@
     var mx=-100,my=-100,cx=-100,cy=-100;
     addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;cur.classList.add('on');},{passive:true});
     document.addEventListener('mouseleave',function(){cur.classList.remove('on');});
-    addEventListener('mousedown',function(){cur.classList.add('is-down');});addEventListener('mouseup',function(){cur.classList.remove('is-down');});
+    var upT;function up(){clearTimeout(upT);cur.classList.remove('is-down');setTimeout(function(){lastT=undefined;state(document.elementFromPoint(mx,my));},60);}
+    addEventListener('mousedown',function(){cur.classList.add('is-down');clearTimeout(upT);upT=setTimeout(up,350);});
+    ['mouseup','pointerup','pointercancel','dragend','drop','click','contextmenu','blur'].forEach(function(ev){addEventListener(ev,up,true);});
+    addEventListener('blur',function(){cur.classList.remove('on','is-play','is-link');});
+    document.addEventListener('visibilitychange',function(){up();cur.classList.remove('is-play','is-link');});
     (function loop(){var nx=lerp(cx,mx,0.22),ny=lerp(cy,my,0.22);if(Math.abs(nx-cx)>.05||Math.abs(ny-cy)>.05){cx=nx;cy=ny;cur.style.transform='translate3d('+cx+'px,'+cy+'px,0)';}requestAnimationFrame(loop);})();
-    document.addEventListener('mouseover',function(e){
-      var t=e.target.closest('[data-cursor],a,button');
+    var lastT=null,qT=0;function state(target){
+      if(target&&target.tagName==='IFRAME'){cur.classList.remove('on','is-play','is-link');return;}
+      var t=target&&target.closest?target.closest('[data-cursor],a,button'):null;if(t===lastT)return;lastT=t;
       cur.classList.toggle('is-play',!!(t&&t.getAttribute('data-cursor')==='play'));
-      cur.classList.toggle('is-link',!!(t&&!t.hasAttribute('data-cursor')));
-    });
+      cur.classList.toggle('is-link',!!(t&&!t.hasAttribute('data-cursor')));}
+    document.addEventListener('mouseover',function(e){state(e.target);});
+    addEventListener('mousemove',function(e){if(qT)return;qT=requestAnimationFrame(function(){qT=0;state(document.elementFromPoint(mx,my));});},{passive:true});
   }
 
   /* ---------- hero fallback tilt (if no WebGL) ---------- */
