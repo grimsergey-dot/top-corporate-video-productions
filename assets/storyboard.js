@@ -57,6 +57,63 @@
     var rows={},order=[];U.forEach(function(u,i){var g=seq[idx[i]];if(!rows[g]){rows[g]=newRow(g);order.push(g);}var r=rows[g];
       u.forEach(function(c){if(c.k==='screen'){r.typo=(r.typo?r.typo+' ':'')+c.t;r.gfx.typo=true;}else if(c.k==='cam'){r.cam=(r.cam?r.cam+' ':'')+c.t;}else{r.vo=(r.vo?r.vo+' ':'')+c.t;}c.used=r.id;});});
     S.rows=order.map(function(g){return rows[g];});}
+  /* ---------- smart split (AI) ---------- */
+  var AI_API='https://tcvp-ai.lava-media-usa.workers.dev/split',FOOT=['Wide','Medium','Close-up','Detail'],aiBusy=false;
+  /* cinematography rules applied on top of the model's suggestions */
+  function cine(rows){var dr=0,prev=null;
+    rows.forEach(function(r,i){var talk=!!r.cam&&!r.vo;
+      if(r.move==='drone'&&r.shot!=='Drone / aerial')r.shot='Drone / aerial';
+      if(r.shot==='Drone / aerial'){r.move='drone';if(++dr>2){r.shot='Wide';r.move='gimbal';}}
+      if(r.shot==='Screen / UI'||r.shot==='Animated scene')r.move='';
+      if(talk){if(r.shot!=='Medium'&&r.shot!=='Close-up')r.shot='Medium';if(r.who==='interviews'&&r.move!=='slider')r.move='locked';}
+      if(prev&&FOOT.indexOf(r.shot)>=0&&r.shot===prev.shot)r.shot=r.shot==='Medium'?'Close-up':r.shot==='Detail'?'Close-up':'Medium';
+      if(i===0&&talk){r.shot='Close-up';r.move='slider';}
+      prev=r;});
+    return rows;}
+  function fromFrames(F){var ch=S.chips,rows=[];ch.forEach(function(c){c.used='';});
+    F.forEach(function(f,i){var end=i+1<F.length?F[i+1].s:ch.length,r=newRow(f.part);r.shot=SHOT.indexOf(f.shot)>0?f.shot:'';r.move=MOVE.some(function(m){return m[0]===f.move;})?f.move:'';
+      var v=String(f.visual||'').replace(/\[[^\]]*\]/g,'').replace(/\s+/g,' ').trim();if(v)r.notes='We see: '+v;
+      for(var k=f.s;k<end;k++){var c=ch[k];if(!c)continue;if(c.k==='screen'){r.typo=(r.typo?r.typo+' ':'')+c.t;r.gfx.typo=true;}else if(c.k==='cam'){r.cam=(r.cam?r.cam+' ':'')+c.t;}else{r.vo=(r.vo?r.vo+' ':'')+c.t;}c.used=r.id;}
+      if(r.shot==='Screen / UI')r.gfx.ui=true;
+      if(r.vo||r.cam||r.typo)rows.push(r);});
+    return rows;}
+  function aiSplit(){if(aiBusy)return;var txt=$('sb-script').value.trim(),b=$('sb-ai'),lab=b.textContent;
+    if(!txt){flash('Paste a script first.');$('sb-script').focus();return;}
+    var has=S.rows.some(function(r){return r.vo||r.cam||r.notes||r.img;});if(has&&!confirm('Start over? Your current frames will be replaced.'))return;
+    S.script=txt;S.chips=chipsFrom(txt);sel={};
+    if(S.chips.length<2||S.chips.length>140||txt.length>9000){start(false);flash(S.chips.length<2?'The script is too short for a smart split: the standard split is used.':'Smart split works with scripts up to about 9,000 characters: the standard split is used.');return;}
+    var total=S.chips.reduce(function(a,c){return a+chipTime(c);},0),body={type:(T()&&T().label)||S.type,parts:seqParts().filter(function(p){return p!=='other';}),
+      lines:S.chips.map(function(c){return {t:c.t,k:c.k==='speech'?'':c.k};}),frames:Math.max(4,Math.min(30,Math.round(total/6)))};
+    aiBusy=true;b.disabled=true;b.textContent='Reading your script…';$('sb-msg').textContent='Smart split usually takes 10–20 seconds.';
+    var ac=window.AbortController?new AbortController():null,to=setTimeout(function(){ac&&ac.abort();},45000);
+    fetch(AI_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:ac&&ac.signal}).then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.ok||!j.frames)throw new Error((j&&j.error)||'bad');var rows=fromFrames(j.frames);if(!rows.length)throw new Error('bad');
+      S.rows=cine(rows);renderRows();syncBrief();$('sb-work').scrollIntoView({behavior:'smooth',block:'start'});
+      flash('Split by meaning into '+rows.length+' frames with suggested shots and camera moves. Check them and adjust anything that does not fit.');track('storyboard_ai',{frames:rows.length,type:S.type});
+    }).catch(function(e){var m=e&&e.message;distribute();renderRows();syncBrief();
+      flash(m==='limit'?'You have used today’s smart splits on this connection. The standard split is used instead.':m==='slow_down'?'One moment between smart splits, please. The standard split is used for now.':'Smart split is not available right now, so the standard split is used. Try again in a minute.');track('storyboard_ai_fail',{error:m||'net'});
+    }).then(function(){clearTimeout(to);aiBusy=false;b.disabled=false;b.textContent=lab;});}
+  /* ---------- shoot kit ---------- */
+  function kit(){var L=[],at=function(f){var a=[];S.rows.forEach(function(r,i){if(f(r))a.push(i+1);});return a;},add=function(t,a){if(a.length)L.push([t,a]);};
+    add('Tripod with a fluid head',at(function(r){return r.move==='locked';}));
+    add('Slider or short dolly track for slow pushes and slides',at(function(r){return r.move==='slider';}));
+    add('3-axis gimbal for follow and walk-and-talk shots',at(function(r){return r.move==='gimbal';}));
+    add('Shoulder rig for handheld shots',at(function(r){return r.move==='handheld';}));
+    add('Drone with a licensed pilot (FAA Part 107 in the US); check airspace and location permits',at(function(r){return r.move==='drone'||r.shot==='Drone / aerial';}));
+    add('Wide-angle lens (16–35 mm) for establishing shots',at(function(r){return r.shot==='Wide';}));
+    add('Standard zoom (24–70 mm) for medium shots',at(function(r){return r.shot==='Medium';}));
+    add('Portrait lens (85 mm or 70–200 mm) for close-ups with a soft background',at(function(r){return r.shot==='Close-up';}));
+    add('Macro lens (90–100 mm) for product and hand details',at(function(r){return r.shot==='Detail';}));
+    var iv=at(function(r){return r.cam&&r.who==='interviews';});
+    add('Interview kit: key, fill and back light, lavalier and boom mic'+(iv.length>=3?', and a second camera on a tighter angle so the interview cuts without jumps':''),iv);
+    add('Presenter kit: teleprompter, lavalier mic, soft key light',at(function(r){return r.cam&&r.who==='on-camera presenter';}));
+    add('Dialogue kit: boom operator and a lavalier per actor',at(function(r){return r.cam&&r.who==='actors/dialogue';}));
+    add('Screen recordings at 4K, 60 fps: no camera needed',at(function(r){return r.shot==='Screen / UI';}));
+    add('Motion design in post: no shoot needed for these frames',at(function(r){return r.shot==='Animated scene'||r.gfx.chart||r.gfx.map||r.gfx.cg3d;}));
+    return L;}
+  function fr(a){return (a.length>1?'Frames ':'Frame ')+a.join(', ');}
+  function renderKit(){var el=$('sb-kit');if(!el)return;var L=kit();
+    el.innerHTML=L.length?'<div class="sb-k">Shoot kit</div><p class="sb-muted">What the crew needs for the shots and moves in your frames.</p><ul>'+L.map(function(x){return '<li><b>'+esc(x[0])+'</b><em>'+fr(x[1])+'</em></li>';}).join('')+'</ul>':'';}
   function sents(t){return (String(t||'').match(/[^.!?…]+[.!?…]+["”’')\]]*|[^.!?…]+$/g)||[]).map(function(x){return x.trim();}).filter(Boolean);}
   function moveLine(r,dir){var i=S.rows.indexOf(r),o=S.rows[i+(dir<0?-1:1)];if(!o)return;var f=r.vo?'vo':(r.cam?'cam':'');if(!f)return;var a=sents(r[f]);if(!a.length)return;
     if(dir<0){var x=a.shift();o[f]=(o[f]?o[f]+' ':'')+x;}else{var y=a.pop();o[f]=y+(o[f]?' '+o[f]:'');}r[f]=a.join(' ');renderRows();}
@@ -95,7 +152,7 @@
       el.querySelector('[data-warn]').textContent=w;
       parts[r.part]=(parts[r.part]||0)+x.d;acc+=x.d;
       if(r.part==='hook'&&!firstNonHook)hookEnd=acc;else if(r.part!=='hook')firstNonHook=true;});
-    summary(acc,parts,hookEnd);save();}
+    summary(acc,parts,hookEnd);renderKit();save();}
   function rank(dec,v){var i=0;while(i<dec.length&&v>dec[i])i++;return i*10;}
   function summary(total,parts,hookEnd){var t=T(),h='',warn=[];
     if(!S.rows.length){$('sb-sum').innerHTML='';return;}
@@ -141,12 +198,13 @@
     if(r.shot||r.move)s+=' | '+[r.shot,(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1]].filter(Boolean).join(', ');
     var g=GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];});if(g.length)s+=' | GFX: '+g.join(', ');
     if(r.vo)s+='\n  VO: '+r.vo;if(r.cam)s+='\n  ON CAMERA: '+r.cam;if(r.typo)s+='\n  ON SCREEN: '+r.typo;if(r.notes)s+='\n  NOTES: '+r.notes;
-    r.refs.forEach(function(x){s+='\n  REF: '+x.l+' https://www.youtube.com/watch?v='+x.id+'&t='+x.s+'s';});return s;}).join('\n');}
+    r.refs.forEach(function(x){s+='\n  REF: '+x.l+' https://www.youtube.com/watch?v='+x.id+'&t='+x.s+'s';});return s;}).join('\n')+kit().map(function(x,i){return (i?'':'\nSHOOT KIT')+'\n  '+x[0]+' ('+fr(x[1]).toLowerCase()+')';}).join('');}
   function printView(){var acc=0,t=T(),look=[S.grade&&D.ex[S.grade]&&D.ex[S.grade].l,S.light&&D.ex[S.light]&&D.ex[S.light].l,S.anim&&D.ex[S.anim]&&D.ex[S.anim].l].filter(Boolean);
     var h='<h1>'+esc(($('sb-title').value||'Video storyboard'))+'</h1><p>'+esc((t?t.label:'Video')+' · '+S.rows.length+' frames'+(look.length?' · Look: '+look.join(', '):''))+'</p>'+((S.lookRefs||[]).length?'<p>References: '+S.lookRefs.map(function(x){return esc(x.l+': '+x.t+' youtube.com/watch?v='+x.id+'&t='+x.s+'s');}).join(' · ')+'</p>':'')+'<div class="sbp-g">';
     S.rows.forEach(function(r,i){var x=dur(r);h+='<div class="sbp-f"><div class="sbp-im" style="aspect-ratio:'+S.aspect.replace(':','/')+'">'+(r.img?'<img src="'+r.img+'" alt="">':'')+'</div><b>'+(i+1)+' · '+mmss(acc)+'–'+mmss(acc+x.d)+' · '+esc(r.name||PLAB[r.part])+'</b>'+
       ((r.shot||r.move)?'<p><i>'+esc([r.shot,(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1]].filter(Boolean).join(', '))+'</i></p>':'')+
       (r.vo?'<p><u>VO</u> '+esc(r.vo)+'</p>':'')+(r.cam?'<p><u>On camera</u> '+esc(r.cam)+'</p>':'')+(r.typo?'<p><u>On screen</u> '+esc(r.typo)+'</p>':'')+(r.notes?'<p><u>Notes</u> '+esc(r.notes)+'</p>':'')+'</div>';acc+=x.d;});
+    var K=kit();if(K.length)h+='</div><h2>Shoot kit</h2><ul class="sbp-kit">'+K.map(function(x){return '<li>'+esc(x[0])+' ('+fr(x[1]).toLowerCase()+')</li>';}).join('')+'</ul><div>';
     return h+'</div><p class="sbp-ft">Made with the free video storyboard template at topcorporatevideoproduction.com</p>';}
   function copyTable(){var acc=0,rows=[['#','Time','Part','Shot','Camera','Voiceover','On camera','On screen','Graphics','Notes']];
     S.rows.forEach(function(r,i){var x=dur(r);rows.push([i+1,mmss(acc)+'-'+mmss(acc+x.d),r.name||PLAB[r.part],r.shot,(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1],r.vo,r.cam,r.typo,GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];}).join(', '),r.notes]);acc+=x.d;});
@@ -178,6 +236,7 @@
     renderRows();syncBrief();
     $('sb-lines').addEventListener('click',function(){var w=$('sb-work');w.classList.toggle('nolines');this.textContent=w.classList.contains('nolines')?'Show script lines':'Hide script lines';});
     $('sb-go').addEventListener('click',function(){var has=S.rows.some(function(r){return r.vo||r.cam||r.notes||r.img;});if(has&&!confirm('Start over? Your current frames will be replaced.'))return;S.script=$('sb-script').value;start(false);track('storyboard_start',{type:S.type,script:!!S.script});});
+    $('sb-ai').addEventListener('click',function(){aiSplit();track('storyboard_ai_click',{type:S.type});});
     $('sb-type').addEventListener('change',function(){S.type=this.value;update();});
     ['grade','light','anim'].forEach(function(k){$('sb-'+k).addEventListener('change',function(){S[k]=this.value;save();});$('sb-'+k+'-ex').addEventListener('click',function(e){e.preventDefault();var v=$('sb-'+k).value||(D.tech.find(function(x){return x[2]===k&&D.ex[x[0]]&&D.ex[x[0]].v.length;})||[])[0];if(v)examples(v,null,k);});});
     $('sb-addrow').addEventListener('click',function(){S.rows.push(newRow('other'));renderRows();});
