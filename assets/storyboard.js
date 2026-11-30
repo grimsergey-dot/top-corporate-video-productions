@@ -79,7 +79,7 @@
     return rows;}
   function aiSplit(){if(aiBusy)return;var txt=$('sb-script').value.trim(),b=$('sb-ai'),lab=b.textContent;
     var has=S.rows.some(function(r){return r.vo||r.cam||r.notes||r.img;});if(has&&!confirm('Start over? Your current frames will be replaced.'))return;
-    if(!txt){S.script='';start(false);flash('Empty blocks are ready. Paste a script and press Smart split to fill them.');track('storyboard_start',{type:S.type,script:false});return;}
+    if(!txt){S.script='';start(false);maybeTour();flash('Empty blocks are ready. Paste a script and press Smart split to fill them.');track('storyboard_start',{type:S.type,script:false});return;}
     S.script=txt;S.chips=chipsFrom(txt);sel={};
     if(S.chips.length<2||S.chips.length>140||txt.length>9000){start(false);flash(S.chips.length<2?'The script is too short for a smart split: the standard split is used.':'Smart split works with scripts up to about 9,000 characters: the standard split is used.');return;}
     var total=S.chips.reduce(function(a,c){return a+chipTime(c);},0),body={type:(T()&&T().label)||S.type,parts:seqParts().filter(function(p){return p!=='other';}),
@@ -88,9 +88,9 @@
     var ac=window.AbortController?new AbortController():null,to=setTimeout(function(){ac&&ac.abort();},45000);
     fetch(AI_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:ac&&ac.signal}).then(function(r){return r.json();}).then(function(j){
       if(!j||!j.ok||!j.frames)throw new Error((j&&j.error)||'bad');var rows=fromFrames(j.frames);if(!rows.length)throw new Error('bad');
-      S.rows=cine(rows);renderRows();syncBrief();$('sb-work').scrollIntoView({behavior:'smooth',block:'start'});
+      S.rows=cine(rows);renderRows();syncBrief();$('sb-work').scrollIntoView({behavior:'smooth',block:'start'});maybeTour();
       flash('Split by meaning into '+rows.length+' frames with suggested shots and camera moves. Check them and adjust anything that does not fit.');track('storyboard_ai',{frames:rows.length,type:S.type});
-    }).catch(function(e){var m=e&&e.message;distribute();renderRows();syncBrief();
+    }).catch(function(e){var m=e&&e.message;distribute();renderRows();syncBrief();maybeTour();
       flash(m==='limit'?'You have used today’s smart splits on this connection. The standard split is used instead.':m==='slow_down'?'One moment between smart splits, please. The standard split is used for now.':'Smart split is not available right now, so the standard split is used. Try again in a minute.');track('storyboard_ai_fail',{error:m||'net'});
     }).then(function(){clearTimeout(to);aiBusy=false;b.disabled=false;b.textContent=lab;});}
   /* ---------- shoot kit ---------- */
@@ -191,6 +191,39 @@
     $('sb-exn').textContent=E.n+' videos in our analysis use this'+(v.some(function(x){return x[3]===t;})&&T()?'; '+T().pl+' first':'')+'. Each plays from where the video gets going.';
     $('sb-exg').innerHTML=v.slice(0,9).map(function(x){return '<div class="sb-exc"><button type="button" class="sb-play" data-play="'+x[0]+'" data-s="'+x[4]+'" data-t="'+esc(x[1])+'"><img src="https://i.ytimg.com/vi/'+x[0]+'/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span>▶ from '+mmss(x[4])+'</span></button><b>'+esc(x[1])+'</b><em>'+esc(x[2])+'</em>'+'<button type="button" class="sb-useref" data-ref="'+x[0]+'" data-s="'+x[4]+'" data-t="'+esc(x[1])+'">'+(rowId?'Add to this frame':'Add to storyboard')+'</button></div>';}).join('');
     $('sb-ex').hidden=false;track('storyboard_examples',{tech:key});}
+  function addRef(id,s,t){if(!exFor||!D.ex[exFor.key])return false;var ref={id:id,s:s,t:String(t||'').slice(0,60),l:D.ex[exFor.key].l};
+    if(exFor.row){var r=S.rows.find(function(x){return x.id===exFor.row;});if(!r)return false;if(!r.refs.some(function(x){return x.id===id&&x.s===s;}))r.refs.push(ref);renderRows();}
+    else{S.lookRefs=S.lookRefs||[];if(!S.lookRefs.some(function(x){return x.id===id&&x.s===s;}))S.lookRefs.push(ref);if(exFor.look){$('sb-'+exFor.look).value=exFor.key;S[exFor.look]=exFor.key;}renderLook();save();}
+    var g=$('sb-exg').querySelector('[data-ref="'+id+'"][data-s="'+s+'"]');if(g){g.textContent='Added ✓';g.disabled=true;}
+    track('storyboard_add_ref',{tech:exFor.key,level:exFor.row?'frame':'look'});return true;}
+  /* example video: player with "Add to this frame" and "Back to examples" */
+  function playEx(id,s,t){var target=exFor&&exFor.row?'frame '+rowNo(exFor.row):'storyboard',box=document.createElement('div');box.className='vinfo sb-vbar';
+    box.innerHTML='<div class="vi-title">'+esc(t)+'</div><div class="sb-vact"><button type="button" class="btn btn-dark btn-sm" data-vadd>Add to '+esc(target)+'</button><button type="button" class="btn btn-ghost btn-sm" data-vback>← Back to examples</button><span class="sb-muted">'+esc(exFor&&D.ex[exFor.key]?D.ex[exFor.key].l+' · ':'')+'plays from '+mmss(s)+'</span></div>';
+    box.addEventListener('click',function(e){var b=e.target.closest('[data-vadd]');
+      if(b){if(addRef(id,s,t)){b.textContent='Added to '+target+' ✓';b.disabled=true;}return;}
+      if(e.target.closest('[data-vback]')){tcvpModal.close();setTimeout(function(){$('sb-ex').hidden=false;},320);track('storyboard_example_back');}});
+    tcvpModal.open('https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&start='+s,t,box);track('storyboard_example_play',{tech:exFor&&exFor.key});}
+  /* one-time tour */
+  var TOUR=[[function(){return document.querySelector('#sb-rows .sb-rh');},'Your frames','Each frame is one picture in the video. Here you see its part of the story and when it plays. Rename it, move a line to the previous or next frame (⤒ ⤓), split it (✂) or add a new one (+).'],
+    [function(){var x=document.querySelector('#sb-rows [data-f=vo]');return x&&x.closest('.sb-col');},'Voiceover and on camera','Your script lines land here. Voiceover is heard over the pictures. On camera is said by someone we see: an interview, a CEO or a presenter.'],
+    [function(){var x=document.querySelector('#sb-rows [data-f=shot]');return x&&x.closest('.sb-col');},'Shot and camera move','Shot is how close the camera is: Wide shows the place, Medium the person, Close-up the face, Detail the hands or the product. Below it is how the camera moves: tripod, slider, handheld, gimbal or drone. Smart split suggested both; change them freely.'],
+    [function(){return document.querySelector('#sb-rows .sb-gfx');},'Graphics','What is added in editing: text on screen, infographics, maps, app screens, split screen or 3D.'],
+    [function(){return document.querySelector('#sb-rows [data-exg]');},'Examples','Every shot, move and graphic has real corporate videos that start right where the technique shows. Like one? Press “Add to this frame” in the list or under the video, and the crew gets it as a reference.'],
+    [function(){var x=document.querySelector('#sb-rows [data-f=notes]');return x&&x.closest('.sb-col');},'Notes','What we see in the frame, the location and props. Smart split writes a first idea here; examples you add appear below it.'],
+    [function(){var k=$('sb-kit');return k&&k.innerHTML?k:document.querySelector('.sb-tools');},'Kit and export','Below the frames: the equipment your shots need, then PDF, Google Docs or Sheets. You can also attach the storyboard to a brief for studios.']],tour=null;
+  function tourEnd(){if(!tour)return;tour.el.remove();document.querySelectorAll('.sb-tour-hl').forEach(function(x){x.classList.remove('sb-tour-hl');});tour=null;}
+  function tourPlace(){if(!tour)return;var t=document.querySelector('.sb-tour-hl');if(!t)return;var r=t.getBoundingClientRect(),w=Math.min(340,innerWidth-24),x=Math.min(Math.max(12,r.left),innerWidth-w-12),h=tour.el.offsetHeight,below=r.bottom+14+h<innerHeight||r.top-14-h<0;
+    tour.el.style.width=w+'px';tour.el.style.left=(x+scrollX)+'px';tour.el.style.top=((below?r.bottom+14:r.top-14-h)+scrollY)+'px';}
+  function tourShow(){var st=TOUR[tour.i],t=st[0]();if(!t){if(tour.i<TOUR.length-1){tour.i++;return tourShow();}return tourEnd();}
+    document.querySelectorAll('.sb-tour-hl').forEach(function(x){x.classList.remove('sb-tour-hl');});t.classList.add('sb-tour-hl');
+    var last=tour.i===TOUR.length-1;tour.el.innerHTML='<div class="sb-tk">'+(tour.i+1)+' / '+TOUR.length+'</div><b>'+st[1]+'</b><p>'+st[2]+'</p><div class="sb-tb"><button type="button" class="sb-clear" data-tskip>Skip</button><span class="sb-sp"></span>'+(tour.i?'<button type="button" class="btn btn-ghost btn-sm" data-tprev>Back</button>':'')+'<button type="button" class="btn btn-dark btn-sm" data-tnext>'+(last?'Got it':'Next')+'</button></div>';
+    t.scrollIntoView({block:'center',behavior:'smooth'});tourPlace();setTimeout(tourPlace,450);try{tour.el.querySelector('[data-tnext]').focus({preventScroll:true});}catch(_){}}
+  function tourStart(){if(!S.rows.length)return;tourEnd();tour={i:0,el:document.createElement('div')};tour.el.className='sb-tour';tour.el.setAttribute('role','dialog');tour.el.setAttribute('aria-label','How to use the storyboard');document.body.appendChild(tour.el);
+    tour.el.addEventListener('click',function(e){if(e.target.closest('[data-tskip]')){track('storyboard_tour_skip',{step:tour.i+1});tourEnd();return;}
+      if(e.target.closest('[data-tprev]')){tour.i--;tourShow();return;}if(e.target.closest('[data-tnext]')){if(tour.i>=TOUR.length-1){track('storyboard_tour_done');tourEnd();return;}tour.i++;tourShow();}});
+    try{localStorage.setItem('tcvp_sb_tour','1');}catch(_){}tourShow();track('storyboard_tour_start');}
+  function maybeTour(){var seen=false;try{seen=!!localStorage.getItem('tcvp_sb_tour');}catch(_){}if(!seen)setTimeout(tourStart,900);}
+  addEventListener('resize',function(){tourPlace();});addEventListener('keydown',function(e){if(e.key==='Escape')tourEnd();});
   function renderLook(){var el=$('sb-lookrefs');if(!el)return;var L=S.lookRefs||[];
     el.innerHTML=L.length?'<div class="sb-k">Look references</div>'+L.map(function(x,i){return '<span><a href="https://www.youtube.com/watch?v='+x.id+'&t='+x.s+'s" target="_blank" rel="noopener nofollow">'+esc(x.l)+': '+esc(x.t)+' @'+mmss(x.s)+'</a><button type="button" data-unlook="'+i+'" aria-label="Remove reference">×</button></span>';}).join(''):'';}
   /* ---------- export ---------- */
@@ -235,6 +268,7 @@
     ['grade','light','anim'].forEach(function(k){$('sb-'+k).value=S[k]||'';});
     renderRows();syncBrief();
     $('sb-lines').addEventListener('click',function(){var w=$('sb-work');w.classList.toggle('nolines');this.textContent=w.classList.contains('nolines')?'Show script lines':'Hide script lines';});
+    $('sb-tour').addEventListener('click',tourStart);
     $('sb-ai').addEventListener('click',function(){aiSplit();track('storyboard_ai_click',{type:S.type});});
     $('sb-type').addEventListener('change',function(){S.type=this.value;update();});
     ['grade','light','anim'].forEach(function(k){$('sb-'+k).addEventListener('change',function(){S[k]=this.value;save();});$('sb-'+k+'-ex').addEventListener('click',function(e){e.preventDefault();var v=$('sb-'+k).value||(D.tech.find(function(x){return x[2]===k&&D.ex[x[0]]&&D.ex[x[0]].v.length;})||[])[0];if(v)examples(v,null,k);});});
@@ -277,11 +311,8 @@
     var ex=$('sb-ex');
     ex.addEventListener('click',function(e){if(e.target===ex||e.target.closest('.sb-exx')){ex.hidden=true;return;}
       var tb=e.target.closest('[data-tab]');if(tb){var k=tb.getAttribute('data-tab');if(exFor&&exFor.look){$('sb-'+exFor.look).value=k;S[exFor.look]=k;save();}examples(k,exFor&&exFor.row,exFor&&exFor.look,exFor&&exFor.only);return;}
-      var p=e.target.closest('[data-play]');if(p&&window.tcvpModal){ex.hidden=true;tcvpModal.open('https://www.youtube-nocookie.com/embed/'+p.getAttribute('data-play')+'?autoplay=1&rel=0&start='+p.getAttribute('data-s'),p.getAttribute('data-t'));track('storyboard_example_play',{tech:exFor&&exFor.key});return;}
-      var u=e.target.closest('[data-ref]');if(u&&exFor){var ref={id:u.getAttribute('data-ref'),s:+u.getAttribute('data-s'),t:u.getAttribute('data-t').slice(0,60),l:D.ex[exFor.key].l};
-        if(exFor.row){var r=S.rows.find(function(x){return x.id===exFor.row;});if(r){r.refs.push(ref);renderRows();}}
-        else{S.lookRefs=S.lookRefs||[];S.lookRefs.push(ref);if(exFor.look){$('sb-'+exFor.look).value=exFor.key;S[exFor.look]=exFor.key;}renderLook();save();}
-        u.textContent='Added ✓';u.disabled=true;track('storyboard_add_ref',{tech:exFor.key,level:exFor.row?'frame':'look'});}});
+      var p=e.target.closest('[data-play]');if(p&&window.tcvpModal){ex.hidden=true;playEx(p.getAttribute('data-play'),+p.getAttribute('data-s'),p.getAttribute('data-t'));return;}
+      var u=e.target.closest('[data-ref]');if(u&&exFor){addRef(u.getAttribute('data-ref'),+u.getAttribute('data-s'),u.getAttribute('data-t'));}});
     addEventListener('keydown',function(e){if(e.key==='Escape'&&!ex.hidden)ex.hidden=true;});
   }
   function start(fromTimer){S.chips=chipsFrom(S.script||'');distribute();sel={};if(!fromTimer){renderRows();syncBrief();}
