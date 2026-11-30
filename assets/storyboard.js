@@ -78,8 +78,8 @@
       if(r.vo||r.cam||r.typo)rows.push(r);});
     return rows;}
   function aiSplit(){if(aiBusy)return;var txt=$('sb-script').value.trim(),b=$('sb-ai'),lab=b.textContent;
-    if(!txt){flash('Paste a script first.');$('sb-script').focus();return;}
     var has=S.rows.some(function(r){return r.vo||r.cam||r.notes||r.img;});if(has&&!confirm('Start over? Your current frames will be replaced.'))return;
+    if(!txt){S.script='';start(false);flash('Empty blocks are ready. Paste a script and press Smart split to fill them.');track('storyboard_start',{type:S.type,script:false});return;}
     S.script=txt;S.chips=chipsFrom(txt);sel={};
     if(S.chips.length<2||S.chips.length>140||txt.length>9000){start(false);flash(S.chips.length<2?'The script is too short for a smart split: the standard split is used.':'Smart split works with scripts up to about 9,000 characters: the standard split is used.');return;}
     var total=S.chips.reduce(function(a,c){return a+chipTime(c);},0),body={type:(T()&&T().label)||S.type,parts:seqParts().filter(function(p){return p!=='other';}),
@@ -235,7 +235,6 @@
     ['grade','light','anim'].forEach(function(k){$('sb-'+k).value=S[k]||'';});
     renderRows();syncBrief();
     $('sb-lines').addEventListener('click',function(){var w=$('sb-work');w.classList.toggle('nolines');this.textContent=w.classList.contains('nolines')?'Show script lines':'Hide script lines';});
-    $('sb-go').addEventListener('click',function(){var has=S.rows.some(function(r){return r.vo||r.cam||r.notes||r.img;});if(has&&!confirm('Start over? Your current frames will be replaced.'))return;S.script=$('sb-script').value;start(false);track('storyboard_start',{type:S.type,script:!!S.script});});
     $('sb-ai').addEventListener('click',function(){aiSplit();track('storyboard_ai_click',{type:S.type});});
     $('sb-type').addEventListener('change',function(){S.type=this.value;update();});
     ['grade','light','anim'].forEach(function(k){$('sb-'+k).addEventListener('change',function(){S[k]=this.value;save();});$('sb-'+k+'-ex').addEventListener('click',function(e){e.preventDefault();var v=$('sb-'+k).value||(D.tech.find(function(x){return x[2]===k&&D.ex[x[0]]&&D.ex[x[0]].v.length;})||[])[0];if(v)examples(v,null,k);});});
