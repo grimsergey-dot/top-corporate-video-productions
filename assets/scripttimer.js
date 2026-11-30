@@ -56,7 +56,7 @@
       h+='<div class="st-parts"><div class="st-k">Word budget by part'+(g?' for '+mmss(g):'')+', from the structure of '+T.nb+' real '+esc(plural)+'</div>'+gs.map(function(x){var f=sh[x[0]],w=Math.round(W*f);return '<div class="st-pr"><span>'+esc(x[1])+'</span><i style="width:'+Math.max(4,f*100)+'%"></i><b>~'+w+' words · '+mmss(dur*f)+'</b></div>';}).join('')+'</div>';
     }
     var tips=[];
-    if(T&&T.hook&&c.first){var hw=Math.round(T.hook*p.med/60);if(c.first>hw*1.5)tips.push('Your opening paragraph has '+c.first+' words. Typical '+esc(label)+' hooks end by second '+T.hook+', about '+hw+' words.');}
+    if(T&&T.hook&&c.first){var hw=Math.round(T.hook*p.med/60);if(c.first>hw*1.5)tips.push('Your opening paragraph has '+c.first+' words. In '+esc(plural)+', the hook typically ends by second '+T.hook+', about '+hw+' words.');}
     if(T&&T.cpm&&dur)tips.push('Expect roughly '+Math.max(1,Math.round(T.cpm*dur/60))+' cuts at the typical edit pace of '+esc(plural)+' ('+T.cpm+' per minute).');
     if(tips.length)h+='<ul class="st-tips">'+tips.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';
     if(T&&T.ex&&T.ex.length&&dur){
