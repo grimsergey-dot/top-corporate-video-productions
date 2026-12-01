@@ -87,22 +87,26 @@
         var c=E.v.filter(function(x){return !used[x[0]];}),pick=c.filter(function(x){return x[3]===S.type;})[0]||c[0];
         if(pick){used[pick[0]]=1;r.refs.push({id:pick[0],s:pick[4],t:String(pick[1]).slice(0,60),l:E.l,sug:1});break;}}});
     return rows;}
-  /* select text inside Voiceover / On camera / On screen and move it to its own frame */
-  var selB=null,selAt=null;
+  /* select text inside Voiceover / On camera / On screen and move it to its own frame:
+     a selection in the first half goes to a new frame above, in the second half to a new frame below */
+  var selB=null,selAt=null,selUp=false;
   function selHide(){if(selB)selB.hidden=true;selAt=null;}
+  function selDir(v,a,b){var pre=v.slice(0,a).trim(),post=v.slice(b).trim();if(!pre)return true;if(!post)return false;return (a+b)/2<v.length/2;}
   function selCheck(t){var f=t&&t.getAttribute&&t.getAttribute('data-f');if(!t||t.tagName!=='TEXTAREA'||['vo','cam','typo'].indexOf(f)<0)return selHide();
     var a=t.selectionStart,b=t.selectionEnd,v=t.value;if(b-a<2||!v.slice(a,b).trim()||(!v.slice(0,a).trim()&&!v.slice(b).trim()))return selHide();
-    if(!selB){selB=document.createElement('button');selB.type='button';selB.className='sb-selbtn';selB.textContent='Move to a new frame ↓';document.body.appendChild(selB);
+    if(!selB){selB=document.createElement('button');selB.type='button';selB.className='sb-selbtn';document.body.appendChild(selB);
       selB.addEventListener('mousedown',function(e){e.preventDefault();});selB.addEventListener('click',selMove);}
-    var r=t.getBoundingClientRect();selB.style.left=(r.left+scrollX)+'px';selB.style.top=(r.bottom+scrollY+6)+'px';selB.hidden=false;selAt=t;}
+    selUp=selDir(v,a,b);selB.textContent=selUp?'Move to a new frame above ↑':'Move to a new frame below ↓';
+    var r=t.getBoundingClientRect();selB.style.left=(r.left+scrollX)+'px';selB.style.top=(selUp?r.top+scrollY-38:r.bottom+scrollY+6)+'px';selB.hidden=false;selAt=t;}
   function selMove(){var t=selAt;if(!t)return;var r=rowOf(t),f=t.getAttribute('data-f');if(!r)return selHide();
-    var v=t.value,a=t.selectionStart,b=t.selectionEnd,pre=v.slice(0,a).trim(),mid=v.slice(a,b).trim(),post=v.slice(b).trim(),i=S.rows.indexOf(r),add=[];
+    var v=t.value,a=t.selectionStart,b=t.selectionEnd,pre=v.slice(0,a).trim(),mid=v.slice(a,b).trim(),post=v.slice(b).trim(),i=S.rows.indexOf(r),add=[],at,up=selDir(v,a,b);
     function mk(txt){var n=newRow(r.part);n.who=r.who;n[f]=txt;if(f==='typo')n.gfx.typo=true;return n;}
-    if(pre){r[f]=pre;add.push(mk(mid));if(post)add.push(mk(post));}else{r[f]=mid;add.push(mk(post));}
-    S.rows.splice.apply(S.rows,[i+1,0].concat(add));
-    S.chips.forEach(function(c){if(c.used!==r.id)return;for(var k=0;k<add.length;k++)if(add[k][f]&&add[k][f].indexOf(c.t)>=0&&String(r[f]).indexOf(c.t)<0){c.used=add[k].id;break;}});
-    selHide();renderRows();var el=document.querySelector('[data-row="'+add[0].id+'"]');if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
-    flash('Moved to frame '+(i+2)+'. Pick a shot for it.');track('storyboard_sel_move',{field:f});}
+    if(up){if(pre)add.push(mk(pre));add.push(mk(mid));r[f]=post;at=i;}
+    else{r[f]=pre;add.push(mk(mid));if(post)add.push(mk(post));at=i+1;}
+    S.rows.splice.apply(S.rows,[at,0].concat(add));
+    S.chips.forEach(function(c){if(c.used!==r.id||String(r[f]).indexOf(c.t)>=0)return;for(var k=0;k<add.length;k++)if(add[k][f]&&add[k][f].indexOf(c.t)>=0){c.used=add[k].id;break;}});
+    var target=add[up?add.length-1:0];selHide();renderRows();var el=document.querySelector('[data-row="'+target.id+'"]');if(el)el.scrollIntoView({behavior:'smooth',block:'center'});
+    flash('Moved to frame '+(S.rows.indexOf(target)+1)+'. Pick a shot for it.');track('storyboard_sel_move',{field:f,dir:up?'up':'down'});}
   function aiSplit(){if(aiBusy)return;var txt=$('sb-script').value.trim(),b=$('sb-ai'),lab=b.textContent;
     var has=S.rows.some(function(r){return r.vo||r.cam||r.notes||r.img;});if(has&&!confirm('Start over? Your current frames will be replaced.'))return;
     if(!txt){S.script='';start(false);maybeTour();flash('Empty blocks are ready. Paste a script and press Smart split to fill them.');track('storyboard_start',{type:S.type,script:false});return;}
@@ -230,7 +234,7 @@
       if(e.target.closest('[data-vback]')){tcvpModal.close();setTimeout(function(){$('sb-ex').hidden=false;},320);track('storyboard_example_back');}});
     tcvpModal.open('https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&start='+s,t,box);track('storyboard_example_play',{tech:exFor&&exFor.key});}
   /* one-time tour */
-  var TOUR=[[function(){return document.querySelector('#sb-rows .sb-rh');},'Your frames','Each frame is one picture in the video. Here you see its part of the story and when it plays. Rename it, split it (✂) or add a new one (+). To give part of the text its own frame, select it and press “Move to a new frame”.'],
+  var TOUR=[[function(){return document.querySelector('#sb-rows .sb-rh');},'Your frames','Each frame is one picture in the video. Here you see its part of the story and when it plays. Rename it, split it (✂) or add a new one (+). To give part of the text its own frame, select it: a selection near the start moves to a new frame above, near the end to a new frame below.'],
     [function(){var x=document.querySelector('#sb-rows [data-f=vo]');return x&&x.closest('.sb-col');},'Voiceover and on camera','Your script lines land here. Voiceover is heard over the pictures. On camera is said by someone we see: an interview, a CEO or a presenter.'],
     [function(){var x=document.querySelector('#sb-rows [data-f=shot]');return x&&x.closest('.sb-col');},'Shot and camera move','Shot is how close the camera is: Wide shows the place, Medium the person, Close-up the face, Detail the hands or the product. Below it is how the camera moves: tripod, slider, handheld, gimbal or drone. Smart split suggested both; change them freely.'],
     [function(){return document.querySelector('#sb-rows .sb-gfx');},'Graphics','What is added in editing: text on screen, infographics, maps, app screens, split screen or 3D.'],
@@ -290,20 +294,22 @@
      The token stays in this browser tab (sessionStorage) and goes only to Google's Drive API. */
   function gTokGet(){try{var x=JSON.parse(sessionStorage.getItem(GKEY)||'null');if(x&&x.exp>Date.now())return x.t;}catch(_){}return '';}
   function gTokSet(t,sec){try{sessionStorage.setItem(GKEY,JSON.stringify({t:t,exp:Date.now()+((+sec||3600)-120)*1000}));}catch(_){}}
-  function gRedirect(kind){var n=Math.random().toString(36).slice(2);try{localStorage.setItem(KEY,JSON.stringify(S));sessionStorage.setItem('tcvp_gst',n);}catch(_){}
-    var q={client_id:GCID,redirect_uri:location.origin+location.pathname,response_type:'token',scope:'https://www.googleapis.com/auth/drive.file',include_granted_scopes:'true',state:kind+'.'+n};
+  function gRedirect(kind,consent){var n=Math.random().toString(36).slice(2);try{localStorage.setItem(KEY,JSON.stringify(S));sessionStorage.setItem('tcvp_gst',n);}catch(_){}
+    var q={client_id:GCID,redirect_uri:location.origin+location.pathname,response_type:'token',scope:'https://www.googleapis.com/auth/drive.file',include_granted_scopes:'true',state:kind+'.'+n};if(consent)q.prompt='consent';
     location.href='https://accounts.google.com/o/oauth2/v2/auth?'+Object.keys(q).map(function(k){return k+'='+encodeURIComponent(q[k]);}).join('&');}
   function gReturn(){var h=location.hash.slice(1);if(!/(^|&)(access_token|error)=/.test(h))return;var p={};h.split('&').forEach(function(x){var i=x.indexOf('=');p[decodeURIComponent(x.slice(0,i))]=decodeURIComponent(x.slice(i+1));});
     try{history.replaceState(null,'',location.pathname+location.search);}catch(_){}
     var st=String(p.state||'').split('.'),n='';try{n=sessionStorage.getItem('tcvp_gst')||'';sessionStorage.removeItem('tcvp_gst');}catch(_){}
     if(!n||st[1]!==n)return;var kind=st[0]==='sheet'?'sheet':'doc';
     if(p.error||!p.access_token){gMsg('Google access was not given, so nothing was created. You can still copy the storyboard with “Copy as table”.');track('storyboard_g'+kind+'_fail',{error:String(p.error||'no_token').slice(0,30)});return;}
-    gTokSet(p.access_token,p.expires_in);setTimeout(function(){gDo(kind,null);},300);}
+    if(p.scope&&String(p.scope).indexOf('drive.file')<0){gNeedScope(kind);track('storyboard_g'+kind+'_fail',{error:'scope'});return;}
+    gTokSet(p.access_token,p.expires_in);setTimeout(function(){gDo(kind);},300);}
+  function gNeedScope(kind){try{sessionStorage.removeItem(GKEY);}catch(_){}gMsg('Google did not give access to Drive, so the file was not created. On the Google screen, tick the box that lets this site create files in your Google Drive. <button type="button" class="btn btn-dark btn-sm sb-gopen" data-gretry="'+kind+'">Try again</button>',true);}
   function gMsg(html,raw){var m=$('sb-msg');m.innerHTML=raw?html:esc(html);var t=document.querySelector('.sb-tools');if(t)t.scrollIntoView({behavior:'smooth',block:'center'});}
   function gUpload(tok,name,mime,target,body){var b='tcvp'+Date.now().toString(36),
       data='--'+b+'\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n'+JSON.stringify({name:name,mimeType:target})+'\r\n--'+b+'\r\nContent-Type: '+mime+'; charset=UTF-8\r\n\r\n'+body+'\r\n--'+b+'--';
     return fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id,webViewLink',{method:'POST',headers:{Authorization:'Bearer '+tok,'Content-Type':'multipart/related; boundary='+b},body:data})
-      .then(function(r){if(!r.ok)throw new Error('drive '+r.status);return r.json();});}
+      .then(function(r){if(r.ok)return r.json();return r.json().catch(function(){return {};}).then(function(j){var e=(j&&j.error)||{},rs=((e.errors||[])[0]||{}).reason||((e.details||[])[0]||{}).reason||e.status||'';throw new Error('drive '+r.status+' '+rs+' '+String(e.message||'').slice(0,80));});});}
   function sbTitle(){return ($('sb-title').value||'').trim()||((T()?T().label:'Video')+' storyboard');}
   function yt(z){return 'https://www.youtube.com/watch?v='+z.id+'&t='+z.s+'s';}
   function docHtml(){var acc=0,t=T(),look=[S.grade&&D.ex[S.grade]&&D.ex[S.grade].l,S.light&&D.ex[S.light]&&D.ex[S.light].l,S.anim&&D.ex[S.anim]&&D.ex[S.anim].l].filter(Boolean),tot=S.rows.reduce(function(a,r){return a+dur(r).d;},0);
@@ -327,18 +333,19 @@
       rows.push([i+1,mmss(acc),mmss(acc+x.d),Math.round(x.d*2)/2,r.name||PLAB[r.part],r.shot,mv==='—'?'':mv,GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];}).join(', '),r.vo,r.cam,r.typo,see,notes,r.refs.map(function(z){return z.l+': '+yt(z);}).join('\n')]);acc+=x.d;});
     var K=kit();if(K.length){rows.push([]);rows.push(['Shoot kit']);K.forEach(function(k){rows.push([k[0],fr(k[1])]);});}
     return rows.map(function(r){return r.map(function(c){c=String(c==null?'':c);return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c;}).join(',');}).join('\r\n');}
-  function gDo(kind,w){var tok=gTokGet(),name=kind==='doc'?'Google Doc':'Google Sheet';if(!tok){if(w)w.close();gRedirect(kind);return;}
+  function gDo(kind,fresh){var tok=gTokGet(),name=kind==='doc'?'Google Doc':'Google Sheet';if(!tok){gRedirect(kind);return;}
     gMsg('<span class="sb-spin"></span>Creating your '+name+' in Google Drive…',true);
     (kind==='doc'?gUpload(tok,sbTitle(),'text/html','application/vnd.google-apps.document',docHtml()):gUpload(tok,sbTitle(),'text/csv','application/vnd.google-apps.spreadsheet',sheetCsv()))
       .then(function(f){var url=f.webViewLink||('https://docs.google.com/'+(kind==='doc'?'document':'spreadsheets')+'/d/'+f.id+'/edit');
-        if(w){try{w.location.href=url;}catch(_){}}
+        if(fresh){try{window.open(url,'_blank','noopener');}catch(_){}}
         gMsg('Your '+esc(name)+' is ready in your Google Drive. <a class="btn btn-dark btn-sm sb-gopen" href="'+esc(url)+'" target="_blank" rel="noopener">Open the '+esc(name)+' ↗</a>',true);track('storyboard_g'+kind,{mode:'drive'});})
-      .catch(function(e){if(w)w.close();var m=String(e&&e.message||'');
-        if(/drive 401/.test(m)){try{sessionStorage.removeItem(GKEY);}catch(_){}gMsg('Google sign-in expired. Press the button again to reconnect.');}
-        else gMsg('Google Drive did not accept the file ('+m.slice(0,40)+'). Try again, or use “Copy as table”.');
-        track('storyboard_g'+kind+'_fail',{error:m.slice(0,40)});});}
+      .catch(function(e){var m=String(e&&e.message||'');
+        if(/drive 401/.test(m)){try{sessionStorage.removeItem(GKEY);}catch(_){}gRedirect(kind);return;}
+        if(/drive 403/.test(m)&&/scope|insufficient|permission/i.test(m)){gNeedScope(kind);}
+        else gMsg('Google Drive did not accept the file ('+m.slice(6,90)+'). Try again, or use “Copy as table”.');
+        track('storyboard_g'+kind+'_fail',{error:m.slice(0,60)});});}
   function gExport(kind){if(!S.rows.length){flash('Create the storyboard first.');return;}
-    if(gTokGet()){gDo(kind,window.open('','_blank'));return;}
+    if(gTokGet()){gDo(kind,true);return;}
     gMsg('Taking you to Google to allow this site to create the file in your Drive. You will come straight back here.');track('storyboard_g'+kind+'_auth');setTimeout(function(){gRedirect(kind);},700);}
   function doPrint(){document.body.classList.add('sb-printing');setTimeout(function(){window.print();},50);}
   addEventListener('afterprint',function(){document.body.classList.remove('sb-printing');});
@@ -371,6 +378,7 @@
     $('sb-print').addEventListener('click',function(){$('sb-printv').innerHTML=printView();track('storyboard_pdf');doPrint();});
     $('sb-copy').addEventListener('click',copyTable);
     $('sb-gdoc').addEventListener('click',function(){gExport('doc');});
+    $('sb-msg').addEventListener('click',function(e){var b=e.target.closest('[data-gretry]');if(b)gRedirect(b.getAttribute('data-gretry'),true);});
     $('sb-gsheet').addEventListener('click',function(){gExport('sheet');});
 
     renderLook();$('sb-lookrefs').addEventListener('click',function(e){var u=e.target.getAttribute('data-unlook');if(u===null)return;S.lookRefs.splice(+u,1);renderLook();save();});
