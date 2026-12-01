@@ -1048,3 +1048,6 @@ body.sb-has-sel .sb-put{display:block}
 }
 .sb-refs span.sug{background:#FFF8E6;border-color:#FFE19A}.sb-refs span.sug em{font-style:normal;font-weight:700;color:#8A5A00;margin-right:2px}
 .sb-sug{display:block;font-style:normal;font-size:11px;color:#8A5A00;margin-top:3px}
+.sb-selbtn{position:absolute;z-index:7000;background:#1C0A45;color:#fff;border:0;border-radius:999px;padding:7px 14px;font:600 13px Inter,sans-serif;box-shadow:0 8px 24px rgba(28,10,69,.3);cursor:pointer}.sb-selbtn:hover{background:#5B3BEB}.sb-selbtn[hidden]{display:none}
+.sb-gopen{margin-left:8px;vertical-align:middle}
+.sb-spin{display:inline-block;width:12px;height:12px;border:2px solid #CFC4FF;border-top-color:#5B3BEB;border-radius:50%;margin-right:8px;vertical-align:-1px;animation:sbspin .8s linear infinite}@keyframes sbspin{to{transform:rotate(360deg)}}
