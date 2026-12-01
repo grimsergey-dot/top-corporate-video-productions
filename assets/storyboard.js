@@ -277,7 +277,7 @@
     var h='<header class="sbp-hd"><div><div class="sbp-kick">Video storyboard</div><h1>'+esc(bl?'Title: ____________________':(($('sb-title').value||'').trim()||'Untitled video'))+'</h1><div class="sbp-meta">'+meta.map(esc).join('<i>·</i>')+'</div>'+
       (look.length?'<div class="sbp-look"><b>Look</b> '+esc(look.join(' · '))+'</div>':'')+'</div><div class="sbp-brand">Top Corporate<br>Video Productions</div></header>';
     if((S.lookRefs||[]).length&&!bl)h+='<div class="sbp-refs"><b>Look references</b> '+S.lookRefs.map(function(x){return esc(x.l+': '+x.t)+' <span>youtu.be/'+x.id+'?t='+x.s+'</span>';}).join(' · ')+'</div>';
-    h+='<table class="sbp-t"><colgroup><col style="width:7%"><col style="width:15%"><col style="width:11%"><col style="width:19%"><col style="width:17%"><col style="width:12%"><col style="width:19%"></colgroup>'+
+    h+='<table class="sbp-t"><colgroup><col style="width:6%"><col style="width:12%"><col style="width:10%"><col style="width:23%"><col style="width:21%"><col style="width:11%"><col style="width:17%"></colgroup>'+
       '<thead><tr><th>#</th><th>Picture</th><th>Shot &amp; camera</th><th>Voiceover</th><th>On camera</th><th>On screen</th><th>Notes &amp; references</th></tr></thead><tbody>';
     S.rows.forEach(function(r,i){var x=dur(r),mv=(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1],notes=r.notes||'',see='',g=GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];});
       var m=/^We see:\s*([^\n]*)\n?/.exec(notes);if(m){see=m[1];notes=notes.slice(m[0].length).trim();}
@@ -331,20 +331,41 @@
     h+='<table style="border-collapse:collapse;width:100%"><tr><th '+th+'>#</th><th '+th+'>Picture</th><th '+th+'>Shot and camera</th><th '+th+'>Voiceover</th><th '+th+'>On camera</th><th '+th+'>On screen</th><th '+th+'>Notes and references</th></tr>';
     S.rows.forEach(function(r,i){var x=dur(r),mv=(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1],g=GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];}),notes=r.notes||'',see='',m=/^We see:\s*([^\n]*)\n?/.exec(notes);if(m){see=m[1];notes=notes.slice(m[0].length).trim();}
       h+='<tr><td '+td+'><b>'+(i+1)+'</b><br>'+mmss(acc)+'–'+mmss(acc+x.d)+'<br><span style="color:#5B3BEB">'+esc(r.name||PLAB[r.part])+'</span></td>'+
-        '<td '+td+'>'+(r.img?'<img src="'+r.img+'" width="120"><br>':'')+(see?'<i>'+esc(see)+'</i>':'')+'</td>'+
+        '<td '+td+'>'+(r.img?'<img src="'+r.img+'" width="110"><br>':'')+(see?'<i>'+esc(see)+'</i>':'')+'</td>'+
         '<td '+td+'>'+esc([r.shot,mv&&mv!=='—'?mv:''].filter(Boolean).join(', '))+(g.length?'<br><span style="color:#6B4A00">Graphics: '+esc(g.join(', '))+'</span>':'')+'</td>'+
         '<td '+td+'>'+esc(r.vo)+'</td><td '+td+'>'+(r.cam?'<span style="color:#5B3BEB;font-size:8pt">'+esc(camLab(r).toUpperCase())+'</span><br>'+esc(r.cam):'')+'</td><td '+td+'>'+esc(r.typo)+'</td>'+
         '<td '+td+'>'+esc(notes)+(r.refs.length?(notes?'<br>':'')+r.refs.map(function(z){return '<a href="'+yt(z)+'">'+esc(z.l+': '+z.t)+' @'+mmss(z.s)+'</a>';}).join('<br>'):'')+'</td></tr>';acc+=x.d;});
     h+='</table>';var K=kit();if(K.length)h+='<h2 style="font-size:14pt">Shoot kit</h2><ul style="font-size:10pt">'+K.map(function(x){return '<li>'+esc(x[0])+' <span style="color:#6B5C99">('+fr(x[1]).toLowerCase()+')</span></li>';}).join('')+'</ul>';
     return h+'<p style="color:#6B5C99;font-size:8pt">Made with the free video storyboard template at <a href="https://topcorporatevideoproduction.com/video-storyboard-template/">topcorporatevideoproduction.com</a></p></body></html>';}
-  function sheetCsv(){var acc=0,rows=[['#','Start','End','Seconds','Part','Shot','Camera','Graphics','Voiceover','On camera','Speaker','On screen','Picture','Notes','References']];
+  function sheetCsv(){var acc=0,rows=[['#','Time','Sec','Part','Shot','Camera','Graphics','Voiceover','On camera','Speaker','On screen','Picture','Notes','References']];
     S.rows.forEach(function(r,i){var x=dur(r),mv=(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1],notes=r.notes||'',see='',m=/^We see:\s*([^\n]*)\n?/.exec(notes);if(m){see=m[1];notes=notes.slice(m[0].length).trim();}
-      rows.push([i+1,mmss(acc),mmss(acc+x.d),Math.round(x.d*2)/2,r.name||PLAB[r.part],r.shot,mv==='—'?'':mv,GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];}).join(', '),r.vo,r.cam,r.cam?camLab(r):'',r.typo,see,notes,r.refs.map(function(z){return z.l+': '+yt(z);}).join('\n')]);acc+=x.d;});
+      rows.push([i+1,mmss(acc)+' – '+mmss(acc+x.d),Math.round(x.d*2)/2,r.name||PLAB[r.part],r.shot,mv==='—'?'':mv,GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];}).join(', '),r.vo,r.cam,r.cam?camLab(r):'',r.typo,see,notes,r.refs.map(function(z){return z.l+': '+yt(z);}).join('\n')]);acc+=x.d;});
     var K=kit();if(K.length){rows.push([]);rows.push(['Shoot kit']);K.forEach(function(k){rows.push([k[0],fr(k[1])]);});}
     return rows.map(function(r){return r.map(function(c){c=String(c==null?'':c);return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c;}).join(',');}).join('\r\n');}
+  /* after the file is created: landscape + column widths for the Doc, header, widths and banding for the Sheet (Docs/Sheets API, same drive.file token) */
+  function gDocFix(tok,id){var H={Authorization:'Bearer '+tok,'Content-Type':'application/json'},base='https://docs.googleapis.com/v1/documents/'+id,pt=function(n){return {magnitude:n,unit:'PT'};};
+    var post=function(req){return fetch(base+':batchUpdate',{method:'POST',headers:H,body:JSON.stringify({requests:req})}).catch(function(){});};
+    return post([{updateDocumentStyle:{documentStyle:{flipPageOrientation:true,marginLeft:pt(36),marginRight:pt(36),marginTop:pt(36),marginBottom:pt(36)},fields:'flipPageOrientation,marginLeft,marginRight,marginTop,marginBottom'}}])
+      .then(function(){return fetch(base+'?fields=body(content(startIndex,table(columns)))',{headers:H}).then(function(r){return r.json();});})
+      .then(function(d){var t=((d&&d.body&&d.body.content)||[]).filter(function(e){return e.table;})[0];if(!t)return;var W=[44,92,78,156,146,86,118];
+        return post(W.slice(0,t.table.columns).map(function(w,i){return {updateTableColumnProperties:{tableStartLocation:{index:t.startIndex},columnIndices:[i],tableColumnProperties:{widthType:'FIXED_WIDTH',width:pt(w)},fields:'widthType,width'}};}));})
+      .catch(function(){});}
+  var SHEET_W=[36,90,50,130,110,110,130,300,300,90,180,220,200,300];
+  function gSheetFix(tok,id,n){var H={Authorization:'Bearer '+tok,'Content-Type':'application/json'},base='https://sheets.googleapis.com/v4/spreadsheets/'+id,C=SHEET_W.length;
+    var rgb=function(h){return {red:parseInt(h.slice(1,3),16)/255,green:parseInt(h.slice(3,5),16)/255,blue:parseInt(h.slice(5,7),16)/255};};
+    return fetch(base+'?fields=sheets.properties.sheetId',{headers:H}).then(function(r){return r.json();}).then(function(j){var sid=j.sheets[0].properties.sheetId;
+      var req=[{updateSheetProperties:{properties:{sheetId:sid,gridProperties:{frozenRowCount:1}},fields:'gridProperties.frozenRowCount'}},
+        {repeatCell:{range:{sheetId:sid},cell:{userEnteredFormat:{wrapStrategy:'WRAP',verticalAlignment:'TOP',textFormat:{fontFamily:'Arial',fontSize:10}}},fields:'userEnteredFormat(wrapStrategy,verticalAlignment,textFormat)'}},
+        {addBanding:{bandedRange:{range:{sheetId:sid,startRowIndex:0,endRowIndex:n+1,startColumnIndex:0,endColumnIndex:C},rowProperties:{headerColor:rgb('#1C0A45'),firstBandColor:rgb('#FFFFFF'),secondBandColor:rgb('#F5F2FF')}}}},
+        {repeatCell:{range:{sheetId:sid,startRowIndex:0,endRowIndex:1},cell:{userEnteredFormat:{textFormat:{bold:true,foregroundColor:rgb('#FFFFFF'),fontFamily:'Arial',fontSize:10},verticalAlignment:'MIDDLE',wrapStrategy:'WRAP'}},fields:'userEnteredFormat(textFormat,verticalAlignment,wrapStrategy)'}},
+        {updateDimensionProperties:{range:{sheetId:sid,dimension:'ROWS',startIndex:0,endIndex:1},properties:{pixelSize:36},fields:'pixelSize'}},
+        {repeatCell:{range:{sheetId:sid,startRowIndex:n+2,endRowIndex:n+3,startColumnIndex:0,endColumnIndex:1},cell:{userEnteredFormat:{textFormat:{bold:true,fontSize:12}}},fields:'userEnteredFormat.textFormat'}}];
+      SHEET_W.forEach(function(w,i){req.push({updateDimensionProperties:{range:{sheetId:sid,dimension:'COLUMNS',startIndex:i,endIndex:i+1},properties:{pixelSize:w},fields:'pixelSize'}});});
+      return fetch(base+':batchUpdate',{method:'POST',headers:H,body:JSON.stringify({requests:req})});}).catch(function(){});}
   function gDo(kind,fresh){var tok=gTokGet(),name=kind==='doc'?'Google Doc':'Google Sheet';if(!tok){gRedirect(kind);return;}
     gMsg('<span class="sb-spin"></span>Creating your '+name+' in Google Drive…',true);
     (kind==='doc'?gUpload(tok,sbTitle(),'text/html','application/vnd.google-apps.document',docHtml()):gUpload(tok,sbTitle(),'text/csv','application/vnd.google-apps.spreadsheet',sheetCsv()))
+      .then(function(f){gMsg('<span class="sb-spin"></span>Formatting your '+name+'…',true);return (kind==='doc'?gDocFix(tok,f.id):gSheetFix(tok,f.id,S.rows.length)).then(function(){return f;});})
       .then(function(f){var url=f.webViewLink||('https://docs.google.com/'+(kind==='doc'?'document':'spreadsheets')+'/d/'+f.id+'/edit');
         if(fresh){try{window.open(url,'_blank','noopener');}catch(_){}}
         gMsg('Your '+esc(name)+' is ready in your Google Drive. <a class="btn btn-dark btn-sm sb-gopen" href="'+esc(url)+'" target="_blank" rel="noopener">Open the '+esc(name)+' ↗</a>',true);track('storyboard_g'+kind,{mode:'drive'});})
