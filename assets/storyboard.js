@@ -274,20 +274,21 @@
   function printView(bl){var acc=0,t=T(),look=[S.grade&&D.ex[S.grade]&&D.ex[S.grade].l,S.light&&D.ex[S.light]&&D.ex[S.light].l,S.anim&&D.ex[S.anim]&&D.ex[S.anim].l].filter(Boolean),tot=S.rows.reduce(function(a,r){return a+dur(r).d;},0);
     var d=new Date(),date=d.toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});
     var meta=bl?[(t?t.label:'Video'),'16:9','Date ______','Client ______']:[(t?t.label:'Video'),mmss(tot)+' total',S.rows.length+' frames','16:9',date];
-    var h='<header class="sbp-hd"><div><div class="sbp-kick">Video storyboard</div><h1>'+esc(bl?'Title: ____________________':($('sb-title').value||'Untitled video'))+'</h1><div class="sbp-meta">'+meta.map(esc).join('<i>·</i>')+'</div>'+
+    var h='<header class="sbp-hd"><div><div class="sbp-kick">Video storyboard</div><h1>'+esc(bl?'Title: ____________________':(($('sb-title').value||'').trim()||'Untitled video'))+'</h1><div class="sbp-meta">'+meta.map(esc).join('<i>·</i>')+'</div>'+
       (look.length?'<div class="sbp-look"><b>Look</b> '+esc(look.join(' · '))+'</div>':'')+'</div><div class="sbp-brand">Top Corporate<br>Video Productions</div></header>';
     if((S.lookRefs||[]).length&&!bl)h+='<div class="sbp-refs"><b>Look references</b> '+S.lookRefs.map(function(x){return esc(x.l+': '+x.t)+' <span>youtu.be/'+x.id+'?t='+x.s+'</span>';}).join(' · ')+'</div>';
-    h+='<div class="sbp-g">';
-    S.rows.forEach(function(r,i){var x=dur(r),mv=(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1],notes=r.notes||'',see='';
+    h+='<table class="sbp-t"><colgroup><col style="width:7%"><col style="width:15%"><col style="width:11%"><col style="width:19%"><col style="width:17%"><col style="width:12%"><col style="width:19%"></colgroup>'+
+      '<thead><tr><th>#</th><th>Picture</th><th>Shot &amp; camera</th><th>Voiceover</th><th>On camera</th><th>On screen</th><th>Notes &amp; references</th></tr></thead><tbody>';
+    S.rows.forEach(function(r,i){var x=dur(r),mv=(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1],notes=r.notes||'',see='',g=GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];});
       var m=/^We see:\s*([^\n]*)\n?/.exec(notes);if(m){see=m[1];notes=notes.slice(m[0].length).trim();}
-      var g=GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];});
-      h+='<article class="sbp-f"><div class="sbp-top"><b class="sbp-no">'+(i+1)+'</b>'+(bl?'<span class="sbp-tc">__:__ – __:__</span>':'<span class="sbp-tc">'+mmss(acc)+'–'+mmss(acc+x.d)+'</span><span class="sbp-pt" style="--c:'+(PCOL[r.part]||'#CFC4FF')+'">'+esc(r.name||PLAB[r.part])+'</span>')+'</div>'+
-        '<div class="sbp-im"'+(bl?' style="background:#fff"':'')+'>'+(r.img?'<img src="'+r.img+'" alt="">':see?'<p>'+esc(see)+'</p>':'')+'</div>'+
-        (bl?'<div class="sbp-chips"><span>Shot ________</span><span>Camera ________</span></div><div class="sbp-lines"><i></i><i></i><i></i></div>':
-        ((r.shot||mv||g.length)?'<div class="sbp-chips">'+(r.shot?'<span>'+esc(r.shot)+'</span>':'')+(mv&&mv!=='—'?'<span>'+esc(mv)+'</span>':'')+g.map(function(q){return '<span class="g">'+esc(q)+'</span>';}).join('')+'</div>':'')+
-        (r.vo?'<p><u>VO</u>'+esc(r.vo)+'</p>':'')+(r.cam?'<p><u>'+esc(camLab(r))+'</u>'+esc(r.cam)+'</p>':'')+(r.typo?'<p><u>On screen</u>'+esc(r.typo)+'</p>':'')+(notes?'<p class="sbp-n"><u>Notes</u>'+esc(notes)+'</p>':'')+
-        (r.refs.length?'<p class="sbp-r"><u>Refs</u>'+r.refs.map(function(z){return esc(z.l)+' <span>youtu.be/'+z.id+'?t='+z.s+'</span>';}).join(' · ')+'</p>':''))+'</article>';acc+=x.d;});
-    h+='</div>';
+      h+='<tr><td class="sbp-c0"><b class="sbp-no">'+(i+1)+'</b>'+(bl?'<span class="sbp-tc">__:__</span>':'<span class="sbp-tc">'+mmss(acc)+'–'+mmss(acc+x.d)+'</span><span class="sbp-pt" style="--c:'+(PCOL[r.part]||'#CFC4FF')+'">'+esc(r.name||PLAB[r.part])+'</span>')+'</td>'+
+        '<td><div class="sbp-im"'+(bl?' style="background:#fff"':'')+'>'+(r.img?'<img src="'+r.img+'" alt="">':'')+'</div>'+(see?'<div class="sbp-see">'+esc(see)+'</div>':'')+'</td>'+
+        '<td>'+(bl?'':esc([r.shot,mv&&mv!=='—'?mv:''].filter(Boolean).join(', '))+(g.length?'<div class="sbp-g2">'+esc(g.join(', '))+'</div>':''))+'</td>'+
+        '<td>'+esc(r.vo)+'</td>'+
+        '<td>'+(r.cam?'<div class="sbp-who">'+esc(camLab(r))+'</div>'+esc(r.cam):'')+'</td>'+
+        '<td>'+esc(r.typo)+'</td>'+
+        '<td>'+(notes?'<div>'+esc(notes)+'</div>':'')+(r.refs.length?r.refs.map(function(z){return '<div class="sbp-ref">'+esc(z.l)+': '+esc(z.t)+' <span>youtu.be/'+z.id+'?t='+z.s+'</span></div>';}).join(''):'')+'</td></tr>';acc+=x.d;});
+    h+='</tbody></table>';
     var K=bl?[]:kit();if(K.length)h+='<section class="sbp-kit"><h2>Shoot kit</h2><ul>'+K.map(function(x){return '<li>'+esc(x[0])+' <span>'+fr(x[1]).toLowerCase()+'</span></li>';}).join('')+'</ul></section>';
     return h+'<p class="sbp-ft">Made with the free video storyboard template · topcorporatevideoproduction.com/video-storyboard-template/</p>';}
   function copyTable(){var acc=0,rows=[['#','Time','Part','Shot','Camera','Voiceover','On camera','Speaker','On screen','Graphics','Notes']];

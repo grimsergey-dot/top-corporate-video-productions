@@ -1057,3 +1057,21 @@ body.sb-has-sel .sb-put{display:block}
 @media (max-width:600px){.sb-rg{grid-template-columns:1fr}}
 .sb-words select{margin-bottom:6px}.sb-wl{font-size:12px;font-weight:600;color:#6B5C99;margin:0 0 4px}.sb-words textarea+select{margin-top:8px}
 .sb-k i{font-style:normal;text-transform:none;letter-spacing:0;color:#6B5C99;font-weight:500}
+/* storyboard PDF: table layout (same columns as the Google Doc) */
+@media print{
+  .sbp-t{width:100%;border-collapse:collapse;table-layout:fixed;font-size:7.8pt;line-height:1.35}
+  .sbp-t thead{display:table-header-group}
+  .sbp-t th{background:#1C0A45;color:#fff;text-align:left;font:700 7pt Inter,Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:5px 6px}
+  .sbp-t td{border:1px solid #D9D1F2;padding:5px 6px;vertical-align:top;word-wrap:break-word}
+  .sbp-t tr{break-inside:avoid;page-break-inside:avoid}
+  .sbp-t tbody tr:nth-child(even) td{background:#FBFAFF}
+  .sbp-c0 .sbp-no{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#1C0A45;color:#fff;font-size:7pt;margin-bottom:3px}
+  .sbp-c0 .sbp-tc{display:block;font-weight:600;color:#5B3BEB;font-size:7.3pt}
+  .sbp-c0 .sbp-pt{display:block;margin:3px 0 0;padding:0 0 0 9px;background:none;max-width:none;white-space:normal;font-size:7pt;position:relative}
+  .sbp-c0 .sbp-pt:before{left:0;top:5px;margin:0}
+  .sbp-t .sbp-im{aspect-ratio:16/9;margin:0 0 3px;border-radius:3px}
+  .sbp-see{font-style:italic;color:#4A3D73}
+  .sbp-g2{margin-top:3px;color:#6B4A00;font-size:7.2pt}
+  .sbp-who{font:700 6.5pt Inter,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#5B3BEB;margin-bottom:2px}
+  .sbp-ref{color:#4A3D73;margin-top:2px}.sbp-ref span{color:#5B3BEB}
+}
