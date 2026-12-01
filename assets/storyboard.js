@@ -29,9 +29,9 @@
     text.split(/\n/).forEach(function(line){
       if(!line.trim()){para++;return;}if(SKIP.test(line))return;
       if(SCREEN.test(line)){var t=line.replace(SCREEN,'').trim();if(t)out.push({id:nid(),t:t,w:wc(t),k:'screen',used:'',p:para});return;}
-      var role='',m=line.match(/^\s*([A-Z][A-Z .'\-]{1,30}):\s*/);if(m){role=/^(VO|V\.O\.|NARRATOR|VOICE ?OVER|ANNOUNCER)$/i.test(m[1].trim())?'vo':'cam';line=line.slice(m[0].length);}
+      var role='',sp='',m=line.match(/^\s*([A-Z][A-Z .,'\-]{1,50}):\s*/);if(m){role=/^(VO|V\.O\.|NARRATOR|VOICE ?OVER|ANNOUNCER)$/i.test(m[1].trim())?'vo':'cam';if(role==='cam')sp=m[1].trim();line=line.slice(m[0].length);}
       line=line.replace(/\[[^\]]*\]|\([^)]*\)|\{[^}]*\}/g,' ').replace(/\s+/g,' ').trim();if(!line)return;
-      (line.match(/[^.!?…]+[.!?…]+["”’')\]]*|[^.!?…]+$/g)||[line]).forEach(function(s){s=s.trim();if(s)out.push({id:nid(),t:s,w:wc(s),k:role||'speech',used:'',p:para});});
+      (line.match(/[^.!?…]+[.!?…]+["”’')\]]*|[^.!?…]+$/g)||[line]).forEach(function(s){s=s.trim();if(s)out.push({id:nid(),t:s,w:wc(s),k:role||'speech',sp:sp,used:'',p:para});});
     });return out;}
   /* ---------- rows ---------- */
   function newRow(part){return {id:nid(),part:part||'other',name:'',img:'',vo:'',cam:'',who:'interviews',shot:'',move:'',gfx:{},typo:'',refs:[],notes:'',dur:''};}
@@ -75,20 +75,30 @@
       var v=String(f.visual||'').replace(/\[[^\]]*\]/g,'').replace(/\s+/g,' ').trim();if(v)r.notes='We see: '+v;
       for(var k=f.s;k<end;k++){var c=ch[k];if(!c)continue;if(c.k==='screen'){r.typo=(r.typo?r.typo+' ':'')+c.t;r.gfx.typo=true;}else if(c.k==='cam'){r.cam=(r.cam?r.cam+' ':'')+c.t;}else{r.vo=(r.vo?r.vo+' ':'')+c.t;}c.used=r.id;}
       if(r.shot==='Screen / UI')r.gfx.ui=true;
+      var on=String(f.onscreen||'').trim();if(on&&!r.typo){r.typo=on;r.gfx.typo=true;r.typoSug=true;}
       if(r.vo||r.cam||r.typo)rows.push(r);});
+    return rows;}
+  /* one suggested example per frame, from TCVP's analysed videos (no AI) */
+  var SHOTEX2={'Detail':'macro','Drone / aerial':'drone','Screen / UI':'ui','Animated scene':'a_2d','Close-up':'dof'};
+  function autoRefs(rows){var used={};
+    rows.forEach(function(r){var keys=[];GFX.forEach(function(g){if(r.gfx[g[0]]&&g[0]!=='typo')keys.push(g[0]);});
+      if(SHOTEX2[r.shot])keys.push(SHOTEX2[r.shot]);if(r.cam&&!r.vo)keys.push(r.who==='on-camera presenter'?'s_presenter':'s_interview');if(r.move)keys.push(r.move);if(r.gfx.typo)keys.push('typo');
+      for(var i=0;i<keys.length;i++){var E=D.ex[keys[i]];if(!E||!E.v.length)continue;
+        var c=E.v.filter(function(x){return !used[x[0]];}),pick=c.filter(function(x){return x[3]===S.type;})[0]||c[0];
+        if(pick){used[pick[0]]=1;r.refs.push({id:pick[0],s:pick[4],t:String(pick[1]).slice(0,60),l:E.l,sug:1});break;}}});
     return rows;}
   function aiSplit(){if(aiBusy)return;var txt=$('sb-script').value.trim(),b=$('sb-ai'),lab=b.textContent;
     var has=S.rows.some(function(r){return r.vo||r.cam||r.notes||r.img;});if(has&&!confirm('Start over? Your current frames will be replaced.'))return;
     if(!txt){S.script='';start(false);maybeTour();flash('Empty blocks are ready. Paste a script and press Smart split to fill them.');track('storyboard_start',{type:S.type,script:false});return;}
     S.script=txt;S.chips=chipsFrom(txt);sel={};
     if(S.chips.length<2||S.chips.length>140||txt.length>9000){start(false);flash(S.chips.length<2?'The script is too short for a smart split: the standard split is used.':'Smart split works with scripts up to about 9,000 characters: the standard split is used.');return;}
-    var total=S.chips.reduce(function(a,c){return a+chipTime(c);},0),body={type:(T()&&T().label)||S.type,parts:seqParts().filter(function(p){return p!=='other';}),
-      lines:S.chips.map(function(c){return {t:c.t,k:c.k==='speech'?'':c.k};}),frames:Math.max(4,Math.min(30,Math.round(total/6)))};
+    var total=S.chips.reduce(function(a,c){return a+chipTime(c);},0),body={type:(T()&&T().label)||S.type,parts:PARTS.map(function(p){return p[0];}).filter(function(p){return p!=='other';}),typical:seqParts(),
+      lines:S.chips.map(function(c){return {t:c.t,k:c.k==='speech'?'':c.k,sp:c.sp||''};}),frames:Math.max(4,Math.min(30,Math.round(total/6)))};
     aiBusy=true;b.disabled=true;b.textContent='Reading your script…';$('sb-msg').textContent='Smart split usually takes 10–20 seconds.';
     var ac=window.AbortController?new AbortController():null,to=setTimeout(function(){ac&&ac.abort();},45000);
     fetch(AI_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:ac&&ac.signal}).then(function(r){return r.json();}).then(function(j){
       if(!j||!j.ok||!j.frames)throw new Error((j&&j.error)||'bad');var rows=fromFrames(j.frames);if(!rows.length)throw new Error('bad');
-      S.rows=cine(rows);renderRows();syncBrief();$('sb-work').scrollIntoView({behavior:'smooth',block:'start'});maybeTour();
+      S.rows=autoRefs(cine(rows));renderRows();syncBrief();$('sb-work').scrollIntoView({behavior:'smooth',block:'start'});maybeTour();
       flash('Split by meaning into '+rows.length+' frames with suggested shots and camera moves. Check them and adjust anything that does not fit.');track('storyboard_ai',{frames:rows.length,type:S.type});
     }).catch(function(e){var m=e&&e.message;distribute();renderRows();syncBrief();maybeTour();
       flash(m==='limit'?'You have used today’s smart splits on this connection. The standard split is used instead.':m==='slow_down'?'One moment between smart splits, please. The standard split is used for now.':'Smart split is not available right now, so the standard split is used. Try again in a minute.');track('storyboard_ai_fail',{error:m||'net'});
@@ -129,7 +139,7 @@
     $('sb-left').innerHTML=left.length?'<b>'+left.length+'</b> lines not placed yet · about '+mmss(lw/pace('vo')*60):'All lines are placed ✓';}
   function gfxHTML(r){return GFX.map(function(g){var on=!!r.gfx[g[0]];return '<label class="sb-tg'+(on?' on':'')+'"><input type="checkbox" data-gfx="'+g[0]+'"'+(on?' checked':'')+'>'+esc(g[1])+'</label>';}).join('');}
   var SHOTEX={'Detail':'macro','Drone / aerial':'drone','Screen / UI':'ui','Animated scene':'a_2d'};
-  function refsHTML(r){return r.refs.length?'<div class="sb-refs">'+r.refs.map(function(x,i){return '<span><a href="https://www.youtube.com/watch?v='+x.id+'&t='+x.s+'s" target="_blank" rel="noopener nofollow">'+esc(x.l)+': '+esc(x.t)+' @'+mmss(x.s)+'</a><button type="button" data-unref="'+i+'" aria-label="Remove reference">×</button></span>';}).join('')+'</div>':'';}
+  function refsHTML(r){return r.refs.length?'<div class="sb-refs">'+r.refs.map(function(x,i){return '<span'+(x.sug?' class="sug" title="Suggested example: keep it or remove it"':'')+'><a href="https://www.youtube.com/watch?v='+x.id+'&t='+x.s+'s" target="_blank" rel="noopener nofollow">'+(x.sug?'<em>Suggested</em> ':'')+esc(x.l)+': '+esc(x.t)+' @'+mmss(x.s)+'</a><button type="button" data-unref="'+i+'" aria-label="Remove reference">×</button></span>';}).join('')+'</div>':'';}
   function rowHTML(r,i){return '<article class="sb-row" data-row="'+r.id+'">'+
     '<div class="sb-rh"><b class="sb-no">'+(i+1)+'</b><select data-f="part" aria-label="Part of the video">'+opt(PARTS,r.part)+'</select><input class="sb-name" data-f="name" value="'+esc(r.name)+'" placeholder="Rename block" aria-label="Block name"><span class="sb-tc" data-tc></span>'+
     '<label class="sb-dur">sec<input type="number" min="1" step="0.5" data-f="dur" value="'+esc(r.dur)+'" placeholder="auto"></label>'+
@@ -139,7 +149,7 @@
      '<div class="sb-col"><div class="sb-k">Voiceover <em data-wv></em></div><textarea data-f="vo" data-drop="vo" rows="3" placeholder="Drag lines here or type">'+esc(r.vo)+'</textarea><button type="button" class="sb-put" data-put="vo">+ add selected lines</button></div>'+
      '<div class="sb-col"><div class="sb-k">On camera <em data-wc></em></div><select data-f="who" aria-label="Who speaks on camera">'+opt(WHO,r.who)+'</select><textarea data-f="cam" data-drop="cam" rows="2" placeholder="Interview, CEO or presenter lines">'+esc(r.cam)+'</textarea><button type="button" class="sb-put" data-put="cam">+ add selected lines</button></div>'+
      '<div class="sb-col"><div class="sb-k">Shot'+(SHOTEX[r.shot]?' <button type="button" class="sb-exb sb-exs" data-ex="'+SHOTEX[r.shot]+'">Examples</button>':'')+'</div><select data-f="shot" aria-label="Shot size">'+opt(SHOT,r.shot)+'</select><div class="sb-mv"><select data-f="move" aria-label="Camera move">'+opt(MOVE,r.move)+'</select>'+(r.move?'<button type="button" class="sb-exb" data-ex="'+r.move+'">Examples</button>':'')+'</div></div>'+
-     '<div class="sb-col sb-gfx"><div class="sb-k">Graphics <button type="button" class="sb-exb sb-exs" data-exg="1">Examples</button></div><div class="sb-tgs">'+gfxHTML(r)+'</div>'+(r.gfx.typo?'<textarea data-f="typo" data-drop="typo" rows="2" placeholder="Text on screen">'+esc(r.typo)+'</textarea>':'')+'</div>'+
+     '<div class="sb-col sb-gfx"><div class="sb-k">Graphics <button type="button" class="sb-exb sb-exs" data-exg="1">Examples</button></div><div class="sb-tgs">'+gfxHTML(r)+'</div>'+(r.gfx.typo?'<textarea data-f="typo" data-drop="typo" rows="2" placeholder="Text on screen">'+esc(r.typo)+'</textarea>'+(r.typoSug?'<em class="sb-sug">Suggested text: edit or delete it</em>':''):'')+'</div>'+
      '<div class="sb-col"><div class="sb-k">Notes</div><textarea data-f="notes" rows="2" placeholder="Location, props, references">'+esc(r.notes)+'</textarea>'+refsHTML(r)+'</div>'+
     '</div><p class="sb-warn" data-warn></p></article>';}
   function grow(t){t.style.height='auto';t.style.height=Math.min(t.scrollHeight+2,320)+'px';}
@@ -354,7 +364,7 @@
     rows.addEventListener('dragleave',function(e){var z=e.target.closest('[data-drop]');if(z)z.classList.remove('over');});
     rows.addEventListener('drop',function(e){var z=e.target.closest('[data-drop]');if(!z||!drag)return;e.preventDefault();var r=rowOf(z);place(drag,r.id,z.getAttribute('data-drop'));drag=null;});
     document.addEventListener('dragend',function(){drag=null;});
-    rows.addEventListener('input',function(e){var f=e.target.getAttribute('data-f'),r=rowOf(e.target);if(!r||!f)return;if(e.target.tagName==='TEXTAREA')grow(e.target);r[f]=e.target.value;update();syncBrief();});
+    rows.addEventListener('input',function(e){var f=e.target.getAttribute('data-f'),r=rowOf(e.target);if(!r||!f)return;if(f==='typo'&&r.typoSug){r.typoSug=false;var sg=e.target.parentNode.querySelector('.sb-sug');if(sg)sg.remove();}if(e.target.tagName==='TEXTAREA')grow(e.target);r[f]=e.target.value;update();syncBrief();});
     rows.addEventListener('change',function(e){var r=rowOf(e.target);if(!r)return;var f=e.target.getAttribute('data-f');
       if(e.target.hasAttribute('data-gfx')){r.gfx[e.target.getAttribute('data-gfx')]=e.target.checked;renderRows();return;}
       if(e.target.hasAttribute('data-img')){var file=e.target.files[0];if(!file)return;var rd=new FileReader();rd.onload=function(){var im=new Image();im.onload=function(){var w=Math.min(640,im.width),cv=document.createElement('canvas');cv.width=w;cv.height=Math.round(im.height*w/im.width);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);r.img=cv.toDataURL('image/jpeg',0.72);renderRows();};im.src=rd.result;};rd.readAsDataURL(file);track('storyboard_image');return;}

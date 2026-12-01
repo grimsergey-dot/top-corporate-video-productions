@@ -1046,3 +1046,5 @@ body.sb-has-sel .sb-put{display:block}
   .sbp-kit h2{font-size:11pt;margin:0 0 5px}.sbp-kit ul{columns:2;column-gap:24px;margin:0;padding-left:13px;font-size:8.3pt;line-height:1.45}.sbp-kit li span{color:#6B5C99}
   .sbp-ft{font-size:7.5pt;color:#6B5C99;margin-top:10px;text-align:right}
 }
+.sb-refs span.sug{background:#FFF8E6;border-color:#FFE19A}.sb-refs span.sug em{font-style:normal;font-weight:700;color:#8A5A00;margin-right:2px}
+.sb-sug{display:block;font-style:normal;font-size:11px;color:#8A5A00;margin-top:3px}
