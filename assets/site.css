@@ -1051,3 +1051,9 @@ body.sb-has-sel .sb-put{display:block}
 .sb-selbtn{position:absolute;z-index:7000;background:#1C0A45;color:#fff;border:0;border-radius:999px;padding:7px 14px;font:600 13px Inter,sans-serif;box-shadow:0 8px 24px rgba(28,10,69,.3);cursor:pointer}.sb-selbtn:hover{background:#5B3BEB}.sb-selbtn[hidden]{display:none}
 .sb-gopen{margin-left:8px;vertical-align:middle}
 .sb-spin{display:inline-block;width:12px;height:12px;border:2px solid #CFC4FF;border-top-color:#5B3BEB;border-radius:50%;margin-right:8px;vertical-align:-1px;animation:sbspin .8s linear infinite}@keyframes sbspin{to{transform:rotate(360deg)}}
+.sb-rg{grid-template-columns:150px minmax(0,1.5fr) repeat(3,minmax(0,1fr))}
+@media (max-width:1200px){.sb-rg{grid-template-columns:140px repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.sb-rg{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.sb-rg{grid-template-columns:1fr}}
+.sb-words select{margin-bottom:6px}.sb-wl{font-size:12px;font-weight:600;color:#6B5C99;margin:0 0 4px}.sb-words textarea+select{margin-top:8px}
+.sb-k i{font-style:normal;text-transform:none;letter-spacing:0;color:#6B5C99;font-weight:500}

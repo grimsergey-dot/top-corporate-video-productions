@@ -100,7 +100,7 @@
     var r=t.getBoundingClientRect();selB.style.left=(r.left+scrollX)+'px';selB.style.top=(selUp?r.top+scrollY-38:r.bottom+scrollY+6)+'px';selB.hidden=false;selAt=t;}
   function selMove(){var t=selAt;if(!t)return;var r=rowOf(t),f=t.getAttribute('data-f');if(!r)return selHide();
     var v=t.value,a=t.selectionStart,b=t.selectionEnd,pre=v.slice(0,a).trim(),mid=v.slice(a,b).trim(),post=v.slice(b).trim(),i=S.rows.indexOf(r),add=[],at,up=selDir(v,a,b);
-    function mk(txt){var n=newRow(r.part);n.who=r.who;n[f]=txt;if(f==='typo')n.gfx.typo=true;return n;}
+    function mk(txt){var n=newRow(r.part);n.who=r.who;n.dm=r.dm;n[f]=txt;if(f==='typo')n.gfx.typo=true;return n;}
     if(up){if(pre)add.push(mk(pre));add.push(mk(mid));r[f]=post;at=i;}
     else{r[f]=pre;add.push(mk(mid));if(post)add.push(mk(post));at=i+1;}
     S.rows.splice.apply(S.rows,[at,0].concat(add));
@@ -147,7 +147,7 @@
   function sents(t){return (String(t||'').match(/[^.!?…]+[.!?…]+["”’')\]]*|[^.!?…]+$/g)||[]).map(function(x){return x.trim();}).filter(Boolean);}
   function moveLine(r,dir){var i=S.rows.indexOf(r),o=S.rows[i+(dir<0?-1:1)];if(!o)return;var f=r.vo?'vo':(r.cam?'cam':'');if(!f)return;var a=sents(r[f]);if(!a.length)return;
     if(dir<0){var x=a.shift();o[f]=(o[f]?o[f]+' ':'')+x;}else{var y=a.pop();o[f]=y+(o[f]?' '+o[f]:'');}r[f]=a.join(' ');renderRows();}
-  function splitRow(r){var i=S.rows.indexOf(r),n=newRow(r.part);n.who=r.who;n.name=r.name;['vo','cam'].forEach(function(f){var a=sents(r[f]);if(a.length<2)return;var h=Math.ceil(a.length/2);r[f]=a.slice(0,h).join(' ');n[f]=a.slice(h).join(' ');});S.rows.splice(i+1,0,n);renderRows();}
+  function splitRow(r){var i=S.rows.indexOf(r),n=newRow(r.part);n.who=r.who;n.dm=r.dm;n.name=r.name;['vo','cam'].forEach(function(f){var a=sents(r[f]);if(a.length<2)return;var h=Math.ceil(a.length/2);r[f]=a.slice(0,h).join(' ');n[f]=a.slice(h).join(' ');});S.rows.splice(i+1,0,n);renderRows();}
   function dur(r){var a=wc(r.vo)/pace('vo')*60+wc(r.cam)/pace(r.who)*60,need=Math.max(2,a);return {need:need,d:(+r.dur>0?+r.dur:need)};}
   /* ---------- render ---------- */
   function opt(list,val){return list.map(function(o){var v=Array.isArray(o)?o[0]:o,l=Array.isArray(o)?o[1]:(o||'—');return '<option value="'+esc(v)+'"'+(v===val?' selected':'')+'>'+esc(l)+'</option>';}).join('');}
@@ -160,15 +160,23 @@
   function gfxHTML(r){return GFX.map(function(g){var on=!!r.gfx[g[0]];return '<label class="sb-tg'+(on?' on':'')+'"><input type="checkbox" data-gfx="'+g[0]+'"'+(on?' checked':'')+'>'+esc(g[1])+'</label>';}).join('');}
   var SHOTEX={'Detail':'macro','Drone / aerial':'drone','Screen / UI':'ui','Animated scene':'a_2d'};
   function refsHTML(r){return r.refs.length?'<div class="sb-refs">'+r.refs.map(function(x,i){return '<span'+(x.sug?' class="sug" title="Suggested example: keep it or remove it"':'')+'><a href="https://www.youtube.com/watch?v='+x.id+'&t='+x.s+'s" target="_blank" rel="noopener nofollow">'+(x.sug?'<em>Suggested</em> ':'')+esc(x.l)+': '+esc(x.t)+' @'+mmss(x.s)+'</a><button type="button" data-unref="'+i+'" aria-label="Remove reference">×</button></span>';}).join('')+'</div>':'';}
+  var DEL=[['vo','Voiceover'],['interviews','Interview'],['on-camera presenter','Presenter'],['actors/dialogue','Actors']];
+  function camLab(r){return (WHO.find(function(w){return w[0]===r.who;})||['','On camera'])[1];}
+  function dmode(r){return r.dm||(r.cam&&!r.vo?r.who:'vo');}
+  function wordsHTML(r){var dm=dmode(r),h='<div class="sb-col sb-words"><div class="sb-k">Words <em data-wv></em></div>';
+    if(r.vo&&r.cam){h+='<div class="sb-wl">Voiceover</div><textarea data-f="vo" data-drop="vo" rows="2">'+esc(r.vo)+'</textarea>'+
+      '<select data-f="who" aria-label="Who speaks on camera">'+opt(WHO,r.who)+'</select><textarea data-f="cam" data-drop="cam" rows="2">'+esc(r.cam)+'</textarea>';}
+    else{var f=dm==='vo'?'vo':'cam';h+='<select data-f="dm" aria-label="Who says these words">'+opt(DEL,dm)+'</select><textarea data-f="'+f+'" data-drop="'+f+'" rows="3" placeholder="'+(f==='vo'?'Heard over the pictures. Drag script lines here or type':'Said on camera. Drag script lines here or type')+'">'+esc(r[f])+'</textarea>'+
+      '<button type="button" class="sb-put" data-put="'+f+'">+ add selected lines</button>';}
+    return h+'</div>';}
   function rowHTML(r,i){return '<article class="sb-row" data-row="'+r.id+'">'+
     '<div class="sb-rh"><b class="sb-no">'+(i+1)+'</b><select data-f="part" aria-label="Part of the video">'+opt(PARTS,r.part)+'</select><input class="sb-name" data-f="name" value="'+esc(r.name)+'" placeholder="Rename block" aria-label="Block name"><span class="sb-tc" data-tc></span>'+
     '<label class="sb-dur">sec<input type="number" min="1" step="0.5" data-f="dur" value="'+esc(r.dur)+'" placeholder="auto"></label>'+
     '<span class="sb-rb"><button type="button" data-act="pull" title="Move the first line to the previous block" aria-label="Move first line to previous block">⤒</button><button type="button" data-act="push" title="Move the last line to the next block" aria-label="Move last line to next block">⤓</button><button type="button" data-act="split" title="Split this block into two frames" aria-label="Split block">✂</button><button type="button" data-act="up" aria-label="Move up">↑</button><button type="button" data-act="down" aria-label="Move down">↓</button><button type="button" data-act="add" aria-label="Insert frame below">+</button><button type="button" data-act="del" aria-label="Delete frame">×</button></span></div>'+
     '<div class="sb-rg">'+
      '<div class="sb-img" data-drop-img><input type="file" accept="image/*" data-img aria-label="Add a frame image">'+(r.img?'<img src="'+r.img+'" alt=""><button type="button" class="sb-rmimg" data-act="rmimg" aria-label="Remove image">×</button>':'<span>+ image</span>')+'</div>'+
-     '<div class="sb-col"><div class="sb-k">Voiceover <em data-wv></em></div><textarea data-f="vo" data-drop="vo" rows="3" placeholder="Drag lines here or type">'+esc(r.vo)+'</textarea><button type="button" class="sb-put" data-put="vo">+ add selected lines</button></div>'+
-     '<div class="sb-col"><div class="sb-k">On camera <em data-wc></em></div><select data-f="who" aria-label="Who speaks on camera">'+opt(WHO,r.who)+'</select><textarea data-f="cam" data-drop="cam" rows="2" placeholder="Interview, CEO or presenter lines">'+esc(r.cam)+'</textarea><button type="button" class="sb-put" data-put="cam">+ add selected lines</button></div>'+
-     '<div class="sb-col"><div class="sb-k">Shot'+(SHOTEX[r.shot]?' <button type="button" class="sb-exb sb-exs" data-ex="'+SHOTEX[r.shot]+'">Examples</button>':'')+'</div><select data-f="shot" aria-label="Shot size">'+opt(SHOT,r.shot)+'</select><div class="sb-mv"><select data-f="move" aria-label="Camera move">'+opt(MOVE,r.move)+'</select>'+(r.move?'<button type="button" class="sb-exb" data-ex="'+r.move+'">Examples</button>':'')+'</div></div>'+
+     wordsHTML(r)+
+     '<div class="sb-col"><div class="sb-k">'+(r.vo&&r.cam?'Shot':dmode(r)==='vo'?'Shot <i>(B-roll)</i>':'Shot <i>of the speaker</i>')+(SHOTEX[r.shot]?' <button type="button" class="sb-exb sb-exs" data-ex="'+SHOTEX[r.shot]+'">Examples</button>':'')+'</div><select data-f="shot" aria-label="Shot size">'+opt(SHOT,r.shot)+'</select><div class="sb-mv"><select data-f="move" aria-label="Camera move">'+opt(MOVE,r.move)+'</select>'+(r.move?'<button type="button" class="sb-exb" data-ex="'+r.move+'">Examples</button>':'')+'</div></div>'+
      '<div class="sb-col sb-gfx"><div class="sb-k">Graphics <button type="button" class="sb-exb sb-exs" data-exg="1">Examples</button></div><div class="sb-tgs">'+gfxHTML(r)+'</div>'+(r.gfx.typo?'<textarea data-f="typo" data-drop="typo" rows="2" placeholder="Text on screen">'+esc(r.typo)+'</textarea>'+(r.typoSug?'<em class="sb-sug">Suggested text: edit or delete it</em>':''):'')+'</div>'+
      '<div class="sb-col"><div class="sb-k">Notes</div><textarea data-f="notes" rows="2" placeholder="Location, props, references">'+esc(r.notes)+'</textarea>'+refsHTML(r)+'</div>'+
     '</div><p class="sb-warn" data-warn></p></article>';}
@@ -177,7 +185,7 @@
   function update(){var t=T(),acc=0,parts={},hookEnd=null,firstNonHook=false;
     S.rows.forEach(function(r){var el=document.querySelector('[data-row="'+r.id+'"]'),x=dur(r);if(!el)return;
       el.querySelector('[data-tc]').textContent=mmss(acc)+'–'+mmss(acc+x.d)+' · '+(Math.round(x.d*2)/2)+' s';
-      el.querySelector('[data-wv]').textContent=r.vo?wc(r.vo)+' words':'';el.querySelector('[data-wc]').textContent=r.cam?wc(r.cam)+' words':'';
+      var nw=wc(r.vo)+wc(r.cam);el.querySelector('[data-wv]').textContent=nw?nw+' words':'';
       var w='';if(+r.dur>0&&x.need>+r.dur+0.5)w='Too many words for '+r.dur+' s: the lines need about '+(Math.round(x.need*2)/2)+' s at a real pace.';
       el.querySelector('[data-warn]').textContent=w;
       parts[r.part]=(parts[r.part]||0)+x.d;acc+=x.d;
@@ -235,8 +243,8 @@
     tcvpModal.open('https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&start='+s,t,box);track('storyboard_example_play',{tech:exFor&&exFor.key});}
   /* one-time tour */
   var TOUR=[[function(){return document.querySelector('#sb-rows .sb-rh');},'Your frames','Each frame is one picture in the video. Here you see its part of the story and when it plays. Rename it, split it (✂) or add a new one (+). To give part of the text its own frame, select it: a selection near the start moves to a new frame above, near the end to a new frame below.'],
-    [function(){var x=document.querySelector('#sb-rows [data-f=vo]');return x&&x.closest('.sb-col');},'Voiceover and on camera','Your script lines land here. Voiceover is heard over the pictures. On camera is said by someone we see: an interview, a CEO or a presenter.'],
-    [function(){var x=document.querySelector('#sb-rows [data-f=shot]');return x&&x.closest('.sb-col');},'Shot and camera move','Shot is how close the camera is: Wide shows the place, Medium the person, Close-up the face, Detail the hands or the product. Below it is how the camera moves: tripod, slider, handheld, gimbal or drone. Smart split suggested both; change them freely.'],
+    [function(){return document.querySelector('#sb-rows .sb-words');},'Words: voiceover or on camera','The frame’s words go here. Choose who says them: Voiceover is heard over the pictures; Interview, Presenter or Actors are people we see saying it. Switching moves the text for you.'],
+    [function(){var x=document.querySelector('#sb-rows [data-f=shot]');return x&&x.closest('.sb-col');},'Shot and camera move','Shot is how close the camera is: Wide shows the place, Medium the person, Close-up the face, Detail the hands or the product. With voiceover, the shot is the B-roll we see while the voice plays; on camera, it is how we frame the speaker. Below it is how the camera moves. Smart split suggested both; change them freely.'],
     [function(){return document.querySelector('#sb-rows .sb-gfx');},'Graphics','What is added in editing: text on screen, infographics, maps, app screens, split screen or 3D.'],
     [function(){return document.querySelector('#sb-rows [data-exg]');},'Examples','Every shot, move and graphic has real corporate videos that start right where the technique shows. Like one? Press “Add to this frame” in the list or under the video, and the crew gets it as a reference.'],
     [function(){var x=document.querySelector('#sb-rows [data-f=notes]');return x&&x.closest('.sb-col');},'Notes','What we see in the frame, the location and props. Smart split writes a first idea here; examples you add appear below it.'],
@@ -260,7 +268,7 @@
   function sbText(){var acc=0;return S.rows.map(function(r,i){var x=dur(r),s='#'+(i+1)+' '+mmss(acc)+'-'+mmss(acc+x.d)+' '+(r.name||PLAB[r.part]);acc+=x.d;
     if(r.shot||r.move)s+=' | '+[r.shot,(MOVE.find(function(m){return m[0]===r.move;})||['',''])[1]].filter(Boolean).join(', ');
     var g=GFX.filter(function(q){return r.gfx[q[0]];}).map(function(q){return q[1];});if(g.length)s+=' | GFX: '+g.join(', ');
-    if(r.vo)s+='\n  VO: '+r.vo;if(r.cam)s+='\n  ON CAMERA: '+r.cam;if(r.typo)s+='\n  ON SCREEN: '+r.typo;if(r.notes)s+='\n  NOTES: '+r.notes;
+    if(r.vo)s+='\n  VO: '+r.vo;if(r.cam)s+='\n  '+camLab(r).toUpperCase()+' ON CAMERA: '+r.cam;if(r.typo)s+='\n  ON SCREEN: '+r.typo;if(r.notes)s+='\n  NOTES: '+r.notes;
     r.refs.forEach(function(x){s+='\n  REF: '+x.l+' https://www.youtube.com/watch?v='+x.id+'&t='+x.s+'s';});return s;}).join('\n')+kit().map(function(x,i){return (i?'':'\nSHOOT KIT')+'\n  '+x[0]+' ('+fr(x[1]).toLowerCase()+')';}).join('');}
   var PCOL={hook:'#E8A400',problem:'#B9A9FF',story:'#E0457B',solution:'#5B3BEB',value:'#2B1078',close:'#6B5C99',other:'#CFC4FF'};
   function printView(bl){var acc=0,t=T(),look=[S.grade&&D.ex[S.grade]&&D.ex[S.grade].l,S.light&&D.ex[S.light]&&D.ex[S.light].l,S.anim&&D.ex[S.anim]&&D.ex[S.anim].l].filter(Boolean),tot=S.rows.reduce(function(a,r){return a+dur(r).d;},0);
@@ -277,7 +285,7 @@
         '<div class="sbp-im"'+(bl?' style="background:#fff"':'')+'>'+(r.img?'<img src="'+r.img+'" alt="">':see?'<p>'+esc(see)+'</p>':'')+'</div>'+
         (bl?'<div class="sbp-chips"><span>Shot ________</span><span>Camera ________</span></div><div class="sbp-lines"><i></i><i></i><i></i></div>':
         ((r.shot||mv||g.length)?'<div class="sbp-chips">'+(r.shot?'<span>'+esc(r.shot)+'</span>':'')+(mv&&mv!=='—'?'<span>'+esc(mv)+'</span>':'')+g.map(function(q){return '<span class="g">'+esc(q)+'</span>';}).join('')+'</div>':'')+
-        (r.vo?'<p><u>VO</u>'+esc(r.vo)+'</p>':'')+(r.cam?'<p><u>On camera</u>'+esc(r.cam)+'</p>':'')+(r.typo?'<p><u>On screen</u>'+esc(r.typo)+'</p>':'')+(notes?'<p class="sbp-n"><u>Notes</u>'+esc(notes)+'</p>':'')+
+        (r.vo?'<p><u>VO</u>'+esc(r.vo)+'</p>':'')+(r.cam?'<p><u>'+esc(camLab(r))+'</u>'+esc(r.cam)+'</p>':'')+(r.typo?'<p><u>On screen</u>'+esc(r.typo)+'</p>':'')+(notes?'<p class="sbp-n"><u>Notes</u>'+esc(notes)+'</p>':'')+
         (r.refs.length?'<p class="sbp-r"><u>Refs</u>'+r.refs.map(function(z){return esc(z.l)+' <span>youtu.be/'+z.id+'?t='+z.s+'</span>';}).join(' · ')+'</p>':''))+'</article>';acc+=x.d;});
     h+='</div>';
     var K=bl?[]:kit();if(K.length)h+='<section class="sbp-kit"><h2>Shoot kit</h2><ul>'+K.map(function(x){return '<li>'+esc(x[0])+' <span>'+fr(x[1]).toLowerCase()+'</span></li>';}).join('')+'</ul></section>';
@@ -324,7 +332,7 @@
       h+='<tr><td '+td+'><b>'+(i+1)+'</b><br>'+mmss(acc)+'–'+mmss(acc+x.d)+'<br><span style="color:#5B3BEB">'+esc(r.name||PLAB[r.part])+'</span></td>'+
         '<td '+td+'>'+(r.img?'<img src="'+r.img+'" width="200"><br>':'')+(see?'<i>'+esc(see)+'</i>':'')+'</td>'+
         '<td '+td+'>'+esc([r.shot,mv&&mv!=='—'?mv:''].filter(Boolean).join(', '))+(g.length?'<br><span style="color:#6B4A00">Graphics: '+esc(g.join(', '))+'</span>':'')+'</td>'+
-        '<td '+td+'>'+(r.vo?'<b>VO:</b> '+esc(r.vo)+'<br>':'')+(r.cam?'<b>On camera:</b> '+esc(r.cam)+'<br>':'')+(r.typo?'<b>On screen:</b> '+esc(r.typo):'')+'</td>'+
+        '<td '+td+'>'+(r.vo?'<b>VO:</b> '+esc(r.vo)+'<br>':'')+(r.cam?'<b>'+camLab(r)+':</b> '+esc(r.cam)+'<br>':'')+(r.typo?'<b>On screen:</b> '+esc(r.typo):'')+'</td>'+
         '<td '+td+'>'+esc(notes)+(r.refs.length?(notes?'<br>':'')+r.refs.map(function(z){return '<a href="'+yt(z)+'">'+esc(z.l+': '+z.t)+' @'+mmss(z.s)+'</a>';}).join('<br>'):'')+'</td></tr>';acc+=x.d;});
     h+='</table>';var K=kit();if(K.length)h+='<h2 style="font-size:14pt">Shoot kit</h2><ul>'+K.map(function(x){return '<li>'+esc(x[0])+' <span style="color:#6B5C99">('+fr(x[1]).toLowerCase()+')</span></li>';}).join('')+'</ul>';
     return h+'<p style="color:#6B5C99;font-size:8pt">Made with the free video storyboard template at <a href="https://topcorporatevideoproduction.com/video-storyboard-template/">topcorporatevideoproduction.com</a></p></body></html>';}
@@ -403,6 +411,7 @@
     rows.addEventListener('change',function(e){var r=rowOf(e.target);if(!r)return;var f=e.target.getAttribute('data-f');
       if(e.target.hasAttribute('data-gfx')){r.gfx[e.target.getAttribute('data-gfx')]=e.target.checked;renderRows();return;}
       if(e.target.hasAttribute('data-img')){var file=e.target.files[0];if(!file)return;var rd=new FileReader();rd.onload=function(){var im=new Image();im.onload=function(){var w=Math.min(640,im.width),cv=document.createElement('canvas');cv.width=w;cv.height=Math.round(im.height*w/im.width);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);r.img=cv.toDataURL('image/jpeg',0.72);renderRows();};im.src=rd.result;};rd.readAsDataURL(file);track('storyboard_image');return;}
+      if(f==='dm'){var v=e.target.value;if(v==='vo'){if(r.cam&&!r.vo){r.vo=r.cam;r.cam='';}}else{r.who=v;if(r.vo&&!r.cam){r.cam=r.vo;r.vo='';}}r.dm=v;renderRows();track('storyboard_delivery',{mode:v});return;}
       if(f==='part'||f==='move'||f==='who'||f==='shot'){r[f]=e.target.value;renderRows();}});
     rows.addEventListener('click',function(e){var r=rowOf(e.target);if(!r)return;var a=e.target.getAttribute('data-act'),i=S.rows.indexOf(r);
       if(a==='del'){if((r.vo||r.cam||r.img)&&!confirm('Delete frame '+(i+1)+'?'))return;S.chips.forEach(function(c){if(c.used===r.id)c.used='';});S.rows.splice(i,1);renderRows();syncBrief();return;}
