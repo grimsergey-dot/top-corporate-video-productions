@@ -75,7 +75,7 @@
       var v=String(f.visual||'').replace(/\[[^\]]*\]/g,'').replace(/\s+/g,' ').trim();if(v)r.notes='We see: '+v;
       for(var k=f.s;k<end;k++){var c=ch[k];if(!c)continue;if(c.k==='screen'){r.typo=(r.typo?r.typo+' ':'')+c.t;r.gfx.typo=true;}else if(c.k==='cam'){r.cam=(r.cam?r.cam+' ':'')+c.t;}else{r.vo=(r.vo?r.vo+' ':'')+c.t;}c.used=r.id;}
       if(r.shot==='Screen / UI')r.gfx.ui=true;
-      var on=String(f.onscreen||'').trim();if(on&&!r.typo){r.typo=on;r.gfx.typo=true;r.typoSug=true;}
+      var on=String(f.onscreen||'').trim();if(on&&on===on.toUpperCase()&&/[A-Z]{3}/.test(on)&&!/\d/.test(on))on=on.toLowerCase().replace(/(^|[\s,(\-\/])([a-z])/g,function(m,p1,c){return p1+c.toUpperCase();});if(on&&!r.typo){r.typo=on;r.gfx.typo=true;r.typoSug=true;}
       if(r.vo||r.cam||r.typo)rows.push(r);});
     return rows;}
   /* one suggested example per frame, from TCVP's analysed videos (no AI) */
