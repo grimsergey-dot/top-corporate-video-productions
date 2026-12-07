@@ -82,7 +82,7 @@
       frame.innerHTML=src?'<iframe src="'+src+'" title="'+(title||'Showreel')+'" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>':'';frame.hidden=!src;
       var old=modal.querySelector('.vinfo');if(old)old.remove();
       if(extra){modal.appendChild(extra);modal.classList.add('has-info');}else modal.classList.remove('has-info');
-      modal.hidden=false;document.body.style.overflow='hidden';requestAnimationFrame(function(){modal.classList.add('show');});
+      modal.hidden=false;modal.scrollTop=0;document.body.style.overflow='hidden';requestAnimationFrame(function(){modal.classList.add('show');});
       ppAttach(src,title,extra);}
     /* ---------- video passport (AI analysis data, lazy-loaded) ---------- */
     var PPp=null;

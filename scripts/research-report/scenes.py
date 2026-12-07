@@ -8,8 +8,8 @@ weave=f'''<div style="position: relative; aspect-ratio: 1000 / 540; container-ty
 <div style="{BIG}">89%</div>
 <img src="{N['mega2']}" alt="" style="position: absolute; left: -4.500%; top: 25%; width: 33%; height: auto">
 <img src="{N['phone2']}" alt="" style="position: absolute; left: 50%; top: 15.700%; width: 19%; height: auto">
-<div aria-hidden="true" style="position: absolute; inset: 0; clip-path: inset(0 67% 51.700% 0)"><div style="{BIG}">89%</div></div>
-<div aria-hidden="true" style="position: absolute; inset: 0; clip-path: inset(0 0 0 57.300%)"><div style="{BIG}">89%</div></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; clip-path: inset(0 67.7% 0 0)"><div style="{BIG}">89%</div></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; clip-path: inset(0 0 0 57.55%)"><div style="{BIG}">89%</div></div>
 <img src="{N['coins2']}" alt="" style="position: absolute; left: 76%; top: 58.300%; width: 23.500%; height: auto">
 {star(34.5,12,3)}{star(46,84,2.2,'#5B3BEB')}{star(74,8,2.6,'#5B3BEB')}{star(2,14,2)}{star(96,40,2)}
 </div>'''

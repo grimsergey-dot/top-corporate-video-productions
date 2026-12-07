@@ -50,7 +50,7 @@ Local check: copy the repo to `/tmp/site`, then `python3 scripts/research-report
 - Icons: light, airy, white + lavender with a thin dark outline, slightly volumetric and rich in detail.
 - Videos are never placed inside an illustration.
 
-**Woven number.** Big figure in Unbounded 300 (thin), light icons. Icons pass behind some glyphs and in front of others and stick out beyond the word: icon `<img>` over the text, then copies of the text with `clip-path: inset()` redrawn above the icon where the glyph must be in front. An icon may never cover a whole digit.
+**Woven number.** Big figure in Unbounded 300 (thin), light icons. An icon never cuts a glyph: for each icon–glyph pair there is one layer order (the icon is wholly behind that glyph or wholly in front of it), and the order changes only between glyphs. Implementation: icon `<img>` over the text, then copies of the text clipped to full-height columns of whole glyphs (`clip-path: inset(0 R% 0 L%)`, boundaries in the gaps between glyphs, measured from the font) redrawn above the icon. No horizontal clip lines through a glyph. An icon may never cover a whole digit, and icons stick out beyond the word.
 
 **Videos.**
 - Every text block has its own row of videos ("Watch"), 4 per row, picked from the analyzed set.
@@ -59,6 +59,8 @@ Local check: copy the repo to `/tmp/site`, then `python3 scripts/research-report
 - "Video examples" section: all analyzed videos, category chips with counts, like the site's examples pages.
 - Any thumbnail opens the site popup: `tcvpModal.open(embed, title, .vinfo)` + "Save to my brief" (`tcvpShortlist.button`) + Video passport from `assets/passport.json`. No inline iframes.
 - Only videos that return 200 from YouTube oEmbed. Unlisted ad videos get a descriptive title and the channel label "YouTube ad, unlisted".
+
+**Page order.** Hero (SEO H1, ~60-word lede with keywords in the first two sentences, three facts, byline with data period and update date) → About → Video examples (4 rows + "Load more videos", category chips) → What to learn (lessons as numbered cards) → the rest of the report. `TOP=['examples','lessons']` in `data.py` moves sections up. Title ≤60 characters, description ≤160.
 
 **Order of work.** Desktop first, published to the live page (`noindex` until approved), comments from the live page, then mobile.
 

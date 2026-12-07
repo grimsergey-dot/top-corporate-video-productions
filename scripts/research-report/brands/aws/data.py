@@ -1,10 +1,13 @@
 # Brand data for the report template (AWS). Content lives in content/*.md; this file holds structured blocks.
 BRAND='AWS'
 SLUG='aws-video-marketing-strategy'
-TITLE='AWS Video Marketing Strategy: Ads, Commercials and What Earns Views (2026)'
-DESC='How AWS uses video: commercials and TV campaigns, YouTube, LinkedIn and Instagram ads, sports, Twitch. 2,515 videos analyzed; 89% of YouTube views come from 36 promoted videos.'
-H1='AWS Video Marketing Strategy: the ads, the commercials and what earns views'
-LEDE='AWS publishes about 2,500 YouTube videos and nearly 300 Reels a year, runs a global TV campaign and works with five sports leagues. Most of the reach is bought. The organic audience comes from teaching.'
+TITLE='AWS Video Marketing Strategy: Ads, Commercials & Data (2026)'
+DESC='We analyzed 2,515 AWS YouTube videos, 291 Reels, LinkedIn ads and TV commercials: what AWS pays to promote, what earns views, and what B2B marketers can copy.'
+H1='AWS Video Marketing Strategy: Commercials, Ads and What Actually Earns Views'
+LEDE='How does AWS use video marketing? We analyzed a full year of AWS video — 2,515 YouTube videos, 291 Instagram Reels, 122 LinkedIn video ads and its TV commercials. The short answer: AWS runs video like a media company. Most of its reach is paid, the best organic views come from developer education, and its brand line “AWS is How” has run since 2018. Here is what B2B marketers can copy.'
+FACTS=['<b>36 of 2,515</b> videos drive <b>89%</b> of YouTube views','<b>$200M+</b> brand ad budget','Organic median: <b>~830</b> views']
+BYLINE='Lava Media research · Data: Dec 3, 2025 – Dec 3, 2026 · Updated Dec 7, 2026'
+TOP=['examples','lessons']
 PERIOD='Data: Dec 3, 2025 – Dec 3, 2026'
 SERIES='B2B video research · 01 of 10'
 HERO=dict(num='89%',pp='36 promoted videos',po='2,479 organic videos',cap_mid='bring <strong>89% of all views</strong>. The other',cap_end='share the remaining 11%.',paid=89)

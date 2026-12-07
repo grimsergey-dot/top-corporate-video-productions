@@ -99,7 +99,7 @@ def gallery():
     ids=sorted(VV,key=lambda k:(order[VV[k]['cat']],-(VV[k]['v'] or 0)))
     catn=dict(VID['cats'])
     cards=''.join(vcard(i,f'<span class="vr-tag">{E_(catn[VV[i]["cat"]])}</span>') for i in ids)
-    return f'<p class="vr-gal-i">All {len(VV)} AWS videos on YouTube that we broke down for this report. Click any video to play it and see its passport: format, length, hook, structure and story beats.</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal">{cards}</div>'
+    return f'<p class="vr-gal-i">All {len(VV)} AWS videos on YouTube that we broke down for this report. Click any video to play it and see its passport: format, length, hook, structure and story beats.</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
 def storyboards():
     o='<div class="vr-sb">'
     for sb in D['STORYBOARDS']:
@@ -192,7 +192,7 @@ def watch(sid):
 def volume():
     v=D['VOLUME']
     BIG3='position:absolute;left:6%;top:15.22%;font-family:Unbounded,system-ui,sans-serif;font-weight:300;font-size:24.66cqw;line-height:1;letter-spacing:-0.02em;white-space:nowrap;color:#1C0A45'
-    w=f'''<div class="vr-w3" style="position:relative;aspect-ratio:1000/500;container-type:inline-size"><div style="{BIG3}">{v["num"]}</div><img src="img/reel.webp" alt="" style="position:absolute;left:-2%;top:36%;width:22%;height:auto"><img src="img/clap.webp" alt="" style="position:absolute;left:60.5%;top:4%;width:15%;height:auto"><div aria-hidden="true" style="position:absolute;inset:0;clip-path:inset(0 72% 52% 0)"><div style="{BIG3}">{v["num"]}</div></div><div aria-hidden="true" style="position:absolute;inset:0;clip-path:inset(0 0 0 71.8%)"><div style="{BIG3}">{v["num"]}</div></div><img src="img/cam.webp" alt="" style="position:absolute;left:79%;top:53%;width:21%;height:auto"></div>'''
+    w=f'''<div class="vr-w3" style="position:relative;aspect-ratio:1000/500;container-type:inline-size"><div style="{BIG3}">{v["num"]}</div><img src="img/reel.webp" alt="" style="position:absolute;left:-2%;top:36%;width:22%;height:auto"><img src="img/clap.webp" alt="" style="position:absolute;left:60.5%;top:4%;width:15%;height:auto"><div aria-hidden="true" style="position:absolute;inset:0;clip-path:inset(0 74.85% 0 0)"><div style="{BIG3}">{v["num"]}</div></div><div aria-hidden="true" style="position:absolute;inset:0;clip-path:inset(0 0 0 72.63%)"><div style="{BIG3}">{v["num"]}</div></div><img src="img/cam.webp" alt="" style="position:absolute;left:79%;top:53%;width:21%;height:auto"></div>'''
     return f'<figure class="vr-vol"><div class="vr-vol-l">{w}<figcaption class="disp">{E_(v["cap"])}</figcaption></div><div class="vr-vol-r">{nstats(v["stats"])}</div></figure>'
 def lead(x):
     m=re.match(r'^\*\*(.+?)\*\*\s*(.*)$',x,re.S)
@@ -219,7 +219,7 @@ def lessons_scene():
     return f'<figure class="vr-ph"><img src="img/{c["img"]}.webp" alt="" loading="lazy"><div class="vr-ph-t"><p class="disp">{E_(c["title"])}</p><div class="vr-ph-n">{st}</div></div></figure>'
 ABOUT_OPEN='<div class="vr-about"><img src="img/edit.webp" alt="" loading="lazy"><div class="vr-about-t">'
 def closer(sid):
-    return (watch('about') if sid=='about' else '')+'</section>'
+    return '</section>'
 
 def table(rows):
     head=[c.strip() for c in rows[0].strip().strip('|').split('|')]
@@ -287,6 +287,8 @@ def render(md):
             j=i; items=[]
             while j<len(lines) and re.match(r'\d+\. ',lines[j]): items.append(re.sub(r'^\d+\. ','',lines[j])); j+=1
             if cur=='card': out.append(keyfindings(items)); i=j; continue
+            if cur=='lessons':
+                out.append('<div class="vr-ls">'+''.join(f'<article><b class="vr-ls-n">{k:02d}</b><h4 class="disp">{inline(lead(x)[0]).rstrip(".")}</h4><p>{inline(lead(x)[1])}</p></article>' for k,x in enumerate(items,1))+'</div>'); i=j; continue
             out.append('<ol class="vr-ol">'+''.join(f'<li><div>{inline(x)}</div></li>' for x in items)+'</ol>'); i=j; continue
         if l.startswith('**Key takeaway.**'):
             out.append(takeaway(l))
@@ -302,11 +304,24 @@ def render(md):
     if open_sec: out.append(closer(cur))
     return '\n'.join(out)
 md='\n'.join(open(f'content/p{k}.md').read() for k in range(1,6))
+def _move(md,ids,after):
+    parts=re.split(r'(?m)^(?=## )',md); mv=[]; rest=[]
+    for p in parts:
+        m=re.match(r'## (?:\d+\. )?(.+?) \{#([\w-]+)\}',p)
+        if m and m.group(2) in ids: mv.append((ids.index(m.group(2)),re.sub(r'^## \d+\. ','## ',p)))
+        else: rest.append(p)
+    mv=[p for _,p in sorted(mv)]; out=[]
+    for p in rest:
+        out.append(p)
+        if re.match(r'## .*\{#%s\}'%after,p): out+= [x if x.endswith('\n') else x+'\n' for x in mv]
+    return ''.join(out)
+md=_move(md,D.get('TOP',[]),'about')
 BODY=render(md)
 CSS=open(os.path.join(HERE,'page.css')).read()
 H=D['HERO']
 def stat(n,l,k): return f'<div class="vr-stat"><div class="vr-stat-t">{pp("Promoted") if k=="p" else po("Organic")}</div><b class="disp" style="color:{"#5B3BEB" if k=="p" else "#1C0A45"}">{n}</b><span>{E_(l,quote=False)}</span></div>'
-toc=''.join(f'<a href="#{i}">{E_(t)}</a>' for i,t in D['NAV'])
+_nav=dict(D['NAV']); _ord=[k for k,_ in D['NAV'] if k not in D.get('TOP',[])]; _ord=_ord[:1]+D.get('TOP',[])+_ord[1:]
+toc=''.join(f'<a href="#{i}">{E_(_nav[i])}</a>' for i in _ord)
 URL=f"https://topcorporatevideoproduction.com/research/{D['SLUG']}/"
 ld={"@context":"https://schema.org","@graph":[
  {"@type":"Article","headline":D['H1'],"description":D['DESC'],"datePublished":"2026-12-07","dateModified":"2026-12-07","inLanguage":"en-US","mainEntityOfPage":URL,"author":{"@type":"Organization","name":"Lava Media","url":"https://lavamedia.us/"},"publisher":{"@id":"https://topcorporatevideoproduction.com/#organization"}},
@@ -335,8 +350,8 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 <div class="chips"><span class="chip">{E_(D['SERIES'])}</span><span class="chip">{E_(D['PERIOD'])}</span></div>
 <h1 class="disp">{E_(D['H1'])}</h1>
 <p class="vr-lede">{E_(D['LEDE'])}</p>
-<div class="vr-cta"><a class="btn btn-dark" href="#card">Read the summary</a><a class="btn btn-ghost" href="#creative">See the storyboards</a></div>
-<p class="vr-by">Research by Lava Media for Top Corporate Video Productions · Published December 7, 2026</p>
+<div class="vr-cta"><a class="btn btn-dark" href="#examples">Watch the videos</a><a class="btn btn-ghost" href="#lessons">What to copy</a></div>
+<p class="vr-by">{E_(D['BYLINE'])}</p>
 </div>
 <figure class="vr-hero-r">
 {WEAVE}
@@ -344,7 +359,7 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 <figcaption>On YouTube, {pp(H['pp'])} {H['cap_mid']} {po(H['po'])} {H['cap_end']}</figcaption>
 </figure>
 </section>
-<section class="vr-stats" aria-label="Summary in four numbers">{''.join(stat(*s) for s in D['STATS'])}</section>
+<section class="vr-facts" aria-label="Three facts from the report">{''.join(f'<div class="disp">{x}</div>' for x in D['FACTS'])}</section>
 <div class="vr-toc"><nav aria-label="Report sections">{toc}</nav></div>
 <div class="vr-grid">
 <article class="vr-main">
@@ -365,7 +380,11 @@ document.addEventListener('click',function(e){var a=e.target.closest('.vr-yt');i
   el.innerHTML='<div class="vi-top"><div><div class="vi-basis" style="font-size:13px">AWS video · from the AWS video marketing report</div></div><div class="vi-actions"><a class="btn btn-ghost" href="'+u+'" target="_blank" rel="noopener">Watch on YouTube ↗</a></div></div><div class="vi-title">'+esc(v[0])+'</div><div class="vi-meta">'+esc(v[1])+'</div>'+(v[2]?'<div class="vi-note">First words: “'+esc(v[2])+'”</div>':'');
   if(window.tcvpShortlist){var ac=el.querySelector('.vi-actions'),im=a.querySelector('img');ac.insertBefore(tcvpShortlist.button({k:'x:yt:'+id,t:v[0],c:'AWS',d:'',sn:'AWS',th:im?im.getAttribute('src'):'',em:em,u:u}),ac.firstChild);}
   window.tcvpModal.open(em,v[0],el);try{window.gtag&&gtag('event','report_video_open',{id:id});}catch(_){}} ,true);
-var bar=document.querySelector('.vr-filter');if(bar)bar.addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(!b)return;var f=b.getAttribute('data-f');bar.querySelectorAll('[data-f]').forEach(function(x){x.classList.toggle('on',x===b);});document.querySelectorAll('.vr-gal .vr-wc').forEach(function(c){c.hidden=!!f&&c.getAttribute('data-cat')!==f;});});
+var bar=document.querySelector('.vr-filter'),gal=document.querySelector('.vr-gal'),more=document.querySelector('.vr-more button');
+if(gal){var step=+gal.getAttribute('data-step')||16,lim=step,flt='';
+  function apply(){var n=0,t=0;gal.querySelectorAll('.vr-wc').forEach(function(c){var ok=!flt||c.getAttribute('data-cat')===flt;if(ok)t++;c.hidden=!(ok&&n<lim);if(ok&&n<lim)n++;});if(more){more.parentNode.hidden=t<=n;more.textContent='Load more videos ('+(t-n)+' left)';}}
+  if(bar)bar.addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(!b)return;flt=b.getAttribute('data-f');lim=step;bar.querySelectorAll('[data-f]').forEach(function(x){x.classList.toggle('on',x===b);});apply();});
+  if(more)more.addEventListener('click',function(){lim+=step;apply();});apply();}
 var links=[].slice.call(document.querySelectorAll('.vr-toc a'));if(!('IntersectionObserver' in window))return;var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.classList.remove('on')});var a=map[en.target.id];if(a){a.classList.add('on');var n=a.parentNode;n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.clientWidth/2}}})},{rootMargin:'-20% 0px -70% 0px'});document.querySelectorAll('.vr-sec').forEach(function(s){io.observe(s)});})();
 </script>'''
 page=page.replace('</body>',js+'\n</body>')
