@@ -338,7 +338,6 @@ ld={"@context":"https://schema.org","@graph":[
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ranking","item":"https://topcorporatevideoproduction.com/"},{"@type":"ListItem","position":2,"name":"AWS video marketing strategy","item":URL}]},
  {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in FAQ]}]}
 head=ref[:ref.index('<title>')]
-head=head.replace('<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">','<meta name="robots" content="noindex,nofollow">')
 tailhead=ref[ref.index('<link rel="icon"'):ref.index('</head>')]
 tailhead=re.sub(r'<script src="/assets/(mybrief|bpick)\.js[^>]*></script>\n?','',tailhead)
 page=f'''{head}<title>{E_(D['TITLE'])}</title>
