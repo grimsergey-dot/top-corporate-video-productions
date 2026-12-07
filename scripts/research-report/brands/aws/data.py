@@ -66,3 +66,6 @@ LESSONS=dict(img='team',title='Twelve lessons, five benchmarks, three budget lev
 FLOORS=[('Brand','“AWS is where AI gets built”','13 videos','in 120 YouTube ads'),('Sports','prove AI with an example anyone gets','+3,274%','NFL page visits after an event'),('Conferences','product news, a knowledge library','13.8M','views of the Vogels keynote'),('Series and shows','regular attention','761K','median Cloud Report episode'),('Education','product adoption','3,321','median views, the highest'),('Social','frequency of contact','5.2B','Instagram views in a year'),('Performance','reminder, switching','163 ads','on LinkedIn before re:Invent'),('Website','explain the product in 2 minutes','23 of 100','top pages carry video'),('Conversion','sign-up or lead','~720 of 800','videos carry the link block')]
 FUNNEL=[('Awareness',27),('Consideration',14),('Adoption',6),('Decision',0)]
 PROMISES=[('Innovation',60),('Simplicity',46),('Saving time',27),('Revenue growth',21),('Security',11),('Saving money',11),('Sustainability',6)]
+
+# picture for each of the lessons, in order
+LESSON_IMG=['billboard','tv','stadium2','crew','studio','stream','desk','ring','laptop','player','phone2','coins2']

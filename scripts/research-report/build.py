@@ -51,6 +51,11 @@ def platforms():
         o+=f'<article class="vr-pc"><div class="vr-pc-h">{badge(IC[ic])}<h3>{E_(name)}</h3></div><div class="vr-pc-s">{screen(kind,paid)}<span>{E_(cap)}</span></div><div class="vr-pc-n disp">{E_(num)}</div><div class="vr-pc-u">{E_(unit)}</div><p>{E_(body,quote=False)}</p></article>'
     return o+'</div>'
 VID=json.load(open('videos.json')); VV=VID['v']
+# one version per spot: drop shorter cut-downs and re-uploads of the same title
+_g={}
+for _k,_o in VV.items(): _g.setdefault(re.sub(r'\s*\((?:JP TV )?\d+ ?s(?:ec)?[^)]*\)','',_o['t']).strip().lower(),[]).append((_o['dur'] or 0,_o['v'] or 0,_k))
+for _l in _g.values():
+    for _x in sorted(_l,reverse=True)[1:]: VV.pop(_x[2])
 def yt_old(id,title):
     return f'<button type="button" class="vr-yt" data-yt="{id}" aria-label="Play video: {E_(title)}"><img src="https://i.ytimg.com/vi/{id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="vr-play" aria-hidden="true"></span></button>'
 def yt(id,title=None):
@@ -73,7 +78,7 @@ def vrow(ids,cls=''):
 MAIN=lambda k,o:o['acc']=='yt:amazonwebservices'
 ORG=lambda k,o:MAIN(k,o) and o['pr']=='o' and not o['long']
 def formats():
-    F=[('Brand spot',['AJ4GEXXtlGM','9QTr7GxwI4M','3eOMTDFwArA','S2SwAOziwD4']),('Product advertising with humor (Quick)',['X93DOtA7dpA','mluCuO9dL8k','5SrEI09kKBo','zphR-5ifens']),('Customer story',['-X9CV9z2ty4']+pick(lambda k,o:o['cat']=='stories' and MAIN(k,o) and k!='-X9CV9z2ty4',3)),('Hosted series (Cloud Report and others)',['9hdjiFQV2rU','NtJuFSOcZfk','c9kcdDJKqBs','oLLmYXP6pcc']),('Explainer and demo',['-RXS0C9nrKU','nbVJU3Egxbc']+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o) and k not in ('-RXS0C9nrKU','nbVJU3Egxbc'),2))]
+    F=[('Brand spot',['AJ4GEXXtlGM','9QTr7GxwI4M','3eOMTDFwArA','S2SwAOziwD4']),('Product advertising with humor (Quick)',['X93DOtA7dpA','mluCuO9dL8k','5SrEI09kKBo']),('Customer story',['-X9CV9z2ty4']+pick(lambda k,o:o['cat']=='stories' and MAIN(k,o) and k!='-X9CV9z2ty4',3)),('Hosted series (Cloud Report and others)',['9hdjiFQV2rU','NtJuFSOcZfk','c9kcdDJKqBs','oLLmYXP6pcc']),('Explainer and demo',['-RXS0C9nrKU','nbVJU3Egxbc']+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o) and k not in ('-RXS0C9nrKU','nbVJU3Egxbc'),2))]
     o='<div class="vr-fx">'
     for name,ids in F: o+=f'<section class="vr-fxr"><h4 class="disp">{E_(name)}</h4>{vrow(ids,"vr-g4")}</section>'
     return o+'<p class="vr-fxn">The 6-second LinkedIn ads and the vertical social videos are not on YouTube, so they have no player here.</p></div>'
@@ -99,7 +104,7 @@ def gallery():
     ids=sorted(VV,key=lambda k:(order[VV[k]['cat']],-(VV[k]['v'] or 0)))
     catn=dict(VID['cats'])
     cards=''.join(vcard(i,f'<span class="vr-tag">{E_(catn[VV[i]["cat"]])}</span>') for i in ids)
-    return f'<p class="vr-gal-i">All {len(VV)} AWS videos on YouTube that we broke down for this report. Click any video to play it and see its passport: format, length, hook, structure and story beats.</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
+    return f'<p class="vr-gal-i">{len(VV)} AWS videos on YouTube that we broke down for this report, one version per spot. Click any video to play it and see its passport: format, length, hook, structure and story beats.</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
 def storyboards():
     o='<div class="vr-sb">'
     for sb in D['STORYBOARDS']:
@@ -179,12 +184,11 @@ WSEL={'about':lambda:['AJ4GEXXtlGM','9hdjiFQV2rU','Q-tYIAuv9WI','-X9CV9z2ty4'],
  'numbers':lambda:pick(lambda k,o:o['pr']=='p',4),
  'commercials':lambda:['AJ4GEXXtlGM','3eOMTDFwArA','S2SwAOziwD4','X93DOtA7dpA'],
  'sports':lambda:['9QTr7GxwI4M','mKOpmGjAv2Q']+pick(lambda k,o:SPORT.search(o['t']) and o['cat']!='ads' and k not in ('9QTr7GxwI4M','mKOpmGjAv2Q'),2,fresh=False),
- 'youtube-ads':lambda:['mluCuO9dL8k','5SrEI09kKBo','XLbS6lZQvbA','bDQboMEGQl0'],
+ 'youtube-ads':lambda:['mluCuO9dL8k','5SrEI09kKBo','X93DOtA7dpA','bDQboMEGQl0'],
  'youtube':lambda:pick(lambda k,o:o['cat']=='series' and 'Cloud Report' in o['t'],1)+pick(lambda k,o:o['cat']=='series' and 'GenerAIly' in o['t'],1)+pick(lambda k,o:o['cat']=='series' and 'In ' in o['t'][:3],1)+['Q-tYIAuv9WI'],
  'twitch':lambda:pick(lambda k,o:o['cat']=='series' and re.search('GameDay|Rapid|bees|personal trainer',o['t']),4,fresh=False),
  'website':lambda:pick(lambda k,o:o['acc'] is None and o['cat']=='explainers',2)+pick(lambda k,o:o['acc'] is None and o['cat']=='stories',1)+pick(lambda k,o:o['acc'] is None and o['cat']=='keynotes',1),
- 'messages':lambda:pick(lambda k,o:o['cat']=='stories' and MAIN(k,o),2)+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o),2),
- 'lessons':lambda:['9QTr7GxwI4M','mluCuO9dL8k']+pick(lambda k,o:o['cat']=='series',1)+pick(lambda k,o:o['cat']=='howto' and o['acc']=='yt:awsdevelopers',1)}
+ 'messages':lambda:pick(lambda k,o:o['cat']=='stories' and MAIN(k,o),2)+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o),2)}
 def watch(sid):
     if sid not in WSEL: return ''
     ids=WSEL[sid]()
@@ -213,6 +217,12 @@ def about_scene(ls):
     P=[lead(x) for x in ls if x.strip()]
     q,who,hard,short,how=P
     return f'''<figure class="vr-ab"><div class="vr-ab-top"><div class="vr-ab-q"><span>{inline(q[0])}</span><p class="disp">{inline(q[1])}</p></div><div class="vr-ab-c"><div><b>{inline(who[0])}</b><p>{inline(who[1])}</p></div><div><b>{inline(hard[0])}</b><p>{inline(hard[1])}</p></div></div></div><img src="img/edit.webp" alt="" loading="lazy" width="1536" height="824"><div class="vr-ab-a"><span>{inline(short[0])}</span><p>{inline(short[1])}</p></div><figcaption><b>{inline(how[0])}</b> {inline(how[1])}</figcaption></figure>'''
+def lessons_rows(items):
+    P=D['LESSON_IMG']; o='<div class="vr-lr2">'
+    for k,x in enumerate(items,1):
+        t,rest=lead(x); im=P[k-1]
+        o+=f'<article class="vr-lr2c{" ic" if im in ("phone2","coins2","mega2") else ""}"><b class="vr-lr2n disp">{k:02d}</b><div class="vr-lr2t"><h4 class="disp">{inline(t).rstrip(".")}</h4><p>{inline(rest)}</p></div><img src="img/{im}.webp" alt="" loading="lazy"></article>'
+    return o+'</div>'
 def lessons_scene():
     c=D['LESSONS']
     st=''.join(f'<div><b class="disp">{E_(n)}</b><span>{E_(l)}</span></div>' for n,l in c['stats'])
@@ -288,7 +298,7 @@ def render(md):
             while j<len(lines) and re.match(r'\d+\. ',lines[j]): items.append(re.sub(r'^\d+\. ','',lines[j])); j+=1
             if cur=='card': out.append(keyfindings(items)); i=j; continue
             if cur=='lessons':
-                out.append('<div class="vr-ls">'+''.join(f'<article><b class="vr-ls-n">{k:02d}</b><h4 class="disp">{inline(lead(x)[0]).rstrip(".")}</h4><p>{inline(lead(x)[1])}</p></article>' for k,x in enumerate(items,1))+'</div>'); i=j; continue
+                out.append(lessons_rows(items)); i=j; continue
             out.append('<ol class="vr-ol">'+''.join(f'<li><div>{inline(x)}</div></li>' for x in items)+'</ol>'); i=j; continue
         if l.startswith('**Key takeaway.**'):
             out.append(takeaway(l))
