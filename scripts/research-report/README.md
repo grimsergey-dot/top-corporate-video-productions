@@ -1,0 +1,67 @@
+# Research report page: template and design system
+
+Template for the brand video-marketing reports at `/research/<slug>/` (AWS is the first). One brand = one folder in `brands/`. The layout, styles and scripts are shared.
+
+## Build
+
+```
+python3 -I scripts/research-report/build.py scripts/research-report/brands/aws
+```
+
+Writes `research/<SLUG>/index.html`. Images live in `research/<SLUG>/img/*.webp`. Header, footer and `<head>` are taken from `video-production-rfp-template/index.html`, so the page always matches the site. Push to `main` publishes.
+
+Local check: copy the repo to `/tmp/site`, then `python3 scripts/research-report/shot.py 1440 '.vr-ab' '.vr-vol' …` (screenshots to `/tmp/s0.jpg…`).
+
+## Files
+
+| File | What it holds |
+|---|---|
+| `build.py` | Markdown → HTML, all components, JSON-LD, page script |
+| `page.css` | All `.vr-*` styles |
+| `scenes.py`, `scenes_base.py` | Woven word/number, timeline with illustration, chart inside a photo |
+| `shot.py` | Headless screenshots of chosen blocks |
+| `brands/<brand>/content/p1…p5.md` | Report text. Never edited for design reasons |
+| `brands/<brand>/data.py` | Title, hero, stats, nav, platform cards, storyboards, scene cards, key figures |
+| `brands/<brand>/prep.py` | D1 export → `videos.json` (page) + `passport_<brand>.json` (popup passports) |
+| `brands/<brand>/imgmeta.json` | Image sizes and blank-screen rectangles |
+
+## New brand in five steps
+
+1. Export analyzed videos from D1 (`b2b_videos` + `b2b_analysis`) to `<brand>_videos.json`; check every id with YouTube oEmbed; run `prep.py`.
+2. Merge `passport_<brand>.json` into `assets/passport.json` (`v` object) and bump `passport.json?v=` in `assets/site.js`.
+3. Translate the report into `content/p*.md` using the directives below. Text and numbers stay as in the report.
+4. Fill `data.py`; generate illustrations (prompts below); write sizes to `imgmeta.json`.
+5. Build, check with `shot.py`, push.
+
+## Markdown directives
+
+`## Title {#id}` section · `**Key takeaway.** … What to borrow: …` dark takeaway card · `::platforms` · `::scene valley|timeline|crew` · `::about-scene` (next 5 lines: question, who, why hard, short answer, who did it) · `::formats` · `::organic-examples` · `::storyboards` · `::videos` (gallery of all analyzed videos) · `::split Label|text|pct` · `::likerate` · `::faq`. A list that starts with `**2023` becomes the evolution timeline; a list that starts with `**A bold claim` becomes the hook library with videos.
+
+## Design rules (agreed with Sergey on AWS)
+
+**Palette and type.** Site only: page `#F5F2FF`, ink `#1C0A45`, violet `#5B3BEB`, lilacs `#B9A9FF #CFC4FF #E3DBFF #EAE4FF`, white cards with 24px radius, pills and chips. Headings Unbounded, body Inter. No brand colours of the client, no client logos as decoration.
+
+**Text.** The report text is never rewritten or extended. Design may only pull out what is already there: key figures, the takeaway, "what to borrow". No wall of text: every section gets a picture, an infographic of its own figures, and videos.
+
+**Pictures.**
+- Subject must come from video production, from the block's content, or from the client's business. Nothing generic.
+- Picture and data are one whole: the chart is drawn inside the scene or continues the illustration; the illustration overlaps neighbouring blocks; no boxed image next to a separate chart. Benchmarks: "Countdown to re:Invent", "Go short or go full-length", "How AWS commercials are built".
+- Photos: cut out, large (full width of the section), one grade for the whole page (violet duotone: `#1C0A45` → `(86,66,160)` → `(190,176,240)` → `#F5F2FF`), top fades into the page. Text sits in the empty "sky", never on top of the subject.
+- Icons: light, airy, white + lavender with a thin dark outline, slightly volumetric and rich in detail.
+- Videos are never placed inside an illustration.
+
+**Woven number.** Big figure in Unbounded 300 (thin), light icons. Icons pass behind some glyphs and in front of others and stick out beyond the word: icon `<img>` over the text, then copies of the text with `clip-path: inset()` redrawn above the icon where the glyph must be in front. An icon may never cover a whole digit.
+
+**Videos.**
+- Every text block has its own row of videos ("Watch"), 4 per row, picked from the analyzed set.
+- Each format in the anatomy table: 2–4 examples. Each hook type: 3 examples. Each row of a creative-vs-result table: 2 examples.
+- Storyboards only for videos the visitor can play.
+- "Video examples" section: all analyzed videos, category chips with counts, like the site's examples pages.
+- Any thumbnail opens the site popup: `tcvpModal.open(embed, title, .vinfo)` + "Save to my brief" (`tcvpShortlist.button`) + Video passport from `assets/passport.json`. No inline iframes.
+- Only videos that return 200 from YouTube oEmbed. Unlisted ad videos get a descriptive title and the channel label "YouTube ad, unlisted".
+
+**Order of work.** Desktop first, published to the live page (`noindex` until approved), comments from the live page, then mobile.
+
+## Illustration prompts
+
+Icons: "light airy 3D-ish icon of <object>, white and soft lavender, thin dark violet outline, rich in small details, on flat grey #8A8A8A background" → cut out by distance from grey. Photos: "black-and-white photo of <scene>, subject isolated on pure white background, large empty area at the top" → flood-fill mask from the top, then the duotone. Final photos should come from Envato; generated ones are placeholders.

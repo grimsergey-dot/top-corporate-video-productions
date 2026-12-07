@@ -86,7 +86,7 @@
       ppAttach(src,title,extra);}
     /* ---------- video passport (AI analysis data, lazy-loaded) ---------- */
     var PPp=null;
-    function ppLoad(){if(!PPp)PPp=fetch('/assets/passport.json?v=1796130000').then(function(r){return r.json();}).catch(function(){return null;});return PPp;}
+    function ppLoad(){if(!PPp)PPp=fetch('/assets/passport.json?v=1796640000').then(function(r){return r.json();}).catch(function(){return null;});return PPp;}
     function ppEsc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
     function ppId(src){var m=/(?:embed\/|watch\?v=|youtu\.be\/)([\w-]{11})/.exec(src||'');return m&&m[1];}
     var PPC={h:'#FFC94D',p:'#CFC4FF',s:'#5B3BEB',f:'#2B1078',b:'#8B74F5',B:'#3F80FD',w:'#14A38B',u:'#E0457B',i:'#9FC2FF',r:'#1C0A45',t:'#FF8139',m:'#B9A9FF',e:'#7FD6C5',j:'#FFB4C8',d:'#6B5C99'};
