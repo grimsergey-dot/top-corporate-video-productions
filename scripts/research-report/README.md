@@ -83,3 +83,9 @@ Icons: "light airy 3D-ish icon of <object>, white and soft lavender, thin dark v
 
 ### Hero bar when the split is not promoted vs organic
 `HERO=dict(..., plain=True, aria='…')` draws the two hero chips without the coin/leaf icons and uses `aria` for the bar label. Use it when the headline figure is a share by channel or format (IBM: 95% of YouTube views from one channel, 0 promoted videos).
+
+### Brands that hide likes (ADP, UPS)
+- `PR_LABELS=('signs of promotion','no signs of promotion')` replaces the popup wording “promoted / organic by our rule”; the brand's `prep.py` sets `pr` by its own rule (reach threshold) and adds a `Promotion` row to the passport.
+- A hero number longer than three glyphs (`98.6%`): `HERO=dict(..., fs=24, top='27.8%', clip1='57%', clip2='47%')` — font size in cqw, top offset, and the two clip boundaries. Both boundaries must fall in gaps between glyphs.
+- Timelines with five or more steps get `.vr-evo-5` (smaller, higher drone) so the icon never covers the last year.
+- `duo.py <src dir> <slug> c1=prefix … l07=prefix` makes the duotone photos (c* 1400×840, l* 720×560) and a contact sheet in /tmp.

@@ -29,6 +29,10 @@ SC_VAL=SC_VAL.replace('<h2 style="margin: 0;','<p style="margin: 0;').replace('T
 SC_TL=re.sub(r'<p style="margin: 0; font-size: 1\.250cqw[^>]*>AWS starts buying reach.*?</p>\n','',SC_TL)
 SC_TL=SC_TL.replace('<h2 style="margin: 0;','<p style="margin: 0;').replace('paid warm-up</h2>','paid warm-up</p>')
 WEAVE=S['weave'].replace('89%',D['HERO']['num']).replace('inset(0 67.7% 0 0)','inset(0 %s 0 0)'%D['HERO'].get('clip1','67.7%'))
+_H=D['HERO']
+# a longer hero number (e.g. 98.6%): fs = font size in cqw, top = its top offset, clip2 = where the number goes back in front of the phone;
+# keep every clip boundary in a gap between glyphs so an icon never cuts a digit
+WEAVE=WEAVE.replace('font-size: 32cqw','font-size: %scqw'%_H.get('fs',32)).replace('top: 20.370%','top: %s'%_H.get('top','20.370%')).replace('inset(0 0 0 57.55%)','inset(0 0 0 %s)'%_H.get('clip2','57.55%'))
 
 def inline(t):
     t=E_(t,quote=False)
@@ -43,7 +47,7 @@ def screen(kind,paid):
     dims={'16:9':(150,84,6),'9:16':(48,84,8),'1:1':(84,84,6),'web':(112,84,6),'sport':(150,84,6),'twitch':(150,84,6),'empty':(48,84,8)}[kind]
     w,h,r=dims; inner=''
     if paid is not None:
-        inner=f'<i style="position:absolute;left:0;right:0;bottom:0;height:{paid}%;background:#5B3BEB"></i><i style="position:absolute;left:0;right:0;top:0;height:{100-paid}%;background:#B9A9FF;border-bottom:2px solid #1C0A45"></i>'; hatch=''
+        inner=f'<i style="position:absolute;left:0;right:0;bottom:0;height:{paid:g}%;background:#5B3BEB"></i><i style="position:absolute;left:0;right:0;top:0;height:{round(100-paid,2):g}%;background:#B9A9FF;border-bottom:2px solid #1C0A45"></i>'; hatch=''
     if kind=='web': inner='<i style="position:absolute;left:0;right:0;top:0;height:12px;background:#1C0A45"></i><i style="position:absolute;left:10px;top:22px;width:40px;height:24px;background:#5B3BEB;border-radius:3px"></i>'
     if kind=='sport': inner='<i style="position:absolute;left:8px;bottom:8px;padding:0 8px;height:22px;background:#1C0A45;color:#fff;font:600 11px/22px Inter,sans-serif;border-radius:4px;font-style:normal">'+D.get('SPORT_BADGE','Goal prob. 2%')+'</i>'
     if kind=='twitch': inner='<i style="position:absolute;right:0;top:0;bottom:0;width:40px;background:#fff;border-left:2px solid #1C0A45"></i>'
@@ -206,7 +210,7 @@ def keyfindings(items):
         o+=f'<article class="vr-kfc"><div class="vr-kfn"><b class="disp">{E_(n)}</b><span>{E_(l)}</span></div><h4>{inline(t)}</h4><p>{inline(rest)}</p></article>'
     return o+'</div>'
 def evolution(items):
-    o='<figure class="vr-evo"><img class="vr-evo-d" src="img/drone.webp" alt="" loading="lazy"><div class="vr-evo-g" style="grid-template-columns:repeat('+str(len(items))+',minmax(0,1fr));--n:'+str(len(items))+'">'
+    o='<figure class="vr-evo'+(' vr-evo-5' if len(items)>=5 else '')+'"><img class="vr-evo-d" src="img/drone.webp" alt="" loading="lazy"><div class="vr-evo-g" style="grid-template-columns:repeat('+str(len(items))+',minmax(0,1fr));--n:'+str(len(items))+'">'
     for k,x in enumerate(items):
         t,rest=lead(x); y,_,q=t.partition(' — '); y=y.rstrip(':')
         o+=f'<div class="vr-evo-s" style="--k:{k}"><b class="disp{" sm" if len(y)>6 else ""}">{E_(y)}</b><h4>{inline(q)}</h4><p>{inline(rest)}</p></div>'
@@ -371,7 +375,7 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 </div>
 <figure class="vr-hero-r">
 {WEAVE}
-<div class="vr-bar vr-bar-hero" role="img" aria-label="{H.get('aria') or "%d percent of views from promoted videos, %d percent organic"%(H['paid'],100-H['paid'])}"><i style="width:{H['paid']}%"></i><u style="width:{100-H['paid']}%"></u></div>
+<div class="vr-bar vr-bar-hero" role="img" aria-label="{H.get('aria') or "%d percent of views from promoted videos, %d percent organic"%(H['paid'],100-H['paid'])}"><i style="width:{H['paid']:g}%"></i><u style="width:{round(100-H['paid'],2):g}%"></u></div>
 <figcaption>On YouTube, {_hp(H['pp'])} {H['cap_mid']} {_ho(H['po'])} {H['cap_end']}</figcaption>
 </figure>
 </section>
@@ -386,7 +390,7 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 </div>
 </div>
 {FOOTER}'''
-PD={k:[o['t'],' · '.join(x for x in [o['vt'],o['ch'],o['d'],(o['vs']+' views' if o['vs'] else ''),('promoted by our rule' if o['pr']=='p' else ('organic by our rule' if o['pr']=='o' else ''))] if x),(o['hq'][:110] if o['hq'] else '')] for k,o in VV.items()}
+PD={k:[o['t'],' · '.join(x for x in [o['vt'],o['ch'],o['d'],(o['vs']+' views' if o['vs'] else ''),(D.get('PR_LABELS',('promoted by our rule','organic by our rule'))[0] if o['pr']=='p' else (D.get('PR_LABELS',('promoted by our rule','organic by our rule'))[1] if o['pr']=='o' else ''))] if x),(o['hq'][:110] if o['hq'] else '')] for k,o in VV.items()}
 js='''<script>window.VR_V='''+json.dumps(PD,ensure_ascii=False).replace('</','<\\/')+''';</script>
 <script>
 (function(){var V=window.VR_V||{},BRAND='''+json.dumps(D['BRAND'])+''';
