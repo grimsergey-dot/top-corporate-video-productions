@@ -9,7 +9,7 @@ FACTS=['<b>90 of 847</b> videos drive <b>98%</b> of YouTube views','<b>65.6M</b>
 BYLINE='Lava Media research · Data: Dec 3, 2025 – Dec 3, 2026 · Updated Dec 9, 2026'
 PUBLISHED='2026-12-09'; MODIFIED='2026-12-09'
 TOP=['examples','lessons']; TOP_AFTER=None
-NOINDEX=True  # draft: remove when the page is approved, then set live=True in series.py and run hub.py + footer.py
+NOINDEX=False
 PERIOD='Data: Dec 3, 2025 – Dec 3, 2026'
 SERIES='B2B video research · 02 of 10'
 HERO=dict(num='98%',clip1='68.46%',pp='90 promoted videos',po='757 organic videos',cap_mid='bring <strong>98% of all views</strong>. The other',cap_end='share the remaining 2%.',paid=98)

@@ -9,7 +9,7 @@ FACTS=['<b>10 of 127</b> videos drive <b>96%</b> of YouTube views','Shorts earn 
 BYLINE='Lava Media research · Data: Dec 3, 2025 – Dec 3, 2026 · Updated Dec 9, 2026'
 PUBLISHED='2026-12-09'; MODIFIED='2026-12-09'
 TOP=['examples','lessons']; TOP_AFTER=None
-NOINDEX=True  # draft: remove when the page is approved, then set live=True in series.py and run hub.py + footer.py
+NOINDEX=False
 PERIOD='Data: Dec 3, 2025 – Dec 3, 2026'
 SERIES='B2B video research · 05 of 10'
 PR_LABELS=('signs of promotion','no signs of promotion')
