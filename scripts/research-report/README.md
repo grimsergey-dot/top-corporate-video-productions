@@ -69,6 +69,10 @@ Local check: copy the repo to `/tmp/site`, then `python3 scripts/research-report
 
 **Order of work.** Desktop first, published to the live page (`noindex` until approved), comments from the live page, then mobile.
 
+## Screens
+
+Three layouts in `page.css`: desktop, tablet (`max-width:1100px`) and phone (`max-width:640px`), plus a `900px` block for the layer building, wide chart scenes and tables. On the phone: video grids go to 2 columns, category chips scroll sideways, lesson rows turn into cards with the photo on top, the layer building becomes a two-column list, chart scenes and tables scroll sideways with a hint. Check with `shotm.py 390 4 <selectors>` and `shotm.py 820 3 <selectors>` (contact sheets in `/tmp/m*.jpg`); the page must report `sw` equal to the viewport width.
+
 ## Illustration prompts
 
 Icons: "light airy 3D-ish icon of <object>, white and soft lavender, thin dark violet outline, rich in small details, on flat grey #8A8A8A background" → cut out by distance from grey. Photos: "black-and-white photo of <scene>, subject isolated on pure white background, large empty area at the top" → flood-fill mask from the top, then the duotone. Final photos should come from Envato; generated ones are placeholders.
