@@ -331,3 +331,5 @@ a.vr-yt{text-decoration:none}
 .vr-lr2t p{margin:0!important;font-size:13.5px;line-height:1.5;color:#3D2C6B}
 .vr-lr2c>img{position:absolute;right:0;top:0;width:42%;height:100%;object-fit:cover;object-position:center;border-radius:0 24px 24px 0;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 22%);mask-image:linear-gradient(to right,transparent 0,#000 22%)}
 .vr-lr2c.ic>img{object-fit:contain;width:30%;right:6%;height:84%;top:8%;-webkit-mask-image:none;mask-image:none}
+
+.vr-lr2c>img{width:44%;object-fit:cover}

@@ -68,4 +68,4 @@ FUNNEL=[('Awareness',27),('Consideration',14),('Adoption',6),('Decision',0)]
 PROMISES=[('Innovation',60),('Simplicity',46),('Saving time',27),('Revenue growth',21),('Security',11),('Saving money',11),('Sustainability',6)]
 
 # picture for each of the lessons, in order
-LESSON_IMG=['billboard','tv','stadium2','crew','studio','stream','desk','ring','laptop','player','phone2','coins2']
+LESSON_IMG=['l%02d'%k for k in range(1,13)]
