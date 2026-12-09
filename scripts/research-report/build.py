@@ -4,6 +4,9 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 SITE=os.path.abspath(os.path.join(HERE,'..','..'))
 BR=os.path.abspath(sys.argv[1] if len(sys.argv)>1 else os.path.join(HERE,'brands','aws'))
 D=runpy.run_path(os.path.join(BR,'data.py'))
+sys.path.insert(0,HERE)
+import series
+CRUMB=next(b for k,b,sl,*_ in series.SERIES if sl==D['SLUG'])+' video marketing strategy'
 import tempfile
 os.chdir(tempfile.mkdtemp())
 S=runpy.run_path(os.path.join(HERE,'scenes.py'))
@@ -335,11 +338,17 @@ toc=''.join(f'<a href="#{i}">{E_(_nav[i])}</a>' for i in _ord)
 URL=f"https://topcorporatevideoproduction.com/research/{D['SLUG']}/"
 ld={"@context":"https://schema.org","@graph":[
  {"@type":"Article","headline":D['H1'],"description":D['DESC'],"datePublished":"2026-12-07","dateModified":"2026-12-07","inLanguage":"en-US","mainEntityOfPage":URL,"author":{"@type":"Organization","name":"Lava Media","url":"https://lavamedia.us/"},"publisher":{"@id":"https://topcorporatevideoproduction.com/#organization"}},
- {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ranking","item":"https://topcorporatevideoproduction.com/"},{"@type":"ListItem","position":2,"name":"AWS video marketing strategy","item":URL}]},
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ranking","item":"https://topcorporatevideoproduction.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://topcorporatevideoproduction.com/research/"},{"@type":"ListItem","position":3,"name":CRUMB,"item":URL}]},
  {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in FAQ]}]}
 head=ref[:ref.index('<title>')]
 tailhead=ref[ref.index('<link rel="icon"'):ref.index('</head>')]
 tailhead=re.sub(r'<script src="/assets/(mybrief|bpick)\.js[^>]*></script>\n?','',tailhead)
+_oth=[x for x in series.live() if x[2]!=D['SLUG']]
+_i=[x[2] for x in series.SERIES].index(D['SLUG']); _nx=series.SERIES[_i+1] if _i+1<len(series.SERIES) else None
+_nxt=('' if not _nx else '<p style="margin:0 0 18px;font-size:17px;color:#3D2C6B">This is report %d of %d. Next in the series: %s</p>'%(_i+1,len(series.SERIES),('<a href="%s">%s video marketing strategy</a>'%(series.url(_nx[2]),E_(_nx[1]))) if _nx[4] else E_(_nx[1])+' (coming soon).'))
+MORE=('<div class="related" style="margin:24px 0 96px"><h2 class="disp">More from the B2B video research series</h2>'+_nxt+'<div class="chips">'
+ +''.join('<a class="chip" href="%s">%s video marketing strategy</a>'%(series.url(x[2]),E_(x[1])) for x in _oth)
+ +'<a class="chip chip-dark" href="/research/">All %d brand reports →</a></div></div>'%len(series.SERIES))
 page=f'''{head}<title>{E_(D['TITLE'])}</title>
 <meta name="description" content="{E_(D['DESC'])}">
 <link rel="canonical" href="{URL}">
@@ -352,11 +361,11 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 </head>
 <body>
 {HEADER}
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Ranking</a> / Research / AWS video marketing strategy</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Ranking</a> / <a href="/research/">Research</a> / {E_(CRUMB)}</nav>
 <div class="vr">
 <section class="vr-hero">
 <div class="vr-hero-l">
-<div class="chips"><span class="chip">{E_(D['SERIES'])}</span><span class="chip">{E_(D['PERIOD'])}</span></div>
+<div class="chips"><a class="chip" href="/research/">{E_(D['SERIES'])}</a><span class="chip">{E_(D['PERIOD'])}</span></div>
 <h1 class="disp">{E_(D['H1'])}</h1>
 <p class="vr-lede">{E_(D['LEDE'])}</p>
 <div class="vr-cta"><a class="btn btn-dark" href="#examples">Watch the videos</a><a class="btn btn-ghost" href="#lessons">What to copy</a></div>
@@ -375,6 +384,7 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 {BODY}
 </article>
 </div>
+{MORE}
 </div>
 </div>
 {FOOTER}'''

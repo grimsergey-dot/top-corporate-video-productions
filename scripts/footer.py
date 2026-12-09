@@ -3,6 +3,8 @@ Replaces <footer class="ftr">…</footer> in every .html page and checks that ev
 sitemap URL is linked from the footer (or listed in NOT_IN_FOOTER)."""
 import glob,re,os,sys,html
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0,os.path.join(ROOT,'scripts','research-report'))
+import series
 E=html.escape
 G=[
  ('Ranking',[('/','Top 20 studios of 2026'),('/#also','All qualified studios'),('/scores/','Full scores'),('/industries/','By industry'),('/industries/healthcare-pharma/','Healthcare & Medical'),('/industries/technology-saas/','B2B Tech & SaaS'),('/industries/manufacturing-industrial/','Manufacturing & Industrial'),('/government-video-production-companies/','Government video companies')]),
@@ -18,6 +20,8 @@ WIDE=[
    ('By technique',[('/corporate-video-examples/talking-head-video-examples/','Talking head video examples'),('/corporate-video-examples/b-roll-examples/','B-roll examples'),('/corporate-video-examples/color-grading-examples/','Color grading examples'),('/corporate-video-examples/practical-lighting-film/','Practical lighting examples'),('/corporate-video-examples/kinetic-typography-examples/','Kinetic typography examples'),('/corporate-video-examples/infographic-video-examples/','Infographic video examples')])]),
  ('Best videos of 2026','/best-videos/','All top-10 lists',[
    ('Top-10 lists',[('/best-videos/brand-videos-commercials/','Brand videos & commercials'),('/best-videos/explainer-videos/','Explainer videos'),('/best-videos/saas-explainer-videos/','SaaS explainer videos'),('/best-videos/b2b-videos/','B2B videos'),('/best-videos/healthcare-medical-videos/','Healthcare & medical videos'),('/best-videos/2d-animated-videos/','2D animated videos')])]),
+ ('B2B video research',series.HUB,'All brand reports',[
+   ('Brand reports',series.footer_links())]),
 ]
 NOT_IN_FOOTER={'/brief/','/my-brief/','/b/','/feedback/'}  # utility pages; /feedback/ is linked via About anchors
 
@@ -41,6 +45,7 @@ def nav():
      '    <div class="dd"><a class="navlink" href="/industries/">Industries ▾</a><div class="dd-menu"><a href="/industries/healthcare-pharma/">Healthcare &amp; Medical</a><a href="/industries/technology-saas/">B2B Tech &amp; SaaS</a><a href="/industries/manufacturing-industrial/">Manufacturing &amp; Industrial</a></div></div>\n'
      '    <div class="dd"><a class="navlink" href="/video-types/">Video types ▾</a><div class="dd-menu"><a href="/video-types/explainer-videos/">Explainer Videos</a><a href="/video-types/brand-films-commercials/">Brand Films &amp; Commercials</a><a href="/video-types/animation-3d/">Animation &amp; 3D</a><a href="/video-types/ai-video/">AI Video Production</a></div></div>\n'
      '    <a class="navlink" href="/best-videos/">Best videos</a>\n'
+     '    <div class="dd"><a class="navlink" href="/research/">Research ▾</a><div class="dd-menu">'+links(series.nav_links()+[(series.HUB,'All brand reports')])+'</div></div>\n'
      '    <a class="navlink" href="/corporate-video-prices/">Prices</a>\n'
      '    <div class="dd"><a class="navlink" href="/tools/">Tools ▾</a><div class="dd-menu">'+links(TOOLS)+'</div></div>\n'
      '    <a class="navlink" href="/video-brief-template/">Write a brief</a>\n'
@@ -51,6 +56,7 @@ def mnav():
      '  <div class="mgrp">Industries</div><a class="sub" href="/industries/healthcare-pharma/">Healthcare &amp; Medical</a><a class="sub" href="/industries/technology-saas/">B2B Tech &amp; SaaS</a><a class="sub" href="/industries/manufacturing-industrial/">Manufacturing &amp; Industrial</a>\n'
      '  <div class="mgrp">Video types</div><a class="sub" href="/video-types/explainer-videos/">Explainer Videos</a><a class="sub" href="/video-types/brand-films-commercials/">Brand Films &amp; Commercials</a><a class="sub" href="/video-types/animation-3d/">Animation &amp; 3D</a><a class="sub" href="/video-types/ai-video/">AI Video Production</a>\n'
      '  <div class="mgrp">Tools</div>'+''.join('<a class="sub" href="%s">%s</a>'%(u,E(t)) for u,t in TOOLS)+'\n'
+     '  <div class="mgrp">B2B video research</div>'+''.join('<a class="sub" href="%s">%s</a>'%(u,E(t)) for u,t in series.nav_links()+[(series.HUB,'All brand reports')])+'\n'
      '  <a href="/best-videos/">Best videos of 2026</a>\n'
      '  <a href="/corporate-video-prices/">Corporate video prices</a>\n'
      '  <a href="/video-brief-template/">Write a video brief</a>\n'

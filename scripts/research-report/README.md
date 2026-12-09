@@ -31,7 +31,12 @@ Local check: copy the repo to `/tmp/site`, then `python3 scripts/research-report
 2. Merge `passport_<brand>.json` into `assets/passport.json` (`v` object) and bump `passport.json?v=` in `assets/site.js`.
 3. Translate the report into `content/p*.md` using the directives below. Text and numbers stay as in the report.
 4. Fill `data.py`; generate illustrations (prompts below); write sizes to `imgmeta.json`.
-5. Build, check with `shot.py`, push.
+5. Build, check with `shot.py`.
+6. In `series.py` set `live=True` and the one-line summary for the brand, then run `python3 -I scripts/research-report/hub.py` (the `/research/` hub), `python3 scripts/footer.py` (menu «Research ▾», mobile menu and the footer column «B2B video research» on every page), add the URL to `sitemap.xml`, and rebuild the reports already published so their «More from the series» block links the new one. Push.
+
+## Series navigation
+
+`series.py` is the single list of the 10 brands (order, slug, status). From it: the `/research/` hub (`hub.py`), the header dropdown and footer column (`scripts/footer.py`), breadcrumbs `Ranking / Research / <Brand> video marketing strategy`, the series chip in the hero (links to the hub) and the «More from the series» block with «Next in the series» at the end of every report. Unpublished brands appear only on the hub, as «Coming soon» cards without links.
 
 ## Markdown directives
 
