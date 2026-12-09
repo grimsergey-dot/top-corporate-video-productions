@@ -80,3 +80,6 @@ Three layouts in `page.css`: desktop, tablet (`max-width:1100px`) and phone (`ma
 ## Illustration prompts
 
 Icons: "light airy 3D-ish icon of <object>, white and soft lavender, thin dark violet outline, rich in small details, on flat grey #8A8A8A background" → cut out by distance from grey. Photos: "black-and-white photo of <scene>, subject isolated on pure white background, large empty area at the top" → flood-fill mask from the top, then the duotone. Final photos should come from Envato; generated ones are placeholders.
+
+### Hero bar when the split is not promoted vs organic
+`HERO=dict(..., plain=True, aria='…')` draws the two hero chips without the coin/leaf icons and uses `aria` for the bar label. Use it when the headline figure is a share by channel or format (IBM: 95% of YouTube views from one channel, 0 promoted videos).

@@ -328,6 +328,8 @@ md=_move(md,D.get('TOP',[]),D.get('TOP_AFTER','about'))
 BODY=render(md)
 CSS=open(os.path.join(HERE,'page.css')).read()
 H=D['HERO']
+_chip=lambda bg,fg:(lambda t:f'<span style="display:inline-flex;padding:1px 10px;border-radius:8px;background:{bg};color:{fg};font-weight:600;white-space:nowrap">{t}</span>')
+_hp,_ho=((_chip('#5B3BEB','#FFFFFF'),_chip('#B9A9FF','#1C0A45')) if H.get('plain') else (pp,po))  # plain: the split is not promoted vs organic
 def stat(n,l,k): return f'<div class="vr-stat"><div class="vr-stat-t">{pp("Promoted") if k=="p" else po("Organic")}</div><b class="disp" style="color:{"#5B3BEB" if k=="p" else "#1C0A45"}">{n}</b><span>{E_(l,quote=False)}</span></div>'
 _nav=dict(D['NAV']); _ord=[k for k,_ in D['NAV'] if k not in D.get('TOP',[])]; _k=1 if D.get('TOP_AFTER','about') else 0; _ord=_ord[:_k]+D.get('TOP',[])+_ord[_k:]
 toc=''.join(f'<a href="#{i}">{E_(_nav[i])}</a>' for i in _ord)
@@ -369,8 +371,8 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 </div>
 <figure class="vr-hero-r">
 {WEAVE}
-<div class="vr-bar vr-bar-hero" role="img" aria-label="{H['paid']} percent of views from promoted videos, {100-H['paid']} percent organic"><i style="width:{H['paid']}%"></i><u style="width:{100-H['paid']}%"></u></div>
-<figcaption>On YouTube, {pp(H['pp'])} {H['cap_mid']} {po(H['po'])} {H['cap_end']}</figcaption>
+<div class="vr-bar vr-bar-hero" role="img" aria-label="{H.get('aria') or "%d percent of views from promoted videos, %d percent organic"%(H['paid'],100-H['paid'])}"><i style="width:{H['paid']}%"></i><u style="width:{100-H['paid']}%"></u></div>
+<figcaption>On YouTube, {_hp(H['pp'])} {H['cap_mid']} {_ho(H['po'])} {H['cap_end']}</figcaption>
 </figure>
 </section>
 <section class="vr-facts" aria-label="Three facts from the report">{''.join(f'<div class="disp">{x}</div>' for x in D['FACTS'])}</section>
