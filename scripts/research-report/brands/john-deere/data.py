@@ -87,3 +87,6 @@ def WSEL(C):
      'youtube':lambda:['IvXZhW-OZz0','P-z6FHCHHKQ','lM5JM_n9maw','9GqlQzR7j68'],
      'website':lambda:['cfC27F1T-Ow','3EKy7Z5PGO0'],
      'messages':lambda:['2KSYIDfYzzg','vAbdcOijHbI']+cat('dealers',2)}
+
+# the brand's commercials gallery page (gallery.py): url, hero chip label
+COMMERCIALS=('/commercials/john-deere/','All 55 John Deere commercials')

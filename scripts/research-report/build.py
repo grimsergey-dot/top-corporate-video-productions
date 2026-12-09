@@ -112,7 +112,8 @@ def gallery():
     ids=sorted(VV,key=lambda k:(order[VV[k]['cat']],-(VV[k]['v'] or 0)))
     catn=dict(VID['cats'])
     cards=''.join(vcard(i,f'<span class="vr-tag">{E_(catn[VV[i]["cat"]])}</span>') for i in ids)
-    return f'<p class="vr-gal-i">{len(VV)} {D['BRAND']} videos on YouTube that we broke down for this report, one version per spot. Click any video to play it and see its passport: format, length, hook, structure and story beats.</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
+    _cm=D.get('COMMERCIALS'); _cl=(f' {D["BRAND"]} YouTube ads with their air dates are on a separate page: <a href="{_cm[0]}">{E_(D["BRAND"])} commercials 2026</a>.' if _cm else '')
+    return f'<p class="vr-gal-i">{len(VV)} {D['BRAND']} videos on YouTube that we broke down for this report, one version per spot. Click any video to play it and see its passport: format, length, hook, structure and story beats.{_cl}</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
 def storyboards():
     o='<div class="vr-sb">'
     for sb in D['STORYBOARDS']:
@@ -367,7 +368,7 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 <div class="vr">
 <section class="vr-hero">
 <div class="vr-hero-l">
-<div class="chips"><a class="chip" href="/research/">{E_(D['SERIES'])}</a><span class="chip">{E_(D['PERIOD'])}</span></div>
+<div class="chips"><a class="chip" href="/research/">{E_(D['SERIES'])}</a><span class="chip">{E_(D['PERIOD'])}</span>{('<a class="chip" href="%s">%s →</a>'%(D['COMMERCIALS'][0],E_(D['COMMERCIALS'][1]))) if D.get('COMMERCIALS') else ''}</div>
 <h1 class="disp">{E_(D['H1'])}</h1>
 <p class="vr-lede">{E_(D['LEDE'])}</p>
 <div class="vr-cta"><a class="btn btn-dark" href="#examples">Watch the videos</a><a class="btn btn-ghost" href="#lessons">What to copy</a></div>

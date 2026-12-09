@@ -89,3 +89,23 @@ Icons: "light airy 3D-ish icon of <object>, white and soft lavender, thin dark v
 - A hero number longer than three glyphs (`98.6%`): `HERO=dict(..., fs=24, top='27.8%', clip1='57%', clip2='47%')` — font size in cqw, top offset, and the two clip boundaries. Both boundaries must fall in gaps between glyphs.
 - Timelines with five or more steps get `.vr-evo-5` (smaller, higher drone) so the icon never covers the last year.
 - `duo.py <src dir> <slug> c1=prefix … l07=prefix` makes the duotone photos (c* 1400×840, l* 720×560) and a contact sheet in /tmp.
+
+## Brand commercials gallery (`/commercials/<brand>/`)
+
+A separate SEO page per brand for “<brand> commercial / ad / commercials” queries: every YouTube ad from
+Google's ad library with its US air dates, a Gantt of the brand's own spots, ads on air per month,
+storyboards, dealer/partner ads, brand spots on the channel, slogan, campaigns table, FAQ (FAQPage schema),
+ItemList of VideoObject. Popups use the site modal with “Save to my brief” and the video passport.
+
+    python3 -I scripts/research-report/gallery.py scripts/research-report/brands/<brand>
+
+Brand folder needs:
+- `commercials.py` — all texts (see john-deere); `{n} {unl} {dealer} {newest} …` are filled from the data.
+- `ads_lib.json` — `[vid, first_seen, last_seen, creatives, dur]` per ad video, from D1:
+  `SELECT substr(vid,4), substr(min(first_seen),1,10), substr(max(last_seen),1,10), count(*), max(json_extract(text,'$.dur')) FROM b2b_ads WHERE brand=? AND library='google_youtube' AND vid LIKE 'yt:%' GROUP BY vid`
+- `ads_extra.json` — `watch` {vid: [views, seconds, publishDate, unlisted]} read from the YouTube watch pages
+  in Chrome (fetch `/watch?v=` on youtube.com), `oe` {vid: [title, channel]} from oEmbed for ads not in the
+  analysis, `dropped_401` for ads with embedding disabled.
+- Ads in prep.py `DROP` and 401s are skipped; same-title versions keep the most watched.
+- In `data.py` set `COMMERCIALS=(url, chip label)`: the report then links to the gallery (hero chip and gallery intro).
+- Add the page to `sitemap.xml` and to the footer (`scripts/footer.py`, “Brand commercials”), then run footer.py.

@@ -21,7 +21,7 @@ WIDE=[
  ('Best videos of 2026','/best-videos/','All top-10 lists',[
    ('Top-10 lists',[('/best-videos/brand-videos-commercials/','Brand videos & commercials'),('/best-videos/explainer-videos/','Explainer videos'),('/best-videos/saas-explainer-videos/','SaaS explainer videos'),('/best-videos/b2b-videos/','B2B videos'),('/best-videos/healthcare-medical-videos/','Healthcare & medical videos'),('/best-videos/2d-animated-videos/','2D animated videos')])]),
  ('B2B video research',series.HUB,'All brand reports',[
-   ('Brand reports',series.footer_links())]),
+   ('Brand reports',series.footer_links()),('Brand commercials',[('/commercials/john-deere/','John Deere commercials')])]),
 ]
 NOT_IN_FOOTER={'/brief/','/my-brief/','/b/','/feedback/'}  # utility pages; /feedback/ is linked via About anchors
 
