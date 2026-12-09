@@ -8,8 +8,8 @@ and rebuild the report pages so their "More from the series" links update."""
 SERIES = [
     ('aws', 'AWS', 'aws-video-marketing-strategy', 'Cloud and AI', True,
      'A year of AWS video: 2,515 YouTube videos, 291 Reels, LinkedIn ads and TV commercials. What AWS pays to promote, what earns views, and what B2B marketers can copy.'),
-    ('caterpillar', 'Caterpillar', 'caterpillar-video-marketing-strategy', 'Heavy equipment', False, ''),
     ('salesforce', 'Salesforce', 'salesforce-video-marketing-strategy', 'CRM and AI software', False, ''),
+    ('caterpillar', 'Caterpillar', 'caterpillar-video-marketing-strategy', 'Heavy equipment', False, ''),
     ('ibm', 'IBM', 'ibm-video-marketing-strategy', 'Enterprise technology and consulting', False, ''),
     ('ups', 'UPS', 'ups-video-marketing-strategy', 'Logistics and shipping', False, ''),
     ('adp', 'ADP', 'adp-video-marketing-strategy', 'Payroll and HR software', False, ''),

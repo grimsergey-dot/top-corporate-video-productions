@@ -1,4 +1,4 @@
-import sys,subprocess,time
+import os,sys,subprocess,time
 from playwright.sync_api import sync_playwright
 from PIL import Image
 W=int(sys.argv[1]); targets=sys.argv[2:]
@@ -10,7 +10,7 @@ try:
         pg=b.new_page(viewport={'width':W,'height':900})
         pg.route('**/fonts.googleapis.com/**',lambda r:r.fulfill(status=200,content_type='text/css',body=css))
         pg.route('**/i.ytimg.com/**',lambda r:r.abort()); pg.route('**/googletagmanager.com/**',lambda r:r.abort())
-        pg.goto('http://localhost:8765/research/aws-video-marketing-strategy/',wait_until='load'); pg.wait_for_timeout(1200)
+        pg.goto('http://localhost:8765/research/'+os.environ.get('SLUG','aws-video-marketing-strategy')+'/',wait_until='load'); pg.wait_for_timeout(1200)
         pg.add_style_tag(content='html{scroll-behavior:auto!important}')
         print('height',pg.evaluate('document.documentElement.scrollHeight'),'sw',pg.evaluate('document.documentElement.scrollWidth'))
         for k,t in enumerate(targets):

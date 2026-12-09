@@ -28,12 +28,13 @@ SC_CREW=SC_CREW.replace('<h2 style="margin: 0;','<p style="margin: 0;').replace(
 SC_VAL=SC_VAL.replace('<h2 style="margin: 0;','<p style="margin: 0;').replace('The middle loses.</h2>','The middle loses.</p>')
 SC_TL=re.sub(r'<p style="margin: 0; font-size: 1\.250cqw[^>]*>AWS starts buying reach.*?</p>\n','',SC_TL)
 SC_TL=SC_TL.replace('<h2 style="margin: 0;','<p style="margin: 0;').replace('paid warm-up</h2>','paid warm-up</p>')
-WEAVE=S['weave']
+WEAVE=S['weave'].replace('89%',D['HERO']['num']).replace('inset(0 67.7% 0 0)','inset(0 %s 0 0)'%D['HERO'].get('clip1','67.7%'))
 
 def inline(t):
     t=E_(t,quote=False)
     t=re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)',r'<a href="\2" rel="noopener">\1</a>',t)
     t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
+    t=re.sub(r'(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])',r'<em>\1</em>',t)
     return t
 IC=S['g']['IC']; badge=S['g']['badge']
 def screen(kind,paid):
@@ -44,7 +45,7 @@ def screen(kind,paid):
     if paid is not None:
         inner=f'<i style="position:absolute;left:0;right:0;bottom:0;height:{paid}%;background:#5B3BEB"></i><i style="position:absolute;left:0;right:0;top:0;height:{100-paid}%;background:#B9A9FF;border-bottom:2px solid #1C0A45"></i>'; hatch=''
     if kind=='web': inner='<i style="position:absolute;left:0;right:0;top:0;height:12px;background:#1C0A45"></i><i style="position:absolute;left:10px;top:22px;width:40px;height:24px;background:#5B3BEB;border-radius:3px"></i>'
-    if kind=='sport': inner='<i style="position:absolute;left:8px;bottom:8px;padding:0 8px;height:22px;background:#1C0A45;color:#fff;font:600 11px/22px Inter,sans-serif;border-radius:4px;font-style:normal">Goal prob. 2%</i>'
+    if kind=='sport': inner='<i style="position:absolute;left:8px;bottom:8px;padding:0 8px;height:22px;background:#1C0A45;color:#fff;font:600 11px/22px Inter,sans-serif;border-radius:4px;font-style:normal">'+D.get('SPORT_BADGE','Goal prob. 2%')+'</i>'
     if kind=='twitch': inner='<i style="position:absolute;right:0;top:0;bottom:0;width:40px;background:#fff;border-left:2px solid #1C0A45"></i>'
     if kind=='empty': return f'<span aria-hidden="true" style="flex:none;width:{w}px;height:{h}px;box-sizing:border-box;border:2px dashed #7A6BA8;border-radius:{r}px"></span>'
     return f'<span aria-hidden="true" style="{base}{hatch}width:{w}px;height:{h}px;border-radius:{r}px">{inner}</span>'
@@ -77,23 +78,23 @@ def pick(fn,n,key=None,fresh=True):
         m=[k for k,o in VV.items() if fn(k,o) and k not in c]; m.sort(key=key or (lambda k:-(VV[k]['v'] or 0))); c+=m[:n-len(c)]
     _used.update(c); return c
 def vrow(ids,cls=''):
-    return f'<div class="vr-watch-g {cls}">'+''.join(vcard(i) for i in ids)+'</div>'
-MAIN=lambda k,o:o['acc']=='yt:amazonwebservices'
+    return f'<div class="vr-watch-g {cls}">'+''.join(vcard(i) for i in ids if i in VV)+'</div>'
+MAIN=lambda k,o:o['acc']==D['MAIN_ACC']
 ORG=lambda k,o:MAIN(k,o) and o['pr']=='o' and not o['long']
 def formats():
-    F=[('Brand spot',['AJ4GEXXtlGM','9QTr7GxwI4M','3eOMTDFwArA','S2SwAOziwD4']),('Product advertising with humor (Quick)',['X93DOtA7dpA','mluCuO9dL8k','5SrEI09kKBo']),('Customer story',['-X9CV9z2ty4']+pick(lambda k,o:o['cat']=='stories' and MAIN(k,o) and k!='-X9CV9z2ty4',3)),('Hosted series (Cloud Report and others)',['9hdjiFQV2rU','NtJuFSOcZfk','c9kcdDJKqBs','oLLmYXP6pcc']),('Explainer and demo',['-RXS0C9nrKU','nbVJU3Egxbc']+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o) and k not in ('-RXS0C9nrKU','nbVJU3Egxbc'),2))]
+    F=D['FORMATS'](C)
     o='<div class="vr-fx">'
     for name,ids in F: o+=f'<section class="vr-fxr"><h4 class="disp">{E_(name)}</h4>{vrow(ids,"vr-g4")}</section>'
-    return o+'<p class="vr-fxn">The 6-second LinkedIn ads and the vertical social videos are not on YouTube, so they have no player here.</p></div>'
-HOOKS=[('bold claim',['0MEVT3Dyel8']),('pain point',['cgasBeoaYyc']),('host intro',['Cwjvn99FtlE']),('question',['NtJuFSOcZfk']),('humor',['zb8TdNJhZCk','mluCuO9dL8k'])]
+    return o+(f'<p class="vr-fxn">{E_(D["FORMATS_NOTE"])}</p>' if D.get('FORMATS_NOTE') else '')+'</div>'
+HOOKS=D['HOOKS']
 def hooks(items):
     o='<div class="vr-hk">'
     for (hk,seed),x in zip(HOOKS,items):
-        t,rest=lead(x); ids=seed+pick(lambda k,o:o['hk'] in ((hk,'problem') if hk=='pain point' else (hk,)) and k not in seed,3-len(seed),key=lambda k:(VV[k]['long'],-(VV[k]['v'] or 0)))
+        t,rest=lead(x); ids=seed+pick(lambda k,o:o['hk'] in (hk if isinstance(hk,tuple) else (hk,)) and k not in seed,3-len(seed),key=lambda k:(VV[k]['long'],-(VV[k]['v'] or 0)))
         o+=f'<article class="vr-hkc"><div class="vr-hkt"><h4 class="disp">{inline(t)}</h4><p>{inline(rest)}</p></div>{vrow(ids,"vr-g3")}</article>'
     return o+'</div>'
 def organic_examples():
-    R=[('Product announcement',lambda k,o:ORG(k,o) and re.match(r'(Introducing|Meet AWS|Announcing)',o['t'])),('Animated explainer / demo',lambda k,o:ORG(k,o) and o['cat']=='explainers' and o['kind']=='animation'),('Customer story',lambda k,o:ORG(k,o) and o['cat']=='stories'),('How-to (Knowledge Center and others)',lambda k,o:ORG(k,o) and o['cat']=='howto' and o['lang']=='en'),('Brand and social video',lambda k,o:ORG(k,o) and o['vt'] in ('Brand spot','Teaser','Employer brand')),('Opens with the viewer’s pain or problem',lambda k,o:ORG(k,o) and o['hk'] in ('pain point','problem')),('Opens with a logo or “brand presents”',lambda k,o:ORG(k,o) and o['hk'] in ('logo/brand open','brand open')),('Face on screen in the first 3 seconds',lambda k,o:ORG(k,o) and o['face'] is True),('No face in the first 3 seconds',lambda k,o:ORG(k,o) and o['face'] is False),('How-tos in Japanese and Spanish',lambda k,o:ORG(k,o) and o['lang'] in ('ja','es'))]
+    R=D['ORGANIC_ROWS'](C)
     o='<div class="vr-ox"><h4 class="disp">Examples for each row of the table</h4><div class="vr-oxg">'
     for name,fn in R:
         ids=pick(fn,2)
@@ -107,7 +108,7 @@ def gallery():
     ids=sorted(VV,key=lambda k:(order[VV[k]['cat']],-(VV[k]['v'] or 0)))
     catn=dict(VID['cats'])
     cards=''.join(vcard(i,f'<span class="vr-tag">{E_(catn[VV[i]["cat"]])}</span>') for i in ids)
-    return f'<p class="vr-gal-i">{len(VV)} AWS videos on YouTube that we broke down for this report, one version per spot. Click any video to play it and see its passport: format, length, hook, structure and story beats.</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
+    return f'<p class="vr-gal-i">{len(VV)} {D['BRAND']} videos on YouTube that we broke down for this report, one version per spot. Click any video to play it and see its passport: format, length, hook, structure and story beats.</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
 def storyboards():
     o='<div class="vr-sb">'
     for sb in D['STORYBOARDS']:
@@ -159,42 +160,36 @@ def card(sid):
     cls='vr-sc'+(' vr-sc-wide' if c.get('wide') else '')+(' vr-sc-narrow' if c.get('narrow') else '')
     return f'<figure class="{cls}"><div class="vr-sc-t"><span class="chip">{E_(c["kicker"])}</span><p class="vr-sc-h disp">{E_(c["title"],quote=False)}</p>{nstats(c["stats"])}{cap}</div><div class="vr-sc-pic"><img src="img/{c["img"]}.webp" alt="" loading="lazy" width="{m["w"]}" height="{m["h"]}">{over}</div></figure>'
 def building():
+    if len(D['FLOORS'])!=len(META['building']['floors'])-1:
+        rows=''.join(f'<div class="vr-fl-l"><b class="disp">{E_(num)}</b><span>{E_(lab)}</span></div><div class="vr-fl-r"><i>{k+1:02d}</i><div><b>{E_(name)}</b><span>{E_(job,quote=False)}</span></div></div>' for k,(name,job,num,lab) in enumerate(D['FLOORS']))
+        return f'<figure class="vr-bld vr-bld-list"><div class="vr-bld-in">{rows}</div><figcaption>{E_(D["FLOORS_CAP"])}</figcaption></figure>'
     m=META['building']; fl=m['floors']; rows=''
     for k,(name,job,num,lab) in enumerate(D['FLOORS']):
         top=fl[k]; h=fl[k+1]-fl[k]
         rows+=f'<div class="vr-fl-l" style="top:{top:.2f}%;height:{h:.2f}%"><b class="disp">{E_(num)}</b><span>{E_(lab)}</span></div><div class="vr-fl-r" style="top:{top:.2f}%;height:{h:.2f}%"><i>{k+1:02d}</i><div><b>{E_(name)}</b><span>{E_(job,quote=False)}</span></div></div>'
-    return f'<figure class="vr-bld"><div class="vr-bld-in" style="aspect-ratio:{m["w"]*3.1:.0f}/{m["h"]}"><img src="img/building.webp" alt="" loading="lazy" width="{m["w"]}" height="{m["h"]}">{rows}</div><figcaption>One building, nine floors: each layer of AWS video has its own audience and job. Left: what we measured on that layer.</figcaption></figure>'
+    return f'<figure class="vr-bld"><div class="vr-bld-in" style="aspect-ratio:{m["w"]*3.1:.0f}/{m["h"]}"><img src="img/building.webp" alt="" loading="lazy" width="{m["w"]}" height="{m["h"]}">{rows}</div><figcaption>{E_(D["FLOORS_CAP"])}</figcaption></figure>'
 def funnel():
     mx=max(v for _,v in D['FUNNEL']); o=''
     for k,(n,v) in enumerate(D['FUNNEL']):
         w=max(v/mx*100,14); nw=max((D['FUNNEL'][k+1][1]/mx*100 if k+1<len(D['FUNNEL']) else 8),14 if k+1<len(D['FUNNEL']) else 8)
         a=(100-w)/2; bq=(100-nw)/2
         cls=' vr-fn-0' if v==0 else ''
-        o+=f'<div class="vr-fn-r{cls}"><div class="vr-fn-s" style="clip-path:polygon({a:.1f}% 0,{100-a:.1f}% 0,{100-bq:.1f}% 100%,{bq:.1f}% 100%)"><b class="disp">{v}</b></div><div class="vr-fn-t"><b>{E_(n)}</b><span>{v} of 47 analyzed videos</span></div></div>'
-    return f'<figure class="vr-fn"><img class="vr-fn-a" src="img/mega2.webp" alt="" loading="lazy"><div class="vr-fn-b">{o}</div><img class="vr-fn-c" src="img/coins2.webp" alt="" loading="lazy"><figcaption>Funnel stage of 47 analyzed YouTube videos (Gemini tagging; a hypothesis). The bottom is closed by the link block under the videos, not by video.</figcaption></figure>'
+        o+=f'<div class="vr-fn-r{cls}"><div class="vr-fn-s" style="clip-path:polygon({a:.1f}% 0,{100-a:.1f}% 0,{100-bq:.1f}% 100%,{bq:.1f}% 100%)"><b class="disp">{v}</b></div><div class="vr-fn-t"><b>{E_(n)}</b><span>{v} {E_(D['FUNNEL_UNIT'])}</span></div></div>'
+    return f'<figure class="vr-fn"><img class="vr-fn-a" src="img/mega2.webp" alt="" loading="lazy"><div class="vr-fn-b">{o}</div><img class="vr-fn-c" src="img/coins2.webp" alt="" loading="lazy"><figcaption>{E_(D['FUNNEL_CAP'])}</figcaption></figure>'
 def promises():
     mx=D['PROMISES'][0][1]
-    return '<figure class="vr-pb">'+''.join(f'<div><span>{E_(n)}</span><i><u style="width:{v/mx*100:.1f}%"></u></i><b class="disp">{v}</b></div>' for n,v in D['PROMISES'])+'<figcaption>Main promises across 99 analyzed own videos; a video can carry more than one.</figcaption></figure>'
+    return '<figure class="vr-pb">'+''.join(f'<div><span>{E_(n)}</span><i><u style="width:{v/mx*100:.1f}%"></u></i><b class="disp">{v}</b></div>' for n,v in D['PROMISES'])+f'<figcaption>{E_(D.get("PROMISES_CAP",""))}</figcaption></figure>'
 WEBMOCK='<figure class="vr-wm"><div class="vr-wm-p"><div class="vr-wm-bar"><i></i><i></i><i></i></div><div class="vr-wm-b"><div class="vr-wm-h"></div><div class="vr-wm-l"></div><div class="vr-wm-l s"></div><div class="vr-wm-v"><span></span></div><div class="vr-wm-l"></div><div class="vr-wm-l s"></div></div><figcaption><b class="disp">~660K</b><span>visits a month to product pages. A small player sits above the fold, at 3–12% of page height.</span></figcaption></div><div class="vr-wm-p vr-wm-no"><div class="vr-wm-bar"><i></i><i></i><i></i></div><div class="vr-wm-b"><div class="vr-wm-h"></div><div class="vr-wm-l"></div><div class="vr-wm-l s"></div><div class="vr-wm-x">no video</div><div class="vr-wm-l"></div><div class="vr-wm-l s"></div></div><figcaption><b class="disp">~875K</b><span>visits a month to “what is…” pages. Video appears on 2 of about 48.</span></figcaption></div></figure>'
 AFTER={'ecosystem':building,'funnel':funnel,'messages':promises,'website':lambda:WEBMOCK}
+AFTER={k:v for k,v in AFTER.items() if k in D.get('AFTER',list(AFTER))}
 
 VT={v[0]:v for v in D['VIDEOS']}
-SPORT=re.compile(r'F1|Formula|NFL|NBA|Bundesliga|PGA|sport',re.I)
-WSEL={'about':lambda:['AJ4GEXXtlGM','9hdjiFQV2rU','Q-tYIAuv9WI','-X9CV9z2ty4'],
- 'ecosystem':lambda:['3Y1G9najGiI','NtJuFSOcZfk']+pick(lambda k,o:o['cat']=='stories' and MAIN(k,o),1)+pick(lambda k,o:o['acc']=='yt:awsdevelopers',1),
- 'funnel':lambda:pick(lambda k,o:o['fun']=='awareness' and MAIN(k,o) and o['cat']=='explainers',1)+pick(lambda k,o:o['fun']=='consideration' and MAIN(k,o),2)+pick(lambda k,o:o['fun']=='onboarding/training' and o['acc']=='yt:awsdevelopers',1),
- 'volume':lambda:pick(lambda k,o:o['acc']=='yt:awseventschannel',2)+pick(lambda k,o:o['acc']=='yt:awsdevelopers',1)+pick(lambda k,o:o['acc']=='yt:awspartnernetwork',1),
- 'numbers':lambda:pick(lambda k,o:o['pr']=='p',4),
- 'commercials':lambda:['AJ4GEXXtlGM','3eOMTDFwArA','S2SwAOziwD4','X93DOtA7dpA'],
- 'sports':lambda:['9QTr7GxwI4M','mKOpmGjAv2Q']+pick(lambda k,o:SPORT.search(o['t']) and o['cat']!='ads' and k not in ('9QTr7GxwI4M','mKOpmGjAv2Q'),2,fresh=False),
- 'youtube-ads':lambda:['mluCuO9dL8k','5SrEI09kKBo','X93DOtA7dpA','bDQboMEGQl0'],
- 'youtube':lambda:pick(lambda k,o:o['cat']=='series' and 'Cloud Report' in o['t'],1)+pick(lambda k,o:o['cat']=='series' and 'GenerAIly' in o['t'],1)+pick(lambda k,o:o['cat']=='series' and 'In ' in o['t'][:3],1)+['Q-tYIAuv9WI'],
- 'twitch':lambda:pick(lambda k,o:o['cat']=='series' and re.search('GameDay|Rapid|bees|personal trainer',o['t']),4,fresh=False),
- 'website':lambda:pick(lambda k,o:o['acc'] is None and o['cat']=='explainers',2)+pick(lambda k,o:o['acc'] is None and o['cat']=='stories',1)+pick(lambda k,o:o['acc'] is None and o['cat']=='keynotes',1),
- 'messages':lambda:pick(lambda k,o:o['cat']=='stories' and MAIN(k,o),2)+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o),2)}
+C=dict(pick=pick,VV=VV,MAIN=MAIN,ORG=ORG,re=re)
+WSEL=D['WSEL'](C)
 def watch(sid):
     if sid not in WSEL: return ''
-    ids=WSEL[sid]()
+    ids=[i for i in WSEL[sid]() if i in VV]
+    if not ids: return ''
     return f'<aside class="vr-watch" aria-label="Videos for this section"><div class="vr-watch-h disp">Watch</div>{vrow(ids,"vr-g4")}</aside>'
 def volume():
     v=D['VOLUME']
@@ -211,10 +206,10 @@ def keyfindings(items):
         o+=f'<article class="vr-kfc"><div class="vr-kfn"><b class="disp">{E_(n)}</b><span>{E_(l)}</span></div><h4>{inline(t)}</h4><p>{inline(rest)}</p></article>'
     return o+'</div>'
 def evolution(items):
-    o='<figure class="vr-evo"><img class="vr-evo-d" src="img/drone.webp" alt="" loading="lazy"><div class="vr-evo-g">'
+    o='<figure class="vr-evo"><img class="vr-evo-d" src="img/drone.webp" alt="" loading="lazy"><div class="vr-evo-g" style="grid-template-columns:repeat('+str(len(items))+',minmax(0,1fr));--n:'+str(len(items))+'">'
     for k,x in enumerate(items):
-        t,rest=lead(x); y,_,q=t.partition(' — ')
-        o+=f'<div class="vr-evo-s" style="--k:{k}"><b class="disp">{E_(y)}</b><h4>{inline(q)}</h4><p>{inline(rest)}</p></div>'
+        t,rest=lead(x); y,_,q=t.partition(' — '); y=y.rstrip(':')
+        o+=f'<div class="vr-evo-s" style="--k:{k}"><b class="disp{" sm" if len(y)>6 else ""}">{E_(y)}</b><h4>{inline(q)}</h4><p>{inline(rest)}</p></div>'
     return o+'</div></figure>'
 def about_scene(ls):
     P=[lead(x) for x in ls if x.strip()]
@@ -291,8 +286,8 @@ def render(md):
         if l.startswith('- '):
             j=i; items=[]
             while j<len(lines) and lines[j].startswith('- '): items.append(lines[j][2:]); j+=1
-            if items[0].startswith('**2023'): out.append(evolution(items)); i=j; continue
-            if items[0].startswith('**A bold claim'): out.append(hooks(items)); i=j; continue
+            if items[0].startswith(D.get('EVO_FIRST','**2023')): out.append(evolution(items)); i=j; continue
+            if items[0].startswith(D.get('HOOKS_FIRST','**A bold claim')): out.append(hooks(items)); i=j; continue
             if cur not in ('methodology','card') and len(items)>=3 and all(x.startswith('**') for x in items):
                 out.append('<div class="vr-ulc">'+''.join('<article><h4>%s</h4><p>%s</p></article>'%(inline(lead(x)[0].rstrip(':')),inline(lead(x)[1])) for x in items)+'</div>'); i=j; continue
             out.append('<ul class="vr-ul">'+''.join(f'<li>{inline(x)}</li>' for x in items)+'</ul>'); i=j; continue
@@ -305,8 +300,8 @@ def render(md):
             out.append('<ol class="vr-ol">'+''.join(f'<li><div>{inline(x)}</div></li>' for x in items)+'</ol>'); i=j; continue
         if l.startswith('**Key takeaway.**'):
             out.append(takeaway(l))
-            if cur=='lessons': out.append(lessons_scene())
-            if cur=='volume': out.append(volume())
+            if cur=='lessons' and D.get('LESSONS'): out.append(lessons_scene())
+            if cur=='volume' and D.get('VOLUME'): out.append(volume())
             if cur in D['CARDS']: out.append(card(cur))
             if cur in AFTER: out.append(AFTER[cur]())
             out.append(watch(cur))
@@ -324,20 +319,21 @@ def _move(md,ids,after):
         if m and m.group(2) in ids: mv.append((ids.index(m.group(2)),re.sub(r'^## \d+\. ','## ',p)))
         else: rest.append(p)
     mv=[p for _,p in sorted(mv)]; out=[]
+    if after is None: return ''.join([x if x.endswith('\n') else x+'\n' for x in mv]+rest)
     for p in rest:
         out.append(p)
         if re.match(r'## .*\{#%s\}'%after,p): out+= [x if x.endswith('\n') else x+'\n' for x in mv]
     return ''.join(out)
-md=_move(md,D.get('TOP',[]),'about')
+md=_move(md,D.get('TOP',[]),D.get('TOP_AFTER','about'))
 BODY=render(md)
 CSS=open(os.path.join(HERE,'page.css')).read()
 H=D['HERO']
 def stat(n,l,k): return f'<div class="vr-stat"><div class="vr-stat-t">{pp("Promoted") if k=="p" else po("Organic")}</div><b class="disp" style="color:{"#5B3BEB" if k=="p" else "#1C0A45"}">{n}</b><span>{E_(l,quote=False)}</span></div>'
-_nav=dict(D['NAV']); _ord=[k for k,_ in D['NAV'] if k not in D.get('TOP',[])]; _ord=_ord[:1]+D.get('TOP',[])+_ord[1:]
+_nav=dict(D['NAV']); _ord=[k for k,_ in D['NAV'] if k not in D.get('TOP',[])]; _k=1 if D.get('TOP_AFTER','about') else 0; _ord=_ord[:_k]+D.get('TOP',[])+_ord[_k:]
 toc=''.join(f'<a href="#{i}">{E_(_nav[i])}</a>' for i in _ord)
 URL=f"https://topcorporatevideoproduction.com/research/{D['SLUG']}/"
 ld={"@context":"https://schema.org","@graph":[
- {"@type":"Article","headline":D['H1'],"description":D['DESC'],"datePublished":"2026-12-07","dateModified":"2026-12-07","inLanguage":"en-US","mainEntityOfPage":URL,"author":{"@type":"Organization","name":"Lava Media","url":"https://lavamedia.us/"},"publisher":{"@id":"https://topcorporatevideoproduction.com/#organization"}},
+ {"@type":"Article","headline":D['H1'],"description":D['DESC'],"datePublished":D.get("PUBLISHED","2026-12-07"),"dateModified":D.get("MODIFIED","2026-12-07"),"inLanguage":"en-US","mainEntityOfPage":URL,"author":{"@type":"Organization","name":"Lava Media","url":"https://lavamedia.us/"},"publisher":{"@id":"https://topcorporatevideoproduction.com/#organization"}},
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ranking","item":"https://topcorporatevideoproduction.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://topcorporatevideoproduction.com/research/"},{"@type":"ListItem","position":3,"name":CRUMB,"item":URL}]},
  {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in FAQ]}]}
 head=ref[:ref.index('<title>')]
@@ -391,13 +387,13 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 PD={k:[o['t'],' · '.join(x for x in [o['vt'],o['ch'],o['d'],(o['vs']+' views' if o['vs'] else ''),('promoted by our rule' if o['pr']=='p' else ('organic by our rule' if o['pr']=='o' else ''))] if x),(o['hq'][:110] if o['hq'] else '')] for k,o in VV.items()}
 js='''<script>window.VR_V='''+json.dumps(PD,ensure_ascii=False).replace('</','<\\/')+''';</script>
 <script>
-(function(){var V=window.VR_V||{};
+(function(){var V=window.VR_V||{},BRAND='''+json.dumps(D['BRAND'])+''';
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 document.addEventListener('click',function(e){var a=e.target.closest('.vr-yt');if(!a){var c=e.target.closest('.vr-wc');if(c&&!e.target.closest('a,button'))a=c.querySelector('.vr-yt');}
   if(!a||!window.tcvpModal)return;var id=a.getAttribute('data-k'),v=V[id];if(!v)return;e.preventDefault();e.stopPropagation();
   var el=document.createElement('div');el.className='vinfo';var u='https://www.youtube.com/watch?v='+id,em='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0';
-  el.innerHTML='<div class="vi-top"><div><div class="vi-basis" style="font-size:13px">AWS video · from the AWS video marketing report</div></div><div class="vi-actions"><a class="btn btn-ghost" href="'+u+'" target="_blank" rel="noopener">Watch on YouTube ↗</a></div></div><div class="vi-title">'+esc(v[0])+'</div><div class="vi-meta">'+esc(v[1])+'</div>'+(v[2]?'<div class="vi-note">First words: “'+esc(v[2])+'”</div>':'');
-  if(window.tcvpShortlist){var ac=el.querySelector('.vi-actions'),im=a.querySelector('img');ac.insertBefore(tcvpShortlist.button({k:'x:yt:'+id,t:v[0],c:'AWS',d:'',sn:'AWS',th:im?im.getAttribute('src'):'',em:em,u:u}),ac.firstChild);}
+  el.innerHTML='<div class="vi-top"><div><div class="vi-basis" style="font-size:13px">'+BRAND+' video · from the '+BRAND+' video marketing report</div></div><div class="vi-actions"><a class="btn btn-ghost" href="'+u+'" target="_blank" rel="noopener">Watch on YouTube ↗</a></div></div><div class="vi-title">'+esc(v[0])+'</div><div class="vi-meta">'+esc(v[1])+'</div>'+(v[2]?'<div class="vi-note">First words: “'+esc(v[2])+'”</div>':'');
+  if(window.tcvpShortlist){var ac=el.querySelector('.vi-actions'),im=a.querySelector('img');ac.insertBefore(tcvpShortlist.button({k:'x:yt:'+id,t:v[0],c:BRAND,d:'',sn:BRAND,th:im?im.getAttribute('src'):'',em:em,u:u}),ac.firstChild);}
   window.tcvpModal.open(em,v[0],el);try{window.gtag&&gtag('event','report_video_open',{id:id});}catch(_){}} ,true);
 var bar=document.querySelector('.vr-filter'),gal=document.querySelector('.vr-gal'),more=document.querySelector('.vr-more button');
 if(gal){var step=+gal.getAttribute('data-step')||16,lim=step,flt='';
@@ -408,6 +404,7 @@ var links=[].slice.call(document.querySelectorAll('.vr-toc a'));if(!('Intersecti
 </script>'''
 page=page.replace('</body>',js+'\n</body>')
 import time
+if D.get('NOINDEX'): page=page.replace('</title>','</title>\n<meta name="robots" content="noindex,nofollow">',1)
 page=re.sub(r'site\.js\?v=\d+','site.js?v=%d'%int(time.time()),page)
 OUT=os.path.join(SITE,'research',D['SLUG']); os.makedirs(OUT,exist_ok=True); open(os.path.join(OUT,'index.html'),'w').write(page)
 print(len(page),'bytes; sections',BODY.count('<section'),'tables',BODY.count('<table'),'faq',len(FAQ))

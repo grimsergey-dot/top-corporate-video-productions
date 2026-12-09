@@ -25,6 +25,10 @@ Local check: copy the repo to `/tmp/site`, then `python3 scripts/research-report
 | `brands/<brand>/prep.py` | D1 export → `videos.json` (page) + `passport_<brand>.json` (popup passports) |
 | `brands/<brand>/imgmeta.json` | Image sizes and blank-screen rectangles |
 
+Brand-specific video picks (`FORMATS`, `HOOKS`, `WSEL`, `ORGANIC_ROWS`), captions and the optional blocks (`VOLUME`, `LESSONS`, `AFTER`, `TOP_AFTER`, `NOINDEX`) live in the brand's `data.py`; `build.py` holds no brand names. Salesforce (`brands/salesforce`) is the reference for a report without an About block: `TOP_AFTER=None` puts the video library and the lessons first. A new page is built with `NOINDEX=True`; after approval remove it, set `live=True` in `series.py`, run `hub.py` and `scripts/footer.py`, add the URL to `sitemap.xml`.
+
+Scene cards can use a graded photo instead of an illustration with a screen: give the image only `w` and `h` in `imgmeta.json`. Photos come from Envato (one new browser tab per download, otherwise Chrome blocks the second file), are resized on the device, then graded with the duotone.
+
 ## New brand in five steps
 
 1. Export analyzed videos from D1 (`b2b_videos` + `b2b_analysis`) to `<brand>_videos.json`; check every id with YouTube oEmbed; run `prep.py`.

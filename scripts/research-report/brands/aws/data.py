@@ -69,3 +69,34 @@ PROMISES=[('Innovation',60),('Simplicity',46),('Saving time',27),('Revenue growt
 
 # picture for each of the lessons, in order
 LESSON_IMG=['l%02d'%k for k in range(1,13)]
+
+
+# ---- brand-specific video picks (moved out of build.py) ----
+MAIN_ACC='yt:amazonwebservices'
+FORMATS_NOTE='The 6-second LinkedIn ads and the vertical social videos are not on YouTube, so they have no player here.'
+FUNNEL_UNIT='of 47 analyzed videos'
+FUNNEL_CAP='Funnel stage of 47 analyzed YouTube videos (Gemini tagging; a hypothesis). The bottom is closed by the link block under the videos, not by video.'
+PROMISES_CAP='Main promises across 99 analyzed own videos; a video can carry more than one.'
+FLOORS_CAP='One building, nine floors: each layer of AWS video has its own audience and job. Left: what we measured on that layer.'
+HOOKS=[('bold claim',['0MEVT3Dyel8']),(('pain point','problem'),['cgasBeoaYyc']),('host intro',['Cwjvn99FtlE']),('question',['NtJuFSOcZfk']),('humor',['zb8TdNJhZCk','mluCuO9dL8k'])]
+def FORMATS(C):
+    pick,VV,MAIN,ORG,re=C['pick'],C['VV'],C['MAIN'],C['ORG'],C['re']
+    return [('Brand spot',['AJ4GEXXtlGM','9QTr7GxwI4M','3eOMTDFwArA','S2SwAOziwD4']),('Product advertising with humor (Quick)',['X93DOtA7dpA','mluCuO9dL8k','5SrEI09kKBo']),('Customer story',['-X9CV9z2ty4']+pick(lambda k,o:o['cat']=='stories' and MAIN(k,o) and k!='-X9CV9z2ty4',3)),('Hosted series (Cloud Report and others)',['9hdjiFQV2rU','NtJuFSOcZfk','c9kcdDJKqBs','oLLmYXP6pcc']),('Explainer and demo',['-RXS0C9nrKU','nbVJU3Egxbc']+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o) and k not in ('-RXS0C9nrKU','nbVJU3Egxbc'),2))]
+def ORGANIC_ROWS(C):
+    pick,VV,MAIN,ORG,re=C['pick'],C['VV'],C['MAIN'],C['ORG'],C['re']
+    return [('Product announcement',lambda k,o:ORG(k,o) and re.match(r'(Introducing|Meet AWS|Announcing)',o['t'])),('Animated explainer / demo',lambda k,o:ORG(k,o) and o['cat']=='explainers' and o['kind']=='animation'),('Customer story',lambda k,o:ORG(k,o) and o['cat']=='stories'),('How-to (Knowledge Center and others)',lambda k,o:ORG(k,o) and o['cat']=='howto' and o['lang']=='en'),('Brand and social video',lambda k,o:ORG(k,o) and o['vt'] in ('Brand spot','Teaser','Employer brand')),('Opens with the viewer’s pain or problem',lambda k,o:ORG(k,o) and o['hk'] in ('pain point','problem')),('Opens with a logo or “brand presents”',lambda k,o:ORG(k,o) and o['hk'] in ('logo/brand open','brand open')),('Face on screen in the first 3 seconds',lambda k,o:ORG(k,o) and o['face'] is True),('No face in the first 3 seconds',lambda k,o:ORG(k,o) and o['face'] is False),('How-tos in Japanese and Spanish',lambda k,o:ORG(k,o) and o['lang'] in ('ja','es'))]
+def WSEL(C):
+    pick,VV,MAIN,ORG,re=C['pick'],C['VV'],C['MAIN'],C['ORG'],C['re']
+    SPORT=re.compile(r'F1|Formula|NFL|NBA|Bundesliga|PGA|sport',re.I)
+    return {'about':lambda:['AJ4GEXXtlGM','9hdjiFQV2rU','Q-tYIAuv9WI','-X9CV9z2ty4'],
+     'ecosystem':lambda:['3Y1G9najGiI','NtJuFSOcZfk']+pick(lambda k,o:o['cat']=='stories' and MAIN(k,o),1)+pick(lambda k,o:o['acc']=='yt:awsdevelopers',1),
+     'funnel':lambda:pick(lambda k,o:o['fun']=='awareness' and MAIN(k,o) and o['cat']=='explainers',1)+pick(lambda k,o:o['fun']=='consideration' and MAIN(k,o),2)+pick(lambda k,o:o['fun']=='onboarding/training' and o['acc']=='yt:awsdevelopers',1),
+     'volume':lambda:pick(lambda k,o:o['acc']=='yt:awseventschannel',2)+pick(lambda k,o:o['acc']=='yt:awsdevelopers',1)+pick(lambda k,o:o['acc']=='yt:awspartnernetwork',1),
+     'numbers':lambda:pick(lambda k,o:o['pr']=='p',4),
+     'commercials':lambda:['AJ4GEXXtlGM','3eOMTDFwArA','S2SwAOziwD4','X93DOtA7dpA'],
+     'sports':lambda:['9QTr7GxwI4M','mKOpmGjAv2Q']+pick(lambda k,o:SPORT.search(o['t']) and o['cat']!='ads' and k not in ('9QTr7GxwI4M','mKOpmGjAv2Q'),2,fresh=False),
+     'youtube-ads':lambda:['mluCuO9dL8k','5SrEI09kKBo','X93DOtA7dpA','bDQboMEGQl0'],
+     'youtube':lambda:pick(lambda k,o:o['cat']=='series' and 'Cloud Report' in o['t'],1)+pick(lambda k,o:o['cat']=='series' and 'GenerAIly' in o['t'],1)+pick(lambda k,o:o['cat']=='series' and 'In ' in o['t'][:3],1)+['Q-tYIAuv9WI'],
+     'twitch':lambda:pick(lambda k,o:o['cat']=='series' and re.search('GameDay|Rapid|bees|personal trainer',o['t']),4,fresh=False),
+     'website':lambda:pick(lambda k,o:o['acc'] is None and o['cat']=='explainers',2)+pick(lambda k,o:o['acc'] is None and o['cat']=='stories',1)+pick(lambda k,o:o['acc'] is None and o['cat']=='keynotes',1),
+     'messages':lambda:pick(lambda k,o:o['cat']=='stories' and MAIN(k,o),2)+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o),2)}
