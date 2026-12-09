@@ -16,10 +16,11 @@ SERIES = [
      'A year of ADP video: 424 YouTube videos, 176 Reels, LinkedIn posts and about 200 YouTube ads. The 25th Hour commercial, #TeamADP golf and what B2B marketers can copy.'),
     ('ups', 'UPS', 'ups-video-marketing-strategy', 'Logistics and shipping', True,
      'A year of UPS video: 127 YouTube videos, 76 Reels, LinkedIn and 30 unlisted YouTube ads. The Smart Network commercial, Title Run with Fanatics and what B2B marketers can copy.'),
+    ('john-deere', 'John Deere', 'john-deere-video-marketing-strategy', 'Agricultural and construction equipment', True,
+     'A year of John Deere video: 142 YouTube videos, 63 Reels, LinkedIn and about 300 YouTube ads. The MLB commercial, creator hits, dealer co-op ads and what B2B marketers can copy.'),
     ('caterpillar', 'Caterpillar', 'caterpillar-video-marketing-strategy', 'Heavy equipment', False, ''),
     ('comcast-business', 'Comcast Business', 'comcast-business-video-marketing-strategy', 'Business connectivity', False, ''),
     ('grainger', 'Grainger', 'grainger-video-marketing-strategy', 'Industrial supply', False, ''),
-    ('john-deere', 'John Deere', 'john-deere-video-marketing-strategy', 'Agricultural and construction equipment', False, ''),
     ('deloitte', 'Deloitte', 'deloitte-video-marketing-strategy', 'Professional services', False, ''),
 ]
 
