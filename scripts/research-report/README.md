@@ -109,3 +109,13 @@ Brand folder needs:
 - Ads in prep.py `DROP` and 401s are skipped; same-title versions keep the most watched.
 - In `data.py` set `COMMERCIALS=(url, chip label)`: the report then links to the gallery (hero chip and gallery intro).
 - Add the page to `sitemap.xml` and to the footer (`scripts/footer.py`, “Brand commercials”), then run footer.py.
+
+### Gallery config (commercials.py), since the second batch
+- Items = ad-library videos (`ads_lib.json`) + `ads_extra.json` `ids` (brand spots from the channel) + `EXTRA_IDS`;
+  `SKIP` removes ids, `CHANNEL_IDS` go to their own section; same spot in 15/30-sec cuts is kept once (most viewed, or `KEEP`).
+- `CATS` + `CAT(o)` (o has t, au, rc = report category, vt, unl, fs) build the filter chips.
+- `AIR` (key, note, gantt_h, optional gantt filter, primary cats + legend) draws the air-date Gantt and month bars when there are 4+ library ads.
+- `BREAK` takes storyboards from data.py by id. `SECTIONS`: id, nav, chip, h2, key, card (data.py CARDS key or dict), text, points,
+  md (string or `('commercials','| Campaign','**Where')` = a slice of the report section, cross-references stripped), ids, auto.
+- Optional: `TITLE_OVR`, `AU_OVR`, `DESC_OVR`, `HERO_BTN`, `ALL_H2`, `MORE_P`, `EXTRA_N` (extra placeholders).
+- Views in cards are current (video pages on the date of `ads_extra.json`); keep hero/fact numbers in line with them.

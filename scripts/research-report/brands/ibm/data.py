@@ -89,3 +89,6 @@ def WSEL(C):
      'live':lambda:cat('podcasts',4),
      'website':lambda:['h4tHDFCPmQE','rXFV1ivDe6c','dY9kKqWFRbU'],
      'messages':lambda:['7A1ZmA84erY','VkZXBhhQyeU','UabBYexBD4k','ZhhhY6fgnLo']}
+
+# the brand's commercials gallery page (gallery.py): url, hero chip label[, intro sentence]
+COMMERCIALS=('/commercials/ibm/','IBM commercials and campaigns','IBM’s TV campaigns, agencies and brand films are collected on a separate page:')

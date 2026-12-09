@@ -85,3 +85,6 @@ def WSEL(C):
      'youtube':lambda:['K5i9m6VCIfU']+cat('smb',1)+cat('stories',1)+cat('retirement',1),
      'website':lambda:['Ut_u24uwftc','q-f_3Yf6LJQ'],
      'messages':lambda:['es4p65Obsuo','hidtQCFtBz4','0C49NCw2a40','PTWikVrY2iQ']}
+
+# the brand's commercials gallery page (gallery.py): url, hero chip label[, intro sentence]
+COMMERCIALS=('/commercials/adp/','All 20 ADP commercials')

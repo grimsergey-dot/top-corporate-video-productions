@@ -91,3 +91,6 @@ def WSEL(C):
      'live':lambda:['wYFt9NCYaVI','SCbNRvimkRA','y6ol1YE4NMA']+pick(lambda k,o:'This Month' in o['t'],1),
      'website':lambda:pick(lambda k,o:o['acc'] is None,4),
      'messages':lambda:pick(lambda k,o:o['vt']=='Customer story' and MAIN(k,o),2)+pick(lambda k,o:o['vt']=='Keynote or session' and not o['long'],2)}
+
+# the brand's commercials gallery page (gallery.py): url, hero chip label[, intro sentence]
+COMMERCIALS=('/commercials/salesforce/','All 36 Salesforce commercials')

@@ -100,3 +100,6 @@ def WSEL(C):
      'twitch':lambda:pick(lambda k,o:o['cat']=='series' and re.search('GameDay|Rapid|bees|personal trainer',o['t']),4,fresh=False),
      'website':lambda:pick(lambda k,o:o['acc'] is None and o['cat']=='explainers',2)+pick(lambda k,o:o['acc'] is None and o['cat']=='stories',1)+pick(lambda k,o:o['acc'] is None and o['cat']=='keynotes',1),
      'messages':lambda:pick(lambda k,o:o['cat']=='stories' and MAIN(k,o),2)+pick(lambda k,o:o['cat']=='explainers' and MAIN(k,o),2)}
+
+# the brand's commercials gallery page (gallery.py): url, hero chip label[, intro sentence]
+COMMERCIALS=('/commercials/aws/','All 11 AWS commercials')

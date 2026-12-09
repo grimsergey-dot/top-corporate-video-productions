@@ -1,0 +1,341 @@
+{
+"ids": [
+"-PUjcgvgPxw",
+"0ptRkCzquEU",
+"2BrntkrSyqI",
+"3JQfxIh6NTg",
+"4w_VnSIuJgk",
+"5MXZWHwWL3Y",
+"5bOVv55qa1s",
+"6vgwu_6v3kc",
+"8M7cqCYh8Gs",
+"9jF0MdtA0A4",
+"A6DA8ebRQwI",
+"AEY5W9pq2d8",
+"BnyEtDxsO5I",
+"BowN2dbmU9k",
+"CGOYSEGqkkE",
+"CYN46-TrF1A",
+"InJ5sXiSvRk",
+"KnvUbMGsySM",
+"LvcHbmeV6dc",
+"MNI9FsVQ8qY",
+"OrkSijEDaz8",
+"P0TwcGU-81M",
+"QAN3BI8aE5o",
+"TCJ4KeAZ8jY",
+"V1S4YmY_iwo",
+"X628UZ2Tv20",
+"XHWxBM3wh_s",
+"ZmC-4z_gzM4",
+"aNY2shVIw0E",
+"aTXjonfgYHk",
+"bSmDQT3uPcQ",
+"bV1taIQ6F-A",
+"ce-anagvSaE",
+"hHgGohcsOvE",
+"hjqyH6rz1ro",
+"l6d31WpQyxc",
+"mjkfUamA86k",
+"n8t22OqcXzM",
+"qROPAuI59Ds",
+"tfk9L4F1VPc",
+"yyN8Wn6wk6E"
+],
+"watch": {
+"-PUjcgvgPxw": [
+2,
+11,
+"2026-08-16",
+true
+],
+"0ptRkCzquEU": [
+62692,
+13,
+"2026-10-19",
+true
+],
+"2BrntkrSyqI": [
+5,
+12,
+"2026-10-28",
+true
+],
+"3JQfxIh6NTg": [
+1295175,
+24,
+"2026-07-30",
+false
+],
+"4w_VnSIuJgk": [
+424586,
+30,
+"2026-06-26",
+false
+],
+"5MXZWHwWL3Y": [
+6570219,
+30,
+"2026-04-14",
+false
+],
+"5bOVv55qa1s": [
+237769,
+11,
+"2026-07-22",
+true
+],
+"6vgwu_6v3kc": null,
+"8M7cqCYh8Gs": [
+1014445,
+25,
+"2026-06-30",
+false
+],
+"9jF0MdtA0A4": [
+8011,
+11,
+"2026-05-27",
+true
+],
+"A6DA8ebRQwI": [
+187,
+63,
+"2026-07-30",
+false
+],
+"AEY5W9pq2d8": [
+21851786,
+10,
+"2026-04-14",
+false
+],
+"BnyEtDxsO5I": [
+501,
+118,
+"2026-11-24",
+false
+],
+"BowN2dbmU9k": [
+5039,
+11,
+"2026-05-27",
+true
+],
+"CGOYSEGqkkE": [
+702815,
+12,
+"2026-10-19",
+true
+],
+"CYN46-TrF1A": [
+80339,
+12,
+"2026-10-19",
+true
+],
+"InJ5sXiSvRk": [
+807893,
+13,
+"2026-10-19",
+true
+],
+"KnvUbMGsySM": [
+4338642,
+30,
+"2026-04-27",
+false
+],
+"LvcHbmeV6dc": [
+6549,
+11,
+"2026-05-27",
+true
+],
+"MNI9FsVQ8qY": [
+10418,
+11,
+"2026-05-27",
+true
+],
+"OrkSijEDaz8": [
+2476136,
+20,
+"2026-06-30",
+false
+],
+"P0TwcGU-81M": [
+48298,
+12,
+"2026-10-26",
+true
+],
+"QAN3BI8aE5o": [
+87572,
+14,
+"2026-10-19",
+true
+],
+"TCJ4KeAZ8jY": [
+272955,
+11,
+"2026-05-27",
+true
+],
+"V1S4YmY_iwo": [
+1384,
+85,
+"2026-09-02",
+false
+],
+"X628UZ2Tv20": [
+16379,
+11,
+"2026-05-27",
+true
+],
+"XHWxBM3wh_s": [
+191,
+63,
+"2026-07-30",
+false
+],
+"ZmC-4z_gzM4": [
+945851,
+20,
+"2026-06-30",
+false
+],
+"aNY2shVIw0E": [
+206498,
+29,
+"2026-04-24",
+false
+],
+"aTXjonfgYHk": [
+6686,
+73,
+"2026-01-23",
+false
+],
+"bSmDQT3uPcQ": [
+1306383,
+25,
+"2026-06-30",
+false
+],
+"bV1taIQ6F-A": [
+517817,
+14,
+"2026-10-19",
+true
+],
+"ce-anagvSaE": [
+544880,
+18,
+"2025-10-14",
+true
+],
+"hHgGohcsOvE": [
+10009,
+23,
+"2026-04-07",
+false
+],
+"hjqyH6rz1ro": [
+123453,
+12,
+"2026-10-19",
+true
+],
+"l6d31WpQyxc": [
+28953,
+11,
+"2026-05-27",
+true
+],
+"mjkfUamA86k": [
+1208,
+61,
+"2026-04-13",
+false
+],
+"n8t22OqcXzM": [
+982,
+63,
+"2026-02-09",
+false
+],
+"qROPAuI59Ds": [
+502048,
+18,
+"2025-10-14",
+true
+],
+"tfk9L4F1VPc": [
+102324,
+26,
+"2025-10-14",
+true
+],
+"yyN8Wn6wk6E": [
+489381,
+30,
+"2026-02-23",
+false
+]
+},
+"oe": {
+"MNI9FsVQ8qY": [
+"IA&H 9_16 AutoAM CAP Ad 1, PMAX",
+"UPS"
+],
+"hjqyH6rz1ro": [
+"2026 Content Archetype Sequential Test Luxury & Premium Goods Source Video",
+"UPS"
+]
+},
+"dropped_401": [],
+"au": {
+"-PUjcgvgPxw": "Ad upload channel",
+"0ptRkCzquEU": "UPS",
+"2BrntkrSyqI": "Ad upload channel",
+"3JQfxIh6NTg": "UPS",
+"4w_VnSIuJgk": "UPS",
+"5MXZWHwWL3Y": "UPS",
+"5bOVv55qa1s": "UPS",
+"8M7cqCYh8Gs": "UPS",
+"9jF0MdtA0A4": "UPS",
+"A6DA8ebRQwI": "UPS",
+"AEY5W9pq2d8": "UPS",
+"BnyEtDxsO5I": "UPS",
+"BowN2dbmU9k": "UPS",
+"CGOYSEGqkkE": "UPS",
+"CYN46-TrF1A": "UPS",
+"InJ5sXiSvRk": "UPS",
+"KnvUbMGsySM": "UPS",
+"LvcHbmeV6dc": "UPS",
+"MNI9FsVQ8qY": "UPS",
+"OrkSijEDaz8": "UPS",
+"P0TwcGU-81M": "UPS",
+"QAN3BI8aE5o": "UPS",
+"TCJ4KeAZ8jY": "UPS",
+"V1S4YmY_iwo": "UPS",
+"X628UZ2Tv20": "UPS",
+"XHWxBM3wh_s": "UPS",
+"ZmC-4z_gzM4": "UPS",
+"aNY2shVIw0E": "UPS",
+"aTXjonfgYHk": "UPS",
+"bSmDQT3uPcQ": "UPS",
+"bV1taIQ6F-A": "UPS",
+"ce-anagvSaE": "UPS",
+"hHgGohcsOvE": "UPS",
+"hjqyH6rz1ro": "UPS",
+"l6d31WpQyxc": "UPS",
+"mjkfUamA86k": "UPS",
+"n8t22OqcXzM": "UPS",
+"qROPAuI59Ds": "UPS",
+"tfk9L4F1VPc": "UPS",
+"yyN8Wn6wk6E": "UPS"
+}
+}

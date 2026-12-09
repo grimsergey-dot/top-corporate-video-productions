@@ -88,3 +88,6 @@ def WSEL(C):
      'live':lambda:['w4A_ECfr_t8'],
      'website':lambda:['Cvb1acjYVbs','qPwxBhmDtn8','eZkRq_XY4FU'],
      'messages':lambda:['yyN8Wn6wk6E','n8t22OqcXzM','HX3cokudpz0','7ko8va9gfnM']}
+
+# the brand's commercials gallery page (gallery.py): url, hero chip label[, intro sentence]
+COMMERCIALS=('/commercials/ups/','All 29 UPS commercials')

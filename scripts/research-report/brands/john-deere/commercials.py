@@ -19,13 +19,20 @@ DESC_OVR={
 }
 ALL_INTRO='All {n} commercials, one version per spot. Click any video to play it, see when it ran and save it to your brief. Analyzed spots also show a video passport: format, hook, structure and story beats.'
 CATS=[('deere','John Deere spots'),('dealer','Dealer commercials'),('upload','Short cuts')]
-CAT_NOTE={'upload':'Short unbranded cuts from an ad upload service channel.'}
+CAT=lambda o:'deere' if o['au']=='John Deere' else ('upload' if o['au']=='Ad upload channel' else 'dealer')
+def _newest(items,N):
+    new=sorted([o for o in items.values() if o['fs'] and o['fs']>='2026-11-01' and o['cat']!='upload'],key=lambda o:o['fs'],reverse=True)
+    still=[o for o in items.values() if o['cat']=='deere' and o['ls']>='2026-12-02']
+    mon=lambda s:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][int(s[5:7])-1]+' '+str(int(s[8:]))
+    return ('The newest ads in Google’s library at our last check (December 3, 2026) are '+'; '.join(f'“{o["t"]}” by {o["au"]} (from {mon(o["fs"])})' for o in new)+'. '
+            +'Deere’s own spots still on air in December: '+', '.join(f'“{o["t"]}”' for o in sorted(still,key=lambda o:-(o['v'] or 0)))+'. The biggest spot of the year, the MLB commercial “Take Me Out to the Ball Game”, ran from May 4 to June 1.')
+EXTRA_N={'newest':_newest,'dealer':lambda items,N:N['c_dealer']}
 
-AIR_KEY='Spring belongs to the Gator XUV and the MLB launch, May to the MLB spot, summer to parts and dealer offers, September to “Get Ready for Fall”. {newmon} is when the most new commercials start: {newcnt} of the {n} on this page were first shown that month, {newdeal} of them from dealers.'
-AIR_NOTE='Bars show the first and last day Google’s ad library shows each ad in the US. The export covers ads first shown from March 2026, so an ad that started earlier appears from its first date in March. Our last check was December 3, 2026.'
+_AIR_KEY='Spring belongs to the Gator XUV and the MLB launch, May to the MLB spot, summer to parts and dealer offers, September to “Get Ready for Fall”. {newmon} is when the most new commercials start: {newcnt} of the {n} on this page were first shown that month, {newdeal} of them from dealers.'
+_AIR_NOTE='Bars show the first and last day Google’s ad library shows each ad in the US. The export covers ads first shown from March 2026, so an ad that started earlier appears from its first date in March. Our last check was December 3, 2026.'
 
-BREAK_KEY='Three of the year’s commercials, second by second: a Deere product spot, a Deere parts spot and the most watched dealer ad.'
-BREAK_IDS=['-MNRS-wS1H0','Ka69ivZb4lE','BmoOni4nW_k']
+_BREAK_KEY='Three of the year’s commercials, second by second: a Deere product spot, a Deere parts spot and the most watched dealer ad.'
+_BREAK_IDS=['-MNRS-wS1H0','Ka69ivZb4lE','BmoOni4nW_k']
 
 DEALER_CARD=dict(img='c3',kicker='Google ad library',title='Deere runs its dealers’ ads',stats=[('57 of 76','videos behind Deere’s YouTube ads belong to dealers'),('4,772','median views of a dealer video'),('28 of 42','analyzed dealer videos end with a call to action')])
 DEALER_KEY='Most John Deere commercials on YouTube are not Deere’s own. {dealer} of the {n} on this page are dealer videos from {dealers_named} and others. They run from John Deere’s own ad account, apparently as cooperative advertising, and they sell: a price, a financing offer and a call to action.'
@@ -82,3 +89,13 @@ METHOD=[
  '**Descriptions and passports** come from our AI analysis of each video (Gemini). Videos without a description were not analyzed.',
  '**External figures** (iSpot, WARC, MediaRadar, Semrush) are given by source and were not rechecked by us.',
 ]
+
+AIR=dict(key=_AIR_KEY,note=_AIR_NOTE+' The busiest month is {busy}.',gantt=lambda o:o['cat']=='deere',gantt_h='John Deere’s own spots',primary=['deere'],legend=('John Deere spots','Dealer ads and short cuts'))
+BREAK=dict(key=_BREAK_KEY,ids=_BREAK_IDS)
+SECTIONS=[
+ dict(id='dealers',nav='Dealer ads',chip='Dealer commercials',h2='Dealer commercials: Deere runs its dealers’ ads',key=DEALER_KEY,card=DEALER_CARD,points=DEALER_POINTS,auto=('dealer',4,'The most watched dealer commercials')),
+ dict(id='channel',nav='Brand spots and creators',chip='On the channel',h2='Brand spots and creator collaborations on @JohnDeere',key=CHANNEL_KEY,card=CHANNEL_CARD,ids=CHANNEL_IDS),
+ dict(id='slogan',nav='The slogan',chip='The slogan',h2='“Nothing Runs Like a Deere” in the 2026 commercials',card=SLOGAN_CARD,text=SLOGAN_TEXT,ids=SLOGAN_IDS),
+ dict(id='campaigns',nav='Campaigns and TV',chip='Campaigns and TV',h2='John Deere advertising campaigns, 2021–2026',key=CAMPAIGN_KEY,md='| Year | Campaign | Who made it | What is known |\n|---|---|---|---|\n'+'\n'.join('| '+' | '.join(r)+' |' for r in CAMPAIGNS)+'\n### TV commercials per iSpot\n'+'\n'.join('- '+x for x in TV_POINTS)),
+]
+MORE_P='The John Deere video marketing report covers a year of YouTube, Instagram, LinkedIn and TikTok: what the brand promotes, what earns views organically, how the videos are made and what B2B marketers can copy.'
