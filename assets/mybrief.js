@@ -1,7 +1,11 @@
 /* My brief page: saved videos + notes + short questions -> /shortlist on the brief Worker */
 document.addEventListener('DOMContentLoaded',function(){
   var API='https://tcvp-briefs.lava-media-usa.workers.dev', SL=window.tcvpShortlist, ST=window.MB_STUDIOS||{}, TOP=window.MB_TOP||[], t0=Date.now();
-  var form=document.getElementById('mb-form'), empty=document.getElementById('mb-empty'), vids=document.getElementById('mb-vids'), to=document.getElementById('mb-to');
+  var form=document.getElementById('mb-form'), empty=document.getElementById('mb-empty'), vids=document.getElementById('mb-vids'), to=document.getElementById('mb-to'), INP=!!window.TCVP_INPAGE_BRIEF;
+  if(!form)return;
+  /* brief template pages: references are optional, links can be typed in */
+  var refBox=form.querySelector('.mb-blk-refs'),refTa=null;
+  if(INP&&refBox){var lb=document.createElement('label');lb.className='mb-reflinks';lb.innerHTML='Links to videos you like <span class="muted">(optional, one per line)</span><textarea id="mb-reflinks" maxlength="1200" placeholder="https://www.youtube.com/watch?v=… — what you like in it"></textarea>';refBox.appendChild(lb);refTa=lb.querySelector('textarea');}
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function track(e,p){try{window.gtag&&gtag('event',e,p||{});}catch(_){}}
   function data(){return SL?SL.data():{items:[],answers:{},contact:{}};}
@@ -13,7 +17,8 @@ document.addEventListener('DOMContentLoaded',function(){
       SL.set(d);history.replaceState(null,'','/my-brief/');draw();}).catch(function(){});
   }
   function draw(){
-    var d=data();empty.hidden=!!d.items.length;form.hidden=!d.items.length;if(!d.items.length){plain();return;}
+    var d=data();empty.hidden=INP||!!d.items.length;form.hidden=!INP&&!d.items.length;if(!d.items.length&&!INP){plain();return;}
+    if(refTa){if(!refTa._set){refTa.value=d.reflinks||'';refTa._set=1;}refTa.parentNode.hidden=!!d.items.length;}
     vids.innerHTML=d.items.map(function(x,i){return '<article class="mb-v" data-k="'+esc(x.k)+'">'+
       '<a class="tp-thumb mb-play" data-cursor="play" href="'+esc(x.u||'#')+'" target="_blank" rel="noopener nofollow" data-i="'+i+'">'+(x.th?'<img src="'+esc(x.th)+'" alt="'+esc(x.t)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'<span class="tp-n disp">'+(i+1)+'</span><span class="tp-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></span></a>'+
       '<div><button type="button" class="mb-rm" data-k="'+esc(x.k)+'">Remove ✕</button><h3>'+esc(x.t)+'</h3><div class="mb-by">'+(x.sn?'by '+esc(x.sn):'')+(x.c&&x.t.indexOf(x.c)<0?' · client: '+esc(x.c):'')+'</div>'+
@@ -45,16 +50,18 @@ document.addEventListener('DOMContentLoaded',function(){
     form.querySelectorAll('.mb-chips[data-c]').forEach(function(g){d.answers[g.dataset.c]=[].slice.call(g.querySelectorAll('button.on')).map(function(b){return b.dataset.v;}).join(', ');});
     d.contact={name:form.elements.name.value,company:form.elements.company.value,email:form.elements.email.value};
     vids.querySelectorAll('textarea[data-note]').forEach(function(t){var x=d.items.filter(function(i){return i.k===t.getAttribute('data-note');})[0];if(x)x.note=t.value;});
+    if(refTa)d.reflinks=refTa.value;
     try{localStorage.setItem('tcvp_brief_v1',JSON.stringify(d));}catch(e){}plain();}
   /* plain-text version of the brief (live template + copy button) */
   var FL=window.MB_FIELDS||[];
   function txt(){var d=data(),a=d.answers||{},c=d.contact||{},L=[];
     L.push((window.MB_TITLE||'VIDEO BRIEF')+(c.company?' — '+c.company:''));if(c.name)L.push('Prepared by '+c.name+(c.company?', '+c.company:''));L.push('');
     FL.forEach(function(f){
-      if(f.refs){L.push(f.h.toUpperCase()+':');if(!d.items.length)L.push('1. (link) — what I like:');d.items.forEach(function(x,i){L.push((i+1)+'. '+x.t+(x.sn?' — by '+x.sn:'')+(x.u||x.em?' — '+(x.u||x.em):''));L.push('   What I like: '+(x.note||''));});L.push('');return;}
+      if(f.refs){L.push(f.h.toUpperCase()+':');if(!d.items.length){var rl=refLines(d);if(rl.length)rl.forEach(function(x,i){L.push((i+1)+'. '+x.u+(x.note?' — what I like: '+x.note:''));});else L.push('1. (link) — what I like:');}d.items.forEach(function(x,i){L.push((i+1)+'. '+x.t+(x.sn?' — by '+x.sn:'')+(x.u||x.em?' — '+(x.u||x.em):''));L.push('   What I like: '+(x.note||''));});L.push('');return;}
       var v=f.keys.map(function(k){return (a[k]||'').trim();}).filter(Boolean).join(' · ');L.push(f.h.toUpperCase()+': '+v);L.push('');});
     return L.join('\n').replace(/\n+$/,'')+'\n';}
-  function plain(){var p=document.getElementById('bp-plain');if(p)p.textContent=txt();var n=document.getElementById('mb-refs-n');if(n){var k=data().items.length;n.textContent=k?k+' saved.':'None saved yet.';}}
+  function refLines(d){return String(d.reflinks||'').split('\n').map(function(l){var m=/https:\/\/[^\s"'<>]+/.exec(l);return m?{u:m[0].slice(0,400),note:l.replace(m[0],'').replace(/^[\s—–:-]+/,'').trim().slice(0,600)}:null;}).filter(Boolean).slice(0,6);}
+  function plain(){var p=document.getElementById('bp-plain');if(p)p.textContent=txt();var n=document.getElementById('mb-refs-n');if(n){var k=data().items.length;n.textContent=k?k+' saved.':(INP?'None saved yet: press ♡ Save on videos above, paste links below, or skip it.':'None saved yet.');}}
   /* evaluation criteria sliders: must total 100% */
   function wBox(){return form.querySelector('.mb-w');}
   function wSl(b){return [].slice.call(b.querySelectorAll('input[type=range]'));}
@@ -83,6 +90,14 @@ document.addEventListener('DOMContentLoaded',function(){
   vids.addEventListener('click',function(e){var rm=e.target.closest('.mb-rm');if(rm){saveForm();SL.remove(rm.dataset.k);draw();return;}
     var a=e.target.closest('.mb-play');if(a&&window.tcvpModal){var x=data().items[+a.dataset.i];if(x&&x.em){e.preventDefault();tcvpModal.open(x.em,x.t);}}});
   document.addEventListener('tcvp:brief',function(){if(!form.hidden)saveForm();draw();});
+  window.addEventListener('storage',function(e){if(e.key!=='tcvp_brief_v1')return;var before=vids.querySelectorAll('.mb-v').length;if(!form.hidden)saveForm();draw();
+    var after=vids.querySelectorAll('.mb-v').length;if(after>before){var v=vids.querySelectorAll('.mb-v')[after-1];if(v){v.classList.add('mb-new');setTimeout(function(){v.classList.remove('mb-new');},2400);}}});
+  /* opened automatically after the first save on another page */
+  if(q.get('from')==='save'&&!INP){history.replaceState(null,'','/my-brief/');var bn=document.createElement('div');bn.className='mb-live';bn.setAttribute('role','status');
+    bn.innerHTML='<div><b>Your brief is open in this tab.</b> Keep browsing in the other tab: every video you save there appears here automatically. When you are ready, add a line on what you like in each and send the brief.</div><button type="button" class="btn btn-ghost btn-sm">Keep browsing</button>';
+    var host=form.hidden?empty:form;host.parentNode.insertBefore(bn,host);
+    bn.querySelector('button').addEventListener('click',function(){try{if(window.opener&&!window.opener.closed){window.opener.focus();return;}}catch(_){}location.href='/';});
+    try{if(window.opener)window.opener.focus();}catch(_){}track('brief_tab_view');}
   draw();
   if(window.tcvpTsNeed)tcvpTsNeed(form);
   form.addEventListener('submit',function(e){e.preventDefault();saveForm();
@@ -91,10 +106,13 @@ document.addEventListener('DOMContentLoaded',function(){
     if(!c.name||!c.company||!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(c.email||'')){st.textContent='Please fill in your name, company and a valid work email.';st.className='bf-status err';return;}
     var slot=form.querySelector('.cf-turnstile-slot'),token=(window.turnstile&&slot&&slot.dataset.w)?turnstile.getResponse(slot.dataset.w):'';
     if(!token){st.textContent='Please complete the security check above.';st.className='bf-status err';return;}
+    var items=d.items.map(function(x){return {t:x.t,c:x.c,sn:x.sn,d:x.d,u:x.u,th:x.th||'',em:x.em,note:x.note||''};});
+    if(!items.length&&INP){items=refLines(d).map(function(x,i){return {t:'Reference link '+(i+1),c:'',sn:'',d:'',u:x.u,th:'',em:'',note:x.note};});
+      if(!items.length)items=[{t:'No reference videos yet: ask the client for examples',c:'',sn:'',d:'',u:location.origin+location.pathname,th:'',em:'',note:''}];}
     var btn=document.getElementById('mb-submit');btn.disabled=true;st.textContent='Sending…';st.className='bf-status';var s=sel();
-    fetch(API+'/shortlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:c.name,company:c.company,email:c.email,items:d.items.map(function(x){return {t:x.t,c:x.c,sn:x.sn,d:x.d,u:x.u,th:x.th||'',em:x.em,note:x.note||''};}),answers:d.answers,studios:s,website:form.elements.website.value,t0:t0,token:token})})
+    fetch(API+'/shortlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:c.name,company:c.company,email:c.email,items:items,answers:d.answers,studios:s,website:form.elements.website.value,t0:t0,token:token})})
       .then(function(r){return r.json();}).then(function(j){
-        if(j.ok){st.innerHTML='<b>Almost done!</b> Check your inbox and click the confirmation link — '+(s.length?'your brief goes to '+s.length+' studio'+(s.length>1?'s':'')+' after that, and ':'')+'you get your brief page and PDF.';st.className='bf-status ok';track('shortlist_submit',{brief_type:'full',videos:d.items.length,studios:s.length,source_page:location.pathname,form:(location.pathname.indexOf('rfp')>=0?'rfp':location.pathname.replace(/\//g,'')||'my-brief')});}
+        if(j.ok){st.innerHTML='<b>Almost done!</b> Check your inbox and click the confirmation link — '+(s.length?'your brief goes to '+s.length+' studio'+(s.length>1?'s':'')+' after that, and ':'')+'you get your brief page and PDF.';st.className='bf-status ok';track('shortlist_submit',{brief_type:'full',videos:d.items.length,typed_links:d.items.length?0:refLines(d).length,studios:s.length,source_page:location.pathname,form:(location.pathname.indexOf('rfp')>=0?'rfp':location.pathname.replace(/\//g,'')||'my-brief')});}
         else{var m={captcha:'Security check failed — please try again.',email:'Please use a valid work email address.',rate:'Too many requests from this connection today — please try again tomorrow.',timing:'Please take a moment to review and send again.',fields:'Please fill in your name, company and a valid work email.',items:'Save at least one video first.',content:'Your text looks like spam — please rephrase.',size:'Your brief is too long — please shorten the notes.'};st.textContent=m[j.error]||'Something went wrong — please try again.';st.className='bf-status err';}
       }).catch(function(){st.textContent='Network error — please try again.';st.className='bf-status err';})
       .finally(function(){btn.disabled=false;try{turnstile.reset(slot.dataset.w);}catch(_){}});
