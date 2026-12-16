@@ -41,29 +41,49 @@ def footer():
      '  <div class="ftr-b"><span>Published by Lava Media, which is ranked #3 under the same criteria as every other studio. No studio paid to be listed.</span><span>Spot a factual error? <a href="/feedback/" style="display:inline;color:#fff;text-decoration:underline">Send us the public source</a> — we correct facts, never scores on request.</span></div>\n</footer>')
 
 TOOLS=[('/video-script-timer/','Video script timer'),('/video-storyboard-template/','Video storyboard template'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','Video production RFP template'),('/tools/','All tools')]
+# Header menu: four task-based groups + one CTA. Each group = list of columns (heading, [(url,label)], optional (url,label) "all" link).
+def CITIES(): return [L for t,hu,ht,subs in WIDE if t=='City rankings' for st,L in subs if st=='Cities'][0]
+def MENU():
+    rep=series.nav_links(); last=series.live()[-1]
+    return [
+     ('Find a studio','/',[
+       ('National ranking',[('/#shortlist','Top 20 studios of 2026'),('/#also','All qualified studios'),('/scores/','Full scores'),('/methodology/','How we rank')],None),
+       ('By industry',[('/industries/healthcare-pharma/','Healthcare & Medical'),('/industries/technology-saas/','B2B Tech & SaaS'),('/industries/manufacturing-industrial/','Manufacturing & Industrial'),('/government-video-production-companies/','Government')],('/industries/','All industries')),
+       ('By city',CITIES(),('/city-rankings/','All city rankings')),
+       ('By video type',[('/video-types/explainer-videos/','Explainer videos'),('/video-types/brand-films-commercials/','Brand films & commercials'),('/video-types/animation-3d/','Animation & 3D'),('/video-types/ai-video/','AI video production')],('/video-types/','All video types')),
+     ],None),
+     ('Examples','/corporate-video-examples/',[
+       ('Best videos of 2026',[('/best-videos/brand-videos-commercials/','Brand videos & commercials'),('/best-videos/explainer-videos/','Explainer videos'),('/best-videos/saas-explainer-videos/','SaaS explainer videos'),('/best-videos/b2b-videos/','B2B videos'),('/best-videos/healthcare-medical-videos/','Healthcare & medical videos'),('/best-videos/2d-animated-videos/','2D animated videos')],('/best-videos/','All top-10 lists')),
+       ('Examples by format',[('/corporate-video-examples/explainer-video-examples/','Explainer videos'),('/corporate-video-examples/motion-graphics-3d-animation-examples/','Motion graphics & 3D'),('/corporate-video-examples/testimonial-video-examples/','Testimonial videos'),('/corporate-video-examples/about-us-video-examples/','About us videos'),('/corporate-video-examples/company-culture-video-examples/','Company culture videos'),('/corporate-video-examples/ai-video-examples/','AI videos')],('/corporate-video-examples/','All 13 example collections')),
+       ('Brand commercials',[(u,t.replace(' commercials','')) for u,t in [x for t_,hu,ht,subs in WIDE if t_=='B2B video research' for st,L in subs if st=='Brand commercials' for x in L]],None),
+     ],None),
+     ('Pricing & planning','/corporate-video-prices/',[
+       ('Prices',[('/corporate-video-prices/','Corporate video prices'),('/corporate-video-prices/explainer-video-cost/','Explainer video cost'),('/corporate-video-prices/animated-video-production-cost/','Animated video cost'),('/corporate-video-prices/commercial-video-production-cost/','Commercial & brand film cost'),('/corporate-video-prices/government-video-contracts/','Government video contracts')],None),
+       ('Planning & templates',[('/how-long-does-video-production-take/','How long production takes'),('/video-brief-template/','Video brief template'),('/animation-brief-template/','Animation brief template'),('/video-production-rfp-template/','RFP template'),('/video-storyboard-template/','Storyboard template'),('/video-script-timer/','Script timer')],('/tools/','All tools')),
+     ],('Ready to brief studios?','Describe your video once and send it to the studios you pick.','/video-brief-template/','Write a brief')),
+     ('Research','/research/',[
+       ('B2B video strategy reports',[(u,t.replace(' video strategy','')) for u,t in rep],(series.HUB,'All brand reports')),
+       ('Guides',[('/guides/b2b-video-marketing/','B2B video marketing'),('/guides/saas-video-marketing/','SaaS video marketing'),('/guides/healthcare-video-marketing/','Healthcare video marketing')],None),
+       ('About the data',[('/methodology/','Methodology'),('/methodology/#video-analysis','How we analyze videos'),('/city-rankings/methodology/','How we rank cities')],None),
+     ],('Latest report',last[1]+' — '+last[3].lower()+'. A year of its video, what it promotes and what B2B marketers can copy.',series.url(last[2]),'Read the report')),
+    ]
 def nav():
-    return ('<nav class="nav" aria-label="Main">\n'
-     '    <a class="navlink" href="/#shortlist">Top 20</a>\n'
-     '    <div class="dd"><a class="navlink" href="/industries/">Industries ▾</a><div class="dd-menu"><a href="/industries/healthcare-pharma/">Healthcare &amp; Medical</a><a href="/industries/technology-saas/">B2B Tech &amp; SaaS</a><a href="/industries/manufacturing-industrial/">Manufacturing &amp; Industrial</a></div></div>\n'
-     '    <div class="dd"><a class="navlink" href="/video-types/">Video types ▾</a><div class="dd-menu"><a href="/video-types/explainer-videos/">Explainer Videos</a><a href="/video-types/brand-films-commercials/">Brand Films &amp; Commercials</a><a href="/video-types/animation-3d/">Animation &amp; 3D</a><a href="/video-types/ai-video/">AI Video Production</a></div></div>\n'
-     '    <a class="navlink" href="/best-videos/">Best videos</a>\n'
-     '    <div class="dd"><a class="navlink" href="/research/">Research ▾</a><div class="dd-menu">'+links(series.nav_links()+[(series.HUB,'All brand reports')])+'</div></div>\n'
-     '    <a class="navlink" href="/corporate-video-prices/">Prices</a>\n'
-     '    <div class="dd"><a class="navlink" href="/tools/">Tools ▾</a><div class="dd-menu">'+links(TOOLS)+'</div></div>\n'
-     '    <a class="navlink" href="/video-brief-template/">Write a brief</a>\n'
-     '    <a class="btn btn-dark btn-sm" href="/methodology/">Methodology</a>\n  </nav>')
+    out=['<nav class="nav" aria-label="Main">']
+    for i,(name,hub,cols,card) in enumerate(MENU()):
+        h=''.join('<div class="mm-c"><div class="mm-h">%s</div>%s%s</div>'%(E(t),links(L),('<a class="mm-all" href="%s">%s →</a>'%(al[0],E(al[1])) if al else '')) for t,L,al in cols)
+        if card: h+='<div class="mm-card"><div class="mm-h">%s</div><p>%s</p><a class="btn btn-dark btn-sm" href="%s">%s</a></div>'%(E(card[0]),E(card[1]),card[2],E(card[3]))
+        n=len(cols)+(1 if card else 0)
+        out.append('    <div class="dd mega"><a class="navlink" href="%s">%s <span aria-hidden="true">▾</span></a><div class="dd-menu mm mm%d">%s</div></div>'%(hub,E(name),n,h))
+    out.append('    <a class="btn btn-dark btn-sm" href="/video-brief-template/">Write a brief</a>\n  </nav>')
+    return '\n'.join(out)
 def mnav():
-    return ('<nav id="mnav" class="mnav" aria-label="Mobile"><div class="mnav-in">\n'
-     '  <a href="/#shortlist">Top 20</a>\n'
-     '  <div class="mgrp">Industries</div><a class="sub" href="/industries/healthcare-pharma/">Healthcare &amp; Medical</a><a class="sub" href="/industries/technology-saas/">B2B Tech &amp; SaaS</a><a class="sub" href="/industries/manufacturing-industrial/">Manufacturing &amp; Industrial</a>\n'
-     '  <div class="mgrp">Video types</div><a class="sub" href="/video-types/explainer-videos/">Explainer Videos</a><a class="sub" href="/video-types/brand-films-commercials/">Brand Films &amp; Commercials</a><a class="sub" href="/video-types/animation-3d/">Animation &amp; 3D</a><a class="sub" href="/video-types/ai-video/">AI Video Production</a>\n'
-     '  <div class="mgrp">Tools</div>'+''.join('<a class="sub" href="%s">%s</a>'%(u,E(t)) for u,t in TOOLS)+'\n'
-     '  <div class="mgrp">B2B video research</div>'+''.join('<a class="sub" href="%s">%s</a>'%(u,E(t)) for u,t in series.nav_links()+[(series.HUB,'All brand reports')])+'\n'
-     '  <a href="/best-videos/">Best videos of 2026</a>\n'
-     '  <a href="/corporate-video-prices/">Corporate video prices</a>\n'
-     '  <a href="/video-brief-template/">Write a video brief</a>\n'
-     '  <a href="/methodology/">Methodology</a>\n'
-     '  <a href="/feedback/">Feedback</a>\n</div></nav>')
+    out=['<nav id="mnav" class="mnav" aria-label="Mobile"><div class="mnav-in">']
+    for name,hub,cols,card in MENU():
+        inner=''.join('<div class="mgrp">%s</div>%s%s'%(E(t),''.join('<a class="sub" href="%s">%s</a>'%(u,E(l)) for u,l in L),('<a class="sub mm-all" href="%s">%s →</a>'%(al[0],E(al[1])) if al else '')) for t,L,al in cols)
+        out.append('  <details class="mdd"><summary>%s</summary><div class="mdd-in">%s</div></details>'%(E(name),inner))
+    out.append('  <a class="btn btn-dark mcta" href="/video-brief-template/">Write a brief</a>')
+    out.append('  <a href="/feedback/">Contact &amp; corrections</a>\n</div></nav>')
+    return '\n'.join(out)
 
 def all_urls():
     out=set(u.split('#')[0] for _,L in G for u,_ in L)

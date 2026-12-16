@@ -1088,3 +1088,33 @@ body.sb-has-sel .sb-put{display:block}
 .mb-reflinks textarea{min-height:84px;resize:vertical;margin-top:8px}
 .mb-reflinks .muted{text-transform:none;letter-spacing:0;font-weight:500;color:#6B5C99}
 @media (max-width:700px){.mb-reflinks{margin-left:0}}
+/* ===== header mega menu (2026-12-16): 4 task groups + CTA ===== */
+.hdr{position:relative}
+.nav{gap:26px}
+.dd.mega{position:static}
+.dd.mega>.navlink span{font-size:11px;margin-left:2px;display:inline-block;transition:transform .2s ease}
+.dd.mega:hover>.navlink span,.dd.mega:focus-within>.navlink span{transform:rotate(180deg)}
+.dd-menu.mm{left:auto;right:0;top:68px;min-width:0;width:min(1000px,100%);padding:26px 26px 22px;gap:6px 22px;z-index:40}
+.dd-menu.mm::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+.dd.mega:hover>.dd-menu.mm,.dd.mega:focus-within>.dd-menu.mm{display:grid}
+.mm2{grid-template-columns:repeat(2,minmax(0,1fr))}.mm3{grid-template-columns:repeat(3,minmax(0,1fr))}.mm4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mm-c{min-width:0}
+.mm-h{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5B3BEB;font-weight:600;padding:2px 12px 8px}
+.dd-menu.mm a{padding:7px 12px;font-size:14px;line-height:1.35}
+.dd-menu.mm a.mm-all{color:#5B3BEB;font-weight:600;margin-top:4px}
+.mm-card{background:#F0EBFF;border-radius:16px;padding:18px 18px 20px;align-self:start}
+.mm-card .mm-h{padding:0 0 8px}
+.mm-card p{margin:0 0 16px;font-size:14px;line-height:1.5;color:#2B1078}
+.dd-menu.mm .mm-card a.btn{display:inline-flex;padding:0 20px;color:#fff;font-size:14px}
+.dd-menu.mm .mm-card a.btn:hover{background:#2B1078}
+@media (max-width:1180px){
+  .mnav details.mdd{border-bottom:1px solid #F0EBFF}
+  .mnav details.mdd>summary{list-style:none;cursor:pointer;padding:14px 4px;font-weight:600;color:#1C0A45;display:flex;justify-content:space-between;align-items:center}
+  .mnav details.mdd>summary::-webkit-details-marker{display:none}
+  .mnav details.mdd>summary::after{content:"+";font-size:20px;font-weight:400;color:#5B3BEB;line-height:1}
+  .mnav details.mdd[open]>summary::after{content:"−"}
+  .mnav .mdd-in{padding:0 0 10px}
+  .mnav .mdd-in a.sub{border-bottom:0;padding:8px 4px 8px 16px}
+  .mnav .mdd-in a.mm-all{color:#5B3BEB}
+  .mnav a.mcta{display:flex;justify-content:center;color:#fff;margin:16px 0 8px;border-bottom:0;padding:0 26px}
+}
