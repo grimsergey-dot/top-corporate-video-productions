@@ -120,7 +120,143 @@ def nyc():
     b.append(''.join(f'<line x1="{x}" y1="{by-6}" x2="{x}" y2="{by-30-abs(((x-t1)%(t2-t1))-(t2-t1)/2)/2.4:.1f}" stroke="{C["ink"]}" stroke-width="1" opacity=".6"/>' for x in range(t1+16,t2-16,16)))
     return wrap(''.join(b),(1180,84,42))
 
+def waves(y,color,step=100,op=.5,n=3,gap=13):
+    return ''.join(f'<path d="M{x},{y+((x//step)%n)*gap} q22,-7 44,0" stroke="{color}" stroke-width="2" fill="none" opacity="{op}"/>' for x in range(20,W,step))
+
+def sf():
+    b=[]; G=296
+    # hills
+    b.append(path(f'M0,{G} L0,206 C120,150 240,176 350,214 S 560,250 700,212 S 980,150 1120,190 S 1340,230 {W},182 L{W},{G} Z',C['far']))
+    b.append(generic(31,G,C['far'],80,170,24,54,x0=600,x1=1440))
+    b.append(generic(32,G,C['mid'],55,140,22,50,x0=600,x1=1440,win=C['win'],skip=((760,880),(990,1080),(1170,1400))))
+    # Salesforce Tower
+    sx=1035
+    b.append(path(f'M{sx-31},{G} L{sx-31},{G-196} Q{sx-29},{G-262} {sx-14},{G-266} L{sx+14},{G-266} Q{sx+29},{G-262} {sx+31},{G-196} L{sx+31},{G} Z',C['mid2']))
+    b.append(windows(sx-26,G-214,52,208,C['win'],cols=7,rows=24,op=.45,seed=5))
+    b.append(''.join(rect(sx-20,G-254+i*9,40,3,C['win'],' opacity=".5"') for i in range(4)))
+    # Transamerica Pyramid
+    tx=820
+    b.append(poly([(tx-46,G),(tx-3,G-268),(tx+3,G-268),(tx+46,G)],C['front']))
+    b.append(poly([(tx-23,G-96),(tx-30,G-96),(tx-13,G-196),(tx-8,G-196)],C['deep'])); b.append(poly([(tx+23,G-96),(tx+30,G-96),(tx+13,G-196),(tx+8,G-196)],C['deep']))
+    for i in range(17):
+        y=G-12-i*11; hw=46-(G-y)*43/268-6
+        b.append(''.join(rect(tx-hw+j*9,y-5,5,5,C['win'],' opacity=".45"') for j in range(int(hw*2//9))))
+    b.append(rect(tx-1.2,G-290,2.4,26,C['deep']))
+    # hill with Coit Tower
+    b.append(path(f'M1140,{G} Q1200,{G-74} 1285,{G-78} T1440,{G-20} L1440,{G} Z',C['mid2']))
+    b.append(trees(33,G-62,C['mid2'],14,1200,1360,10,18))
+    cx=1282
+    b.append(rect(cx-13,G-166,26,96,C['front'])); b.append(rect(cx-16,G-174,32,12,C['front']))
+    b.append(''.join(rect(cx-10+i*8,G-160,4,14,C['win'],' opacity=".6"') for i in range(3)))
+    b.append(rect(cx-11,G-184,22,11,C['front'])); b.append(''.join(rect(cx-9+i*7,G-100+0,2,28,C['win'],' opacity=".25"') for i in range(3)))
+    # Painted Ladies row
+    for i,x in enumerate(range(1120,1440,52)):
+        col=[C['front'],C['pink'],C['mid'],C['front'],C['pink'],C['mid2'],C['front']][i%7]
+        b.append(rect(x,G-44,46,60,col)); b.append(poly([(x-2,G-44),(x+23,G-72),(x+48,G-44)],col))
+        w=C['win']; b.append(rect(x+18,G-58,10,9,w,' opacity=".8"'))
+        b.append(''.join(rect(x+6+k*13,G-36,8,14,w,' opacity=".8"') for k in range(3))); b.append(rect(x+7,G-14,20,14,w,' opacity=".6"')); b.append(rect(x+32,G-14,8,18,C['ink'],' opacity=".6"'))
+    # bay
+    b.append(rect(0,G,W,H-G,'#3F2A9A'))
+    b.append(waves(G+24,C['mid2']))
+    # Golden Gate Bridge (front, left)
+    by=G-14; t1,t2=170,520; top=86
+    b.append(f'<path d="M0,{by-70} Q{t1*0.55:.0f},{by-20} {t1},{top} Q{(t1+t2)/2:.0f},{2*(by-10)-top:.0f} {t2},{top} Q{t2+80},{by-20} {t2+190},{by-4}" stroke="{C["ink"]}" stroke-width="4" fill="none"/>')
+    def cable(x):
+        if t1<=x<=t2:
+            t=(x-t1)/(t2-t1); return top*(1-t)**2+2*t*(1-t)*(2*(by-10)-top)+top*t*t
+        return None
+    b.append(''.join(f'<line x1="{x}" y1="{cable(x):.1f}" x2="{x}" y2="{by}" stroke="{C["ink"]}" stroke-width="1.3" opacity=".65"/>' for x in range(t1+18,t2-8,16)))
+    b.append(rect(0,by,t2+190,10,C['front'])); b.append(rect(0,by+10,t2+190,4,C['ink']))
+    b.append(path(f'M640,{G+3} Q690,{by-16} 730,{by-12} T800,{G+3} Z',C['mid2'])); b.append(trees(34,by+4,C['mid2'],6,690,770,8,13))
+    for tx_ in (t1,t2):
+        for dx in (-17,9): b.append(rect(tx_+dx,top-6,8,G+18-top,C['front']))
+        for y in (top+2,top+46,top+92,top+140): b.append(rect(tx_-17,y,34,10,C['front']))
+        b.append(rect(tx_-26,G+8,52,14,C['ink']))
+    b.append(path(f'M0,{H-18} C 240,{H-34} 480,{H-8} 760,{H-22} S 1200,{H-30} {W},{H-14} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(650,92,44))
+
+def boston():
+    b=[]; G=292
+    b.append(generic(41,G,C['far'],60,160,26,60))
+    b.append(generic(42,G,C['mid'],50,128,24,54,win=C['win'],skip=((250,470),(560,700),(800,960))))
+    # Prudential Tower
+    px=330; b.append(rect(px-31,G-210,62,210,C['front'])); b.append(windows(px-27,G-196,54,190,C['win'],cols=8,rows=24,op=.35,seed=9))
+    b.append(rect(px-31,G-206,62,5,C['deep'])); b.append(rect(px-20,G-222,40,12,C['front'])); b.append(rect(px-1.5,G-262,3,42,C['deep']))
+    # Hancock tower (slim glass slab)
+    hx=430; b.append(poly([(hx-23,G),(hx-23,G-236),(hx+25,G-246),(hx+25,G)],C['mid2']))
+    b.append(poly([(hx+25,G),(hx+25,G-246),(hx+35,G-240),(hx+35,G)],C['front']))
+    b.append(''.join(f'<path d="M{hx-23},{G-14-i*15} L{hx+25},{G-14-i*15.6:.1f}" stroke="{C["win"]}" stroke-width="1.6" opacity=".5"/>' for i in range(15)))
+    # State House with the golden dome on Beacon Hill
+    sx=640; b.append(path(f'M500,{G} Q560,{G-26} 640,{G-26} T780,{G} Z',C['mid2']))
+    b.append(rect(sx-92,G-66,184,50,C['front'])); b.append(rect(sx-40,G-84,80,20,C['front'])); b.append(poly([(sx-44,G-84),(sx,G-102),(sx+44,G-84)],C['front']))
+    b.append(''.join(rect(sx-36+i*10.4,G-80,4,38,C['win'],' opacity=".7"') for i in range(8)))
+    b.append(''.join(rect(sx+d+i*11,G-56,6,12,C['win'],' opacity=".5"') for d in (-86,46) for i in range(4)))
+    b.append(rect(sx-27,G-108,54,12,C['front'])); b.append(path(f'M{sx-27},{G-108} Q{sx-27},{G-146} {sx},{G-148} Q{sx+27},{G-146} {sx+27},{G-108} Z',C['sun']))
+    b.append(rect(sx-5,G-160,10,14,C['front'])); b.append(poly([(sx-5,G-160),(sx,G-176),(sx+5,G-160)],C['sun']))
+    # Custom House Tower
+    cx=880; b.append(rect(cx-26,G-178,52,178,C['front'])); b.append(windows(cx-22,G-150,44,146,C['win'],cols=5,rows=15,op=.4,seed=3))
+    b.append(f'<circle cx="{cx}" cy="{G-164}" r="9" fill="{C["win"]}"/><path d="M{cx},{G-164} v-6 M{cx},{G-164} h4" stroke="{C["ink"]}" stroke-width="1.6"/>')
+    b.append(rect(cx-22,G-190,44,14,C['front'])); b.append(poly([(cx-22,G-190),(cx,G-244),(cx+22,G-190)],C['deep'])); b.append(rect(cx-1.2,G-258,2.4,16,C['deep']))
+    b.append(rect(cx-44,G-44,88,44,C['front'])); b.append(''.join(rect(cx-38+i*13,G-38,5,34,C['win'],' opacity=".5"') for i in range(6)))
+    # riverside trees, river
+    b.append(trees(43,G+2,C['mid2'],18,0,980,9,17)); b.append(trees(44,G+2,C['pink'],7,0,960,8,14))
+    b.append(rect(0,G,W,H-G,'#3F2A9A')); b.append(waves(G+26,C['mid2']))
+    # Zakim Bridge (front, right)
+    by=G-6; t1,t2=1090,1330
+    b.append(rect(960,by,W-960,9,C['ink']))
+    for t in (t1,t2):
+        for d in range(1,10):
+            b.append(f'<path d="M{t},{by-150+d*8} L{t-d*13},{by} M{t},{by-150+d*8} L{t+d*13},{by}" stroke="{C["front"]}" stroke-width="1.4" opacity=".75" fill="none"/>')
+        b.append(poly([(t-24,G+22),(t-15,G+22),(t-2,by-100),(t-2,by-112),(t-5,by-112)],C['ink'])); b.append(poly([(t+24,G+22),(t+15,G+22),(t+2,by-100),(t+2,by-112),(t+5,by-112)],C['ink']))
+        b.append(rect(t-5,by-168,10,66,C['ink'])); b.append(poly([(t-5,by-168),(t,by-190),(t+5,by-168)],C['ink']))
+    # sailboats
+    for x,y,k in ((180,G+34,1.0),(540,G+44,1.2),(770,G+30,.9)):
+        b.append(poly([(x,y-38*k),(x,y-4),(x+20*k,y-4)],C['win'])); b.append(poly([(x-3,y-32*k),(x-3,y-4),(x-15*k,y-4)],C['pink'])); b.append(path(f'M{x-18*k:.1f},{y-1} h{42*k:.1f} l{-7*k:.1f},{8*k:.1f} h{-28*k:.1f} Z',C['ink']))
+    return wrap(''.join(b),(1210,84,42))
+
+def atlanta():
+    b=[]; G=312
+    b.append(generic(51,G,C['far'],70,180,28,62))
+    b.append(generic(52,G,C['mid'],50,140,26,56,win=C['win'],skip=((240,480),(590,760),(860,1010),(1080,1330))))
+    # Bank of America Plaza: shaft, stepped crown, open gold spire
+    bx=670; b.append(rect(bx-37,G-206,74,206,C['front'])); b.append(windows(bx-33,G-198,66,192,C['win'],cols=8,rows=22,op=.4,seed=4))
+    for i,(w,h) in enumerate([(62,8),(50,8)]): b.append(rect(bx-w/2,G-214-i*8,w,h+1,C['front']))
+    b.append(poly([(bx-24,G-222),(bx,G-282),(bx+24,G-222)],C['sun']))
+    b.append(''.join(f'<path d="M{bx-24+i*5.4:.1f},{G-222-i*13.5:.1f} h{48-i*10.8:.1f}" stroke="{C["front"]}" stroke-width="2"/>' for i in range(1,4)))
+    b.append(rect(bx-1.3,G-304,2.6,24,C['deep']))
+    # Westin Peachtree Plaza: cylinder with a restaurant on top
+    wx=410; b.append(rect(wx-27,G-212,54,212,C['mid2'])); b.append(f'<ellipse cx="{wx}" cy="{G-212}" rx="27" ry="6" fill="{C["mid2"]}"/>')
+    b.append(''.join(rect(wx-25+i*7.4,G-198,3.4,192,C['win'],' opacity=".4"') for i in range(7)))
+    b.append(rect(wx-31,G-222,62,12,C['front'],' rx="5"')); b.append(rect(wx-15,G-232,30,10,C['front'])); b.append(rect(wx-1.2,G-254,2.4,24,C['deep']))
+    b.append(rect(wx+27,G-196,9,196,C['front']))
+    # One Atlantic Center style tower: pitched copper roof
+    ax=930; b.append(rect(ax-31,G-176,62,176,C['front'])); b.append(windows(ax-27,G-168,54,162,C['win'],cols=6,rows=18,op=.4,seed=12))
+    b.append(poly([(ax-31,G-176),(ax-18,G-198),(ax+18,G-198),(ax+31,G-176)],C['front'])); b.append(poly([(ax-18,G-198),(ax,G-240),(ax+18,G-198)],C['pink'])); b.append(rect(ax-1.2,G-258,2.4,20,C['deep']))
+    # Ferris wheel
+    import math as m
+    fx,fy,r=250,G-86,70
+    b.append(poly([(fx-40,G+4),(fx-33,G+4),(fx+3,fy),(fx-3,fy)],C['ink'])); b.append(poly([(fx+40,G+4),(fx+33,G+4),(fx-3,fy),(fx+3,fy)],C['ink']))
+    b.append(f'<circle cx="{fx}" cy="{fy}" r="{r}" fill="none" stroke="{C["front"]}" stroke-width="4"/><circle cx="{fx}" cy="{fy}" r="{r-9}" fill="none" stroke="{C["front"]}" stroke-width="1.5"/>')
+    for i in range(16):
+        a=i*m.pi/8; x,y=fx+r*m.cos(a),fy+r*m.sin(a)
+        b.append(f'<line x1="{fx}" y1="{fy}" x2="{x:.1f}" y2="{y:.1f}" stroke="{C["front"]}" stroke-width="1.4" opacity=".8"/>')
+        b.append(rect(x-5,y-2,10,10,[C['win'],C['sun'],C['pink']][i%3],f' rx="3" stroke="{C["front"]}" stroke-width="1.5"'))
+    b.append(f'<circle cx="{fx}" cy="{fy}" r="6" fill="{C["ink"]}"/>')
+    # stadium with a faceted, petal-like roof
+    sx=1205; y0=G-64
+    b.append(poly([(sx-122,G),(sx-134,y0+8),(sx-96,y0-22),(sx+96,y0-22),(sx+134,y0+8),(sx+122,G)],C['front']))
+    for i in range(8):
+        xa=sx-122+i*30.5
+        b.append(poly([(xa+2,G),(xa+15,y0-14),(xa+28.5,G)],C['mid2'] if i%2 else C['win'])); 
+    b.append(rect(sx-122,G-9,244,9,C['front']))
+    b.append(poly([(sx-96,y0-22),(sx-42,y0-42),(sx,y0-30),(sx+42,y0-42),(sx+96,y0-22)],C['deep']))
+    # tree canopy and park
+    b.append(trees(53,G+4,C['mid2'],34,330,W,11,21)); b.append(trees(54,G+4,C['pink'],12,320,W,10,17)); b.append(trees(55,G+4,C['mid2'],7,0,150,12,20))
+    b.append(rect(0,G,W,H-G,C['deep']))
+    b.append(path(f'M0,{G+16} C 280,{G+2} 620,{G+26} 900,{G+14} S 1320,{G+6} {W},{G+18} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1110,74,40))
+
 os.makedirs('../../assets/city',exist_ok=True)
-for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc)]:
+for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta)]:
     open(f'../../assets/city/{n}.svg','w').write(f())
 print('ok')
