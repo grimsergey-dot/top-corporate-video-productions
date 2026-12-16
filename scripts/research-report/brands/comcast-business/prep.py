@@ -8,7 +8,7 @@ for vid,acc,t,d,v,vt in EXTRA: rows.append(dict(vid='yt:'+vid,acc=acc,title=t,du
 T={"VlltL_WgOz8":"Does It All","wTIvSeAxV_8":"Does It All (vertical)","w5mf3Pmu3Vo":"Total Solutions Advantage (vertical)","I-lJVqRirgQ":"Reliability Machine","_R1wD8IgfWg":"Reliability Machine (vertical)","o5K0sxbjuiA":"Reliability Machine (square)","Sufhcx5EY8c":"Five-Year Price Lock"}
 CH={'yt:ComcastBusiness':'@ComcastBusiness','ad':'YouTube ad, unlisted','camp2025':'@ComcastBusiness, unlisted','site':'Unlisted, on business.comcast.com'}
 TV={'xJ0aK7PIIbM','qx8My78uK2s','ydwPnQLlRq0','fJPNXwcNjaQ','Vc1rzu9x08A'}
-CATS=[('tv','TV commercials with Liev Schreiber'),('ads','YouTube ads, unlisted'),('camp2025','2025 campaign, unlisted'),('stories','Customers and partners'),('cyber','Cybersecurity expertise'),('site','On the website')]
+CATS=[('tv','2026 campaign with Liev Schreiber'),('ads','YouTube ads, unlisted'),('camp2025','2025 campaign, unlisted'),('stories','Customers and partners'),('cyber','Cybersecurity expertise'),('site','On the website')]
 def mmss(s):
     s=int(s or 0); return (f'{s//3600}:{s%3600//60:02d}:{s%60:02d}' if s>=3600 else f'{s//60}:{s%60:02d}')
 def num(n):

@@ -122,4 +122,7 @@ Brand folder needs:
 
 ### Small text switches (Comcast Business)
 - `HERO=dict(..., cap_pre='')` removes the default “On YouTube, ” before the hero caption when the headline figure is about another platform.
+- `UPDATED_LABEL`, `MODIFIED`: the date on the page and in JSON-LD (defaults: Dec 9, 2026).
+- A section with `early=True` goes right after the gallery, before the air dates (use it when Semrush shows that people search for it most, e.g. the actor for Comcast Business). `md_subs=[(from,to)]` edits a slice taken from the report.
+- `ads_lib.json`: an ad's first day in Google's library belongs to the ad, not to the video. Use the later of that day and the video's upload date.
 - `GAL_INTRO='{n} {b} videos …'` replaces the first sentence of the gallery intro (for example, when several versions of one ad are shown or some videos were not analyzed).

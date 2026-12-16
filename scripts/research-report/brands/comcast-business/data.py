@@ -4,7 +4,7 @@ SLUG='comcast-business-video-marketing-strategy'
 TITLE='Comcast Business Video Marketing Strategy: Ads & Data (2026)'
 DESC='Comcast Business commercials with Liev Schreiber, golf Reels, LinkedIn and unlisted YouTube ads: a year of video analyzed, and what B2B marketers can copy.'
 H1='Comcast Business Video Marketing Strategy: Commercials, Golf and Where the Views Are'
-LEDE='How does Comcast Business use video marketing? We analyzed a full year of Comcast Business video — 15 YouTube videos, 22 Instagram Reels, 21 LinkedIn video posts, TV commercials with Liev Schreiber and unlisted YouTube ads. The short answer: one slogan, two conversations. Small businesses get short ads that sell a plan; large companies get golf, customer stories and cyber threat numbers. Here is what B2B marketers can copy.'
+LEDE='How does Comcast Business use video marketing? We analyzed a full year of Comcast Business video — 15 YouTube videos, 22 Instagram Reels, 21 LinkedIn video posts, 2026 campaign with Liev Schreiber and unlisted YouTube ads. The short answer: one slogan, two conversations. Small businesses get short ads that sell a plan; large companies get golf, customer stories and cyber threat numbers. Here is what B2B marketers can copy.'
 FACTS=['<b>84%</b> of Instagram views come from <b>THE PLAYERS and golf</b>','Public YouTube median: <b>313</b> views','<b>5 of 85</b> website pages carry video']
 BYLINE='Lava Media research · Data: Dec 3, 2025 – Dec 3, 2026 · Updated Dec 16, 2026'
 PUBLISHED='2026-12-16'; MODIFIED='2026-12-16'
@@ -82,3 +82,4 @@ def WSEL(C):
      'live':lambda:['iRfX5r61JrQ'],
      'website':lambda:['73nmimHecpY','q_kVnVMu0cs','rgMNzFnpaxo','Z37TfQyQEHk'],
      'messages':lambda:['ydwPnQLlRq0','w5mf3Pmu3Vo','jPLNRCeA02Q','hRCcV2kw0JE']}
+COMMERCIALS=('/commercials/comcast-business/','All 11 Comcast Business commercials','Who the actors are, when the ads ran and the TV spots by name are on a separate page:')

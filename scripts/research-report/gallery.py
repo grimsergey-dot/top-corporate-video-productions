@@ -97,6 +97,7 @@ def inline(t):
     t=E_(t,quote=False)
     t=re.sub(r'\[([^\]]+)\]\((https?://[^)]+|/[^)]*)\)',r'<a href="\2">\1</a>',t)
     t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
+    t=re.sub(r'(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])',r'<em>\1</em>',t)
     return t
 def yt(o,cls='vr-yt'):
     badge='<span class="cg-unl">Unlisted</span>' if o['unl'] else ''
@@ -147,7 +148,7 @@ def md(text):
 H=ALL[C['HERO_ID']]
 hero=f'''<section class="vr-hero cg-hero">
 <div class="vr-hero-l">
-<div class="chips"><a class="chip" href="/research/{C['REPORT']}/">{E_(C['BRAND'])} video research</a><span class="chip">Updated Dec 9, 2026</span></div>
+<div class="chips"><a class="chip" href="/research/{C['REPORT']}/">{E_(C['BRAND'])} video research</a><span class="chip">{E_(C.get('UPDATED_LABEL','Updated Dec 9, 2026'))}</span></div>
 <h1 class="disp">{E_(C['H1'])}</h1>
 <p class="vr-lede">{E_(F(C['LEDE']))}</p>
 <div class="vr-cta"><a class="btn btn-dark" href="#all">{F(C.get("HERO_BTN","Watch all {n} commercials"))}</a><a class="btn btn-ghost" href="/research/{C['REPORT']}/">Read the full report</a></div>
@@ -165,6 +166,28 @@ ids=sorted(items,key=lambda k:(order[items[k]['cat']],-(items[k]['v'] or 0)))
 cnt=Counter(o['cat'] for o in items.values())
 chips=f'<button type="button" class="chip on" data-f="">All commercials <span class="muted">{N["n"]}</span></button>'+''.join(f'<button type="button" class="chip" data-f="{c}">{E_(n)} <span class="muted">{cnt[c]}</span></button>' for c,n in C['CATS'] if cnt.get(c))
 add('all','All commercials',sec('all','All commercials',F(C.get('ALL_H2',f'All {{n}} {C["BRAND"]} commercials of 2026')),f'<p class="vr-gal-i">{E_(F(C["ALL_INTRO"]))}</p><div class="chips vr-filter" role="group" aria-label="Filter by type">{chips}</div><div class="vr-gal cg-gal" data-step="12">{"".join(card(items[k]) for k in ids)}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more commercials</button></div>'))
+
+def brand_sections(early):
+  for X_ in C.get('SECTIONS',[]):
+    if bool(X_.get('early'))!=early: continue
+    body=(key(F(X_['key'])) if X_.get('key') else '')+(scard(X_['card']) if X_.get('card') else '')
+    body+=''.join(f'<p>{inline(F(p))}</p>' for p in X_.get('text',[]))
+    if X_.get('points'): body+=ul(X_['points'])
+    if X_.get('md'):
+        t_=rmd(*X_['md']) if isinstance(X_['md'],tuple) else X_['md']
+        for a_,b_ in X_.get('md_subs',[]):
+            assert a_ in t_,a_
+            t_=t_.replace(a_,b_)
+        body+=md(t_)
+    if X_.get('auto'):
+        c_,n_,h_=X_['auto']; vs=sorted([o for o in items.values() if o['cat']==c_],key=lambda o:-(o['v'] or 0))[:n_]
+        body+=f'<h3 class="disp">{E_(h_)}</h3><div class="vr-watch-g vr-g4">'+''.join(card(o,False) for o in vs)+'</div>'
+    if X_.get('ids'):
+        vs=[ALL[k] for k in X_['ids'] if k in ALL]
+        body+=('<div class="vr-gal cg-gal cg-static">' if len(vs)>2 else '<div class="vr-watch-g vr-g2 cg-two">')+''.join(card(o) for o in vs)+'</div>'
+    if X_.get('md_after'): body+=md(X_['md_after'])
+    add(X_['id'],X_['nav'],sec(X_['id'],X_['chip'],F(X_['h2']),body))
+brand_sections(True)
 
 # air dates
 A=C.get('AIR')
@@ -207,20 +230,8 @@ if B:
     words={1:'one',2:'two',3:'three',4:'four',5:'five'}
     add('breakdowns','Breakdowns',sec('breakdowns','Breakdowns',f'How {words.get(len(bl),len(bl))} commercials are built, second by second',key(F(B['key']))+sbo+'</div>'))
 
-# brand sections
-for X_ in C.get('SECTIONS',[]):
-    body=(key(F(X_['key'])) if X_.get('key') else '')+(scard(X_['card']) if X_.get('card') else '')
-    body+=''.join(f'<p>{inline(F(p))}</p>' for p in X_.get('text',[]))
-    if X_.get('points'): body+=ul(X_['points'])
-    if X_.get('md'): body+=md(X_['md'])
-    if X_.get('auto'):
-        c_,n_,h_=X_['auto']; vs=sorted([o for o in items.values() if o['cat']==c_],key=lambda o:-(o['v'] or 0))[:n_]
-        body+=f'<h3 class="disp">{E_(h_)}</h3><div class="vr-watch-g vr-g4">'+''.join(card(o,False) for o in vs)+'</div>'
-    if X_.get('ids'):
-        vs=[ALL[k] for k in X_['ids'] if k in ALL]
-        body+=('<div class="vr-gal cg-gal cg-static">' if len(vs)>2 else '<div class="vr-watch-g vr-g2 cg-two">')+''.join(card(o) for o in vs)+'</div>'
-    if X_.get('md_after'): body+=md(X_['md_after'])
-    add(X_['id'],X_['nav'],sec(X_['id'],X_['chip'],F(X_['h2']),body))
+# brand sections ('early':True puts a section right after the gallery, before the air dates)
+brand_sections(False)
 # faq
 FAQ=[(q,F(a)) for q,a in C['FAQ']]
 add('faq','FAQ',sec('faq','FAQ',f'{C["BRAND"]} commercials: questions people ask',''.join(f'<details class="vr-faq"><summary><h3>{E_(q)}</h3></summary><p>{E_(a,quote=False)}</p></details>' for q,a in FAQ)))
@@ -235,12 +246,14 @@ URL=f"https://topcorporatevideoproduction.com/commercials/{C['SLUG']}/"
 def iso(s): return f'PT{int(s)//60}M{int(s)%60}S'
 vlist=[ALL[k] for k in ids]+list(CH.values())
 ld={"@context":"https://schema.org","@graph":[
- {"@type":"CollectionPage","name":C['H1'],"description":F(C['DESC']),"url":URL,"inLanguage":"en-US","dateModified":"2026-12-09","isPartOf":{"@id":"https://topcorporatevideoproduction.com/#website"},"publisher":{"@id":"https://topcorporatevideoproduction.com/#organization"},"mainEntity":{"@id":URL+"#list"}},
+ {"@type":"CollectionPage","name":C['H1'],"description":F(C['DESC']),"url":URL,"inLanguage":"en-US","dateModified":C.get("MODIFIED","2026-12-09"),"isPartOf":{"@id":"https://topcorporatevideoproduction.com/#website"},"publisher":{"@id":"https://topcorporatevideoproduction.com/#organization"},"mainEntity":{"@id":URL+"#list"}},
  {"@type":"ItemList","@id":URL+"#list","name":F(C['TITLE']),"numberOfItems":len([x for x in vlist if x['pub']]),"itemListElement":[{"@type":"ListItem","position":i+1,"item":{"@type":"VideoObject","name":o['t'],"description":o['desc'] or f"{C['BRAND']} commercial by {o['au']}, {o['d']}"+(f", shown in the US {air(o['fs'],o['ls'])}" if o['fs'] else '')+'.',"thumbnailUrl":f"https://i.ytimg.com/vi/{o['id']}/hqdefault.jpg","uploadDate":o['pub'],"duration":iso(o['dur']),"embedUrl":f"https://www.youtube.com/embed/{o['id']}","contentUrl":f"https://www.youtube.com/watch?v={o['id']}",**({"interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":o['v']}} if o['v'] else {})}} for i,o in enumerate([x for x in vlist if x['pub']])]},
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ranking","item":"https://topcorporatevideoproduction.com/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://topcorporatevideoproduction.com/research/"},{"@type":"ListItem","position":3,"name":f"{C['BRAND']} video marketing strategy","item":f"https://topcorporatevideoproduction.com/research/{C['REPORT']}/"},{"@type":"ListItem","position":4,"name":f"{C['BRAND']} commercials","item":URL}]},
  {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in FAQ]}]}
 head=ref[:ref.index('<title>')]
 tailhead=ref[ref.index('<link rel="icon"'):ref.index('</head>')]
+# drop the RFP template page's own JSON-LD (FAQPage, Dataset, BreadcrumbList)
+tailhead=re.sub(r'<script type="application/ld\+json">.*?</script>\n?','',tailhead,flags=re.S)
 tailhead=re.sub(r'<script src="/assets/(mybrief|bpick)\.js[^>]*></script>\n?','',tailhead)
 CSS=open(os.path.join(HERE,'page.css')).read()+open(os.path.join(HERE,'gallery.css')).read()
 T=F(C['TITLE'])
