@@ -30,6 +30,21 @@ CITIES=[
       title='Best Corporate Video Production Companies in NYC (2026)',
       desc='New York City corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
       screened='223 Google Maps listings and 140 Clutch and DesignRush companies screened'),
+ dict(key='San Francisco',slug='san-francisco',name='San Francisco',short='San Francisco',area='within San Francisco city limits',snap='December 16, 2026',
+      h1='Best Corporate Video Production Companies in San Francisco',
+      title='Best Corporate Video Production Companies in San Francisco (2026)',
+      desc='San Francisco corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
+      screened='311 companies screened, from 211 Google Maps listings plus Clutch, DesignRush and search results'),
+ dict(key='Boston',slug='boston',name='Boston',short='Boston',area='inside the Route 128 (I-95) ring',snap='December 16, 2026',
+      h1='Best Corporate Video Production Companies in Boston',
+      title='Best Corporate Video Production Companies in Boston (2026)',
+      desc='Boston corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
+      screened='304 companies screened, from 240 Google Maps listings plus Clutch, DesignRush and search results'),
+ dict(key='Atlanta',slug='atlanta',name='Atlanta',short='Atlanta',area='inside the I-285 Perimeter or the Atlanta city limits',snap='December 16, 2026',
+      h1='Best Corporate Video Production Companies in Atlanta',
+      title='Best Corporate Video Production Companies in Atlanta (2026)',
+      desc='Atlanta corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
+      screened='413 companies screened, from 369 Google Maps listings plus Clutch, DesignRush and search results'),
 ]
 def shell():
     h=open(os.path.join(ROOT,'government-video-production-companies/index.html')).read()
@@ -141,7 +156,7 @@ def build_city(c,allc):
             reelhtml=(f'<a class="reel" href="{E(reel.get("u") or reel["em"])}" target="_blank" rel="noopener nofollow" data-cursor="play" data-studio="{E(k)}" data-cr="{i}:r" aria-label="Play {E(k)} {"showreel" if reel.get("isreel",True) else "featured work"}">'
               f'<img src="{E(reel.get("th",""))}" alt="" loading="lazy" decoding="async"><span class="reel-t">{"Showreel" if reel.get("isreel",True) else "Featured work"} · {E(k)}</span><span class="reel-b">{E(clean_title(reel.get("t","")))}</span><span class="playstatic">{PLAY.replace("18","20")}</span></a>')
         else:
-            reelhtml='<div class="reel" aria-hidden="true"></div>'
+            reelhtml=(f'<a class="reel" href="{E(u)}" target="_blank" rel="noopener" data-studio="{E(k)}" data-place="card-reel"><span class="reel-t">Work · {E(k)}</span><span class="reel-b">This studio keeps its videos on its own site. Watch them there ↗</span></a>')
         works=''.join(f'<a class="pcard crw" href="{E(w.get("u") or w["em"])}" target="_blank" rel="noopener nofollow" data-cr="{i}:{j}" data-studio="{E(k)}"><div class="th"><img src="{E(w.get("th",""))}" alt="" loading="lazy" decoding="async"><i>{PLAY}</i></div><div class="tx"><div class="tt">{E(clean_title(w.get("t","")))}</div><div class="tc">{E(" · ".join(x for x in [w.get("c",""),str(w.get("y","") or "")] if x))}</div></div></a>' for j,w in enumerate(best))
         cards.append(f'''<article class="feat-wrap rv" id="{slug(k)}"><div class="feat"><div>
 <div style="display:flex;align-items:baseline;gap:22px"><span class="feat-n disp">{i+1}</span><div><h3 class="disp"><a class="namelink" href="{E(u)}" target="_blank" rel="noopener" data-studio="{E(k)}" data-place="name">{E(k)}</a></h3><div class="chips" style="margin-top:10px">{chips}</div></div></div>
@@ -162,7 +177,7 @@ def build_city(c,allc):
       f'<div class="facts"><div><b>{len(rows)}</b><span>companies qualified</span></div><div><b>{len(leaders)}</b><span>leaders</span></div><div><b>0</b><span>paid placements</span></div></div>'
       f'<div class="ctas"><button type="button" class="btn btn-dark" id="cr-top-brief">Send your brief to top {E(c["short"])} studios</button><a class="btn btn-ghost" href="#scores">Full scores</a><a class="btn btn-ghost" href="/city-rankings/methodology/">How we rank</a></div></section>')
     how=(f'<section class="crsec" id="how"><div class="chip eyebrow">Method</div><h2 class="disp">How this ranking was made</h2>'
-      f'<div class="crnote"><p style="margin-top:0">Data snapshot: {SNAP}. Candidates: {E(c["screened"])}. Each qualifying studio passed four gates — a real office {c["area"]} (no virtual offices, home addresses or satellite listings of national companies), commissioned video for organizations as the main business, a team rather than one person, and at least 11 distinct finished client videos published in the last three years. '
+      f'<div class="crnote"><p style="margin-top:0">Data snapshot: {c.get("snap",SNAP)}. Candidates: {E(c["screened"])}. Each qualifying studio passed four gates — a real office {c["area"]} (no virtual offices, home addresses or satellite listings of national companies), commissioned video for organizations as the main business, a team rather than one person, and at least 11 distinct finished client videos published in the last three years. '
       f'Scores combine the five strongest clients with a visible finished video in those three years, the share of local clients, activity, Google reviews and the named team. Groups show how stable a position is when the scoring is varied.</p>'
       f'<p>Top Corporate Video Production is published by Lava Media, itself a video production company. Lava Media has no office in this city and is not eligible here. The research was carried out with Claude, an AI model, under written rules, and re-checked by separate AI reviewers; the site’s editor approves each ranking.</p>'
       f'<p style="margin-bottom:0"><a href="/city-rankings/methodology/">Full methodology and limitations →</a> · <a href="/feedback/">Send a correction with a public source →</a></p></div></section>')
@@ -214,7 +229,7 @@ def main():
     hub=(f'<section class="crh" style="padding-bottom:40px"><div class="chip eyebrow">City rankings · 2026</div><h1 class="disp">Best Corporate Video Production Companies by City</h1>'
          f'<p class="intro">Local rankings of corporate video production companies, built on the same rules in every city: a verified office, commissioned work for organizations, a team, and 11+ finished client videos in the last three years.</p></section>'
          f'<div class="crcities">{tiles}</div><section class="crsec"><div class="crnote"><a href="/city-rankings/methodology/">How we rank cities →</a></div></section>')
-    open(os.path.join(ROOT,'city-rankings','index.html'),'w').write(page('Best Corporate Video Production Companies by City (2026)','Local rankings of corporate video production companies in Washington DC, Chicago and New York City, built on the same verified rules in every city.',SITE+'/city-rankings/','<a href="/">Ranking</a> / City rankings',hub))
+    open(os.path.join(ROOT,'city-rankings','index.html'),'w').write(page('Best Corporate Video Production Companies by City (2026)','Local rankings of corporate video production companies in New York, Chicago, Washington DC, San Francisco, Boston and Atlanta, built on the same verified rules.',SITE+'/city-rankings/','<a href="/">Ranking</a> / City rankings',hub))
     md=open(RS+'/methodology_en.md').read()
     body='<section class="crh" style="padding-bottom:40px"><div class="chip eyebrow">City rankings</div><h1 class="disp">How We Rank Corporate Video Production Companies by City</h1></section><div class="prose" style="max-width:860px;font-size:17px;line-height:1.7">'+md2html(md)+'</div>'
     os.makedirs(os.path.join(ROOT,'city-rankings','methodology'),exist_ok=True)
