@@ -113,7 +113,8 @@ def gallery():
     catn=dict(VID['cats'])
     cards=''.join(vcard(i,f'<span class="vr-tag">{E_(catn[VV[i]["cat"]])}</span>') for i in ids)
     _cm=D.get('COMMERCIALS'); _cl=((' '+_cm[2] if len(_cm)>2 else f' {D["BRAND"]} YouTube ads with their air dates are on a separate page:')+f' <a href="{_cm[0]}">{E_(D["BRAND"])} commercials 2026</a>.' if _cm else '')
-    return f'<p class="vr-gal-i">{len(VV)} {D['BRAND']} videos on YouTube that we broke down for this report, one version per spot. Click any video to play it and see its passport: format, length, hook, structure and story beats.{_cl}</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
+    _gi=D.get('GAL_INTRO','{n} {b} videos on YouTube that we broke down for this report, one version per spot.').format(n=len(VV),b=D['BRAND'])
+    return f'<p class="vr-gal-i">{E_(_gi)} Click any video to play it and see its passport: format, length, hook, structure and story beats.{_cl}</p><div class="chips vr-filter" role="group" aria-label="Filter by category">{chips}</div><div class="vr-gal" data-step="16">{cards}</div><div class="vr-more"><button type="button" class="btn btn-ghost">Load more videos</button></div>'
 def storyboards():
     o='<div class="vr-sb">'
     for sb in D['STORYBOARDS']:
@@ -345,6 +346,8 @@ ld={"@context":"https://schema.org","@graph":[
  {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in FAQ]}]}
 head=ref[:ref.index('<title>')]
 tailhead=ref[ref.index('<link rel="icon"'):ref.index('</head>')]
+# the head comes from the RFP template page: drop that page's own JSON-LD (FAQPage, Dataset, BreadcrumbList)
+tailhead=re.sub(r'<script type="application/ld\+json">.*?</script>\n?','',tailhead,flags=re.S)
 tailhead=re.sub(r'<script src="/assets/(mybrief|bpick)\.js[^>]*></script>\n?','',tailhead)
 _oth=[x for x in series.live() if x[2]!=D['SLUG']]
 _i=[x[2] for x in series.SERIES].index(D['SLUG']); _nx=series.SERIES[_i+1] if _i+1<len(series.SERIES) else None
@@ -377,7 +380,7 @@ page=f'''{head}<title>{E_(D['TITLE'])}</title>
 <figure class="vr-hero-r">
 {WEAVE}
 <div class="vr-bar vr-bar-hero" role="img" aria-label="{H.get('aria') or "%d percent of views from promoted videos, %d percent organic"%(H['paid'],100-H['paid'])}"><i style="width:{H['paid']:g}%"></i><u style="width:{round(100-H['paid'],2):g}%"></u></div>
-<figcaption>On YouTube, {_hp(H['pp'])} {H['cap_mid']} {_ho(H['po'])} {H['cap_end']}</figcaption>
+<figcaption>{H.get('cap_pre','On YouTube, ')}{_hp(H['pp'])} {H['cap_mid']} {_ho(H['po'])} {H['cap_end']}</figcaption>
 </figure>
 </section>
 <section class="vr-facts" aria-label="Three facts from the report">{''.join(f'<div class="disp">{x}</div>' for x in D['FACTS'])}</section>

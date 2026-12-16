@@ -119,3 +119,7 @@ Brand folder needs:
   md (string or `('commercials','| Campaign','**Where')` = a slice of the report section, cross-references stripped), ids, auto.
 - Optional: `TITLE_OVR`, `AU_OVR`, `DESC_OVR`, `HERO_BTN`, `ALL_H2`, `MORE_P`, `EXTRA_N` (extra placeholders).
 - Views in cards are current (video pages on the date of `ads_extra.json`); keep hero/fact numbers in line with them.
+
+### Small text switches (Comcast Business)
+- `HERO=dict(..., cap_pre='')` removes the default “On YouTube, ” before the hero caption when the headline figure is about another platform.
+- `GAL_INTRO='{n} {b} videos …'` replaces the first sentence of the gallery intro (for example, when several versions of one ad are shown or some videos were not analyzed).
