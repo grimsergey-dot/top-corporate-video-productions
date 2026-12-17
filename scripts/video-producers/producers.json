@@ -159,20 +159,23 @@
   "team": "https://atlanticpictures.com/team/",
   "people": [
    {
-    "n": "Mark DePasquale",
+    "n": "Sarah Wharton",
     "t": "Producer"
    },
    {
-    "n": "Sarah Wharton",
-    "t": "Senior Producer"
+    "n": "Mary Ann Voskamp",
+    "t": "Senior Producer",
+    "li": "https://www.linkedin.com/in/mary-ann-voskamp-a5479722/"
    },
    {
-    "n": "Gabi Wilson",
-    "t": "Creative Producer & Graphic Designer"
+    "n": "Jerry Liu",
+    "t": "Creative Producer & Graphic Designer",
+    "li": "https://www.linkedin.com/in/jerryzeruiliu/"
    },
    {
-    "n": "Bea Young",
-    "t": "Content Producer"
+    "n": "Roie Karni",
+    "t": "Content Producer",
+    "li": "https://www.linkedin.com/in/roiekarni/"
    }
   ]
  },
@@ -336,11 +339,13 @@
   "people": [
    {
     "n": "Mike Alongi",
-    "t": "Founder / Executive Producer / Director"
+    "t": "Founder / Executive Producer / Director",
+    "li": "https://www.linkedin.com/in/michaelalongi/"
    },
    {
     "n": "Randy Ford",
-    "t": "Producer / Writer"
+    "t": "Producer / Writer",
+    "li": "https://www.linkedin.com/in/randallford1/"
    }
   ]
  },
@@ -379,15 +384,18 @@
   "people": [
    {
     "n": "Patrick Rafferty",
-    "t": "Owner & Executive Producer"
+    "t": "Owner & Executive Producer",
+    "li": "https://www.linkedin.com/in/raffertyweiss/"
    },
    {
     "n": "Brie Bickmore",
-    "t": "Producer/Editor"
+    "t": "Producer/Editor",
+    "li": "https://www.linkedin.com/in/bikmr/"
    },
    {
     "n": "Jonathan Stein",
-    "t": "Producer/Project Manager"
+    "t": "Producer/Project Manager",
+    "li": "https://www.linkedin.com/in/jonathanastein/"
    },
    {
     "n": "Nancy Swenton",
@@ -487,7 +495,8 @@
   "people": [
    {
     "n": "Matt Townley",
-    "t": "Co-Founder & Executive Producer"
+    "t": "Co-Founder & Executive Producer",
+    "li": "https://www.linkedin.com/in/matt-townley/"
    }
   ]
  },
@@ -509,7 +518,8 @@
   "people": [
    {
     "n": "Matt Cross",
-    "t": "Co-Founder, Executive Producer"
+    "t": "Co-Founder, Executive Producer",
+    "li": "https://www.linkedin.com/in/themattcross/"
    },
    {
     "n": "Lex Healy",

@@ -1098,6 +1098,7 @@ body.sb-has-sel .sb-put{display:block}
 .dd-menu.mm::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
 .dd.mega:hover>.dd-menu.mm,.dd.mega:focus-within>.dd-menu.mm{display:grid}
 .mm2{grid-template-columns:repeat(2,minmax(0,1fr))}.mm3{grid-template-columns:repeat(3,minmax(0,1fr))}.mm4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mm5{grid-template-columns:repeat(5,minmax(0,1fr))}
 .mm-c{min-width:0}
 .mm-h{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5B3BEB;font-weight:600;padding:2px 12px 8px}
 .dd-menu.mm a{padding:7px 12px;font-size:14px;line-height:1.35}

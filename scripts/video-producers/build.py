@@ -90,6 +90,8 @@ CSS = '''<style>
 .vpp i{width:40px;height:40px;flex:none;border-radius:999px;background:#CFC4FF;color:#1C0A45;display:flex;align-items:center;justify-content:center;font:700 14px Inter,sans-serif;font-style:normal}
 .vpp b{display:block;font-size:15px;font-weight:600;overflow-wrap:anywhere}
 .vpp span{display:block;font-size:13px;color:#4A3B78}
+.vpp a.li{margin-left:auto;flex:none;width:30px;height:30px;border-radius:8px;background:#fff;color:#0A66C2;display:flex;align-items:center;justify-content:center;font:700 13px/1 Inter,sans-serif;text-decoration:none;box-shadow:inset 0 0 0 1px #CFC4FF}
+.vpp a.li:hover{background:#0A66C2;color:#fff}
 .vpc .none{font-size:14px;color:#4A3B78;margin:0}
 .vpc .acts{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}
 .vpc .acts .lnk{font-size:14px;font-weight:600}
@@ -140,7 +142,8 @@ def card(i, S, loc_name):
     chips += '<span class="chip">Score %s/100</span>' % E(S['s'])
     if ppl:
         pp = '<div class="ph">Producers named on the studio’s site</div><div class="vpp">' + ''.join(
-            '<div><i aria-hidden="true">%s</i><p style="margin:0;min-width:0"><b>%s</b><span>%s</span></p></div>' % (E(ini(p['n'])), E(p['n']), E(p['t']))
+            '<div><i aria-hidden="true">%s</i><p style="margin:0;min-width:0"><b>%s</b><span>%s</span></p>%s</div>' % (E(ini(p['n'])), E(p['n']), E(p['t']),
+            ('<a class="li" href="%s" target="_blank" rel="nofollow noopener" aria-label="%s on LinkedIn (link from the studio’s site)" title="LinkedIn, as linked on the studio’s site">in</a>' % (E(p['li']), E(p['n'])) if p.get('li') else ''))
             for p in ppl) + '</div>'
     else:
         pp = '<div class="ph">Producers</div><p class="none">%s does not name its producers on its website. Send a brief and the studio will reply with the producer for your project.</p>' % E(S['n'])
@@ -215,7 +218,7 @@ def page(L, all_counts):
         for x in LOCS if x['key'] != key)
     faqs = faq_items(L)
     faq = ''.join('<details><summary>%s</summary><p>%s</p></details>' % (E(q), a) for q, a in faqs)
-    note = ('Producer names and job titles are shown exactly as each studio lists them on its own website%s. We do not publish photos, bios or contact details of people. '
+    note = ('Producer names and job titles are shown exactly as each studio lists them on its own website%s. A LinkedIn link appears only where the studio’s own team page links to that profile. We do not publish photos, bios or contact details of people. '
             'Work at one of these studios? <a href="/feedback/">Ask us to correct or remove a listing</a>. See our <a href="/privacy/">privacy notice</a>.') % (
         (', checked ' + CHECKED) if CHECKED else '')
     body = (
@@ -235,7 +238,7 @@ def page(L, all_counts):
          E(h2), how[0], how[1], cards, note, 'Producers by city' if nat else 'Producers in other locations', others, faq)
     # JSON-LD
     items = [{'@type': 'ListItem', 'position': i + 1, 'item': dict({'@type': 'Organization', 'name': s['n'], 'url': s['u']},
-             **({'employee': [{'@type': 'Person', 'name': p['n'], 'jobTitle': p['t']} for p in people(s['d'])[0]]} if people(s['d'])[0] else {}))}
+             **({'employee': [dict({'@type': 'Person', 'name': p['n'], 'jobTitle': p['t']}, **({'sameAs': p['li']} if p.get('li') else {})) for p in people(s['d'])[0]]} if people(s['d'])[0] else {}))}
              for i, s in enumerate(st)]
     ld = [{'@context': 'https://schema.org', '@type': 'ItemList', 'name': h1, 'url': url, 'numberOfItems': len(st), 'itemListElement': items},
           {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': re.sub('<[^>]+>', '', a)}} for q, a in faqs]},
