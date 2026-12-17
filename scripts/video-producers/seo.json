@@ -1,11 +1,26 @@
 {
- "national": {"title": "Corporate Video Producers Near Me: Top 20 US Studios", "h1": "Corporate Video Producers Near You",
-  "desc": "Find a corporate video producer near you: producers named by the top 20 US video production companies, ranked on public criteria. Pick a city, send one brief.",
-  "intro": "Looking for a video producer near you? Start with the producers named by the 20 US studios at the top of our national ranking, or pick your city below. Every studio passed the same public checks, and each producer is listed exactly as the studio names them on its own website. Send one brief to the studios you choose."},
- "new-york": {"title": "Video Producers in NYC: Top Corporate Studios (2026)"},
- "chicago": {"title": "Video Producers in Chicago: Top Corporate Studios (2026)"},
- "washington-dc": {"title": "Video Producers in Washington, DC: Top Corporate Studios"},
- "san-francisco": {"title": "Video Producers in San Francisco: Top Corporate Studios"},
- "boston": {"title": "Video Producers in Boston: Top Corporate Studios (2026)"},
- "atlanta": {"title": "Video Producers in Atlanta: Top Corporate Studios (2026)"}
+ "national": {
+  "title": "Corporate Video Producers Near Me: Top US Studios (2026)",
+  "h1": "Corporate Video Producers Near You",
+  "desc": "Find a corporate video producer near you: producers named by studios in our national Top 20, ranked on public criteria. Pick a city, send one brief.",
+  "intro": "Looking for a video producer near you? Start with the producers named by the studios in our national Top 20, or pick your city below. Every studio passed the same public checks, and each producer is listed exactly as the studio names them on its own website. Send one brief to the studios you choose."
+ },
+ "new-york": {
+  "title": "Video Producers in NYC: Top Corporate Studios (2026)"
+ },
+ "chicago": {
+  "title": "Video Producers in Chicago: Top Corporate Studios (2026)"
+ },
+ "washington-dc": {
+  "title": "Video Producers in Washington, DC: Top Corporate Studios"
+ },
+ "san-francisco": {
+  "title": "Video Producers in San Francisco: Top Corporate Studios"
+ },
+ "boston": {
+  "title": "Video Producers in Boston: Top Corporate Studios (2026)"
+ },
+ "atlanta": {
+  "title": "Video Producers in Atlanta: Top Corporate Studios (2026)"
+ }
 }

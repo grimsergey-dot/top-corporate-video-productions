@@ -38,6 +38,12 @@ def people(d):
     return p.get('people', []), p.get('team', '')
 
 
+# Only studios that name producers on their own site are listed.
+TOTAL = {k: len(v['st']) for k, v in DATA.items()}
+for _k in DATA:
+    DATA[_k]['st'] = [s for s in DATA[_k]['st'] if people(s['d'])[0]]
+
+
 def shell():
     h = open(os.path.join(ROOT, 'government-video-production-companies/index.html')).read()
     head = h[:h.find('<title>')]
@@ -189,23 +195,23 @@ def page(L, all_counts):
         intro = seo.get('intro', 'Find a corporate video producer from the 20 US studios at the top of our national ranking. Every studio was checked on the same public criteria, and the producers listed are the people each studio names on its own website. Pick your city or stay with the national list, then send one brief to the studios you choose.')
         h2 = 'National Top 20 studios and their producers'
         crumbs = '<a href="/">Ranking</a> / <span>Video producers</span>'
-        facts = [(n_people or '—', 'producers named by these studios'), (len(st), 'top-ranked US studios'), (len(LOCS), 'locations: USA + 6 cities'), (0, 'paid placements')]
+        facts = [(n_people, 'producers named by these studios'), (len(st), 'Top 20 studios that name their producers'), (len(LOCS), 'locations: USA + 6 cities'), (0, 'paid placements')]
         how = ('/methodology/', 'How we rank →')
     else:
         h1 = seo.get('h1', 'Corporate Video Producers in %s' % L['name'])
         title = seo.get('title', 'Corporate Video Producers in %s (2026)' % L['short'])
-        desc = seo.get('desc', 'Find a video producer in %s: producers named by %d local corporate video studios that passed our checks. Real offices, recent client work.' % (L['name'], len(st)))
-        intro = seo.get('intro', 'Find a corporate video producer in %s: the producers named by the %d local production companies that passed our checks — a real office in the city, commissioned work for organizations and at least 11 client videos in three years. Studios are ranked on clients, local work, activity, reviews and team.' % (L['name'], len(st)))
+        desc = seo.get('desc', 'Find a video producer in %s: %d producers named by %d ranked local corporate video studios. Real offices, recent client work, one brief.' % (L['name'], n_people, len(st)))
+        intro = seo.get('intro', 'Find a corporate video producer in %s: %d producers at %d of the %d local production companies in our city ranking — the studios that name their producers on their own websites. Every studio passed the same checks: a real office in the city, commissioned work for organizations and at least 11 client videos in three years.' % (L['name'], n_people, len(st), TOTAL[key]))
         h2 = '%s studios and their producers' % L['name']
         crumbs = '<a href="/">Ranking</a> / <a href="/video-producers/">Video producers</a> / <span>%s</span>' % E(L['name'])
-        facts = [(n_people or '—', 'producers named by these studios'), (len(st), 'ranked studios in ' + L['short']), (leaders, 'leaders in our %s ranking' % L['short']), (0, 'paid placements')]
+        facts = [(n_people, 'producers named by these studios'), (len(st), 'ranked %s studios that name producers' % L['short']), (TOTAL[key], 'studios in our %s ranking' % L['short']), (0, 'paid placements')]
         how = ('/city-rankings/%s/' % L['slug'], 'Full %s ranking →' % L['short'])
     url = SITE + url_of(L)
     tabs = ''.join('<a href="%s"%s>%s</a>' % (url_of(x), ' aria-current="page"' if x['key'] == key else '', E(x['tab'])) for x in LOCS)
     cards = ''.join(card(i, s, L['name']) for i, s in enumerate(st))
     others = ''.join('<a href="%s"><b>%s</b><span>%s</span><em>See producers →</em></a>' % (
         url_of(x), E('National Top 20' if not x['slug'] else x['name']),
-        '%d ranked studios · %s producers named' % (all_counts[x['key']][0], all_counts[x['key']][1] or '—'))
+        '%d producers at %d studios' % (all_counts[x['key']][1], all_counts[x['key']][0]))
         for x in LOCS if x['key'] != key)
     faqs = faq_items(L)
     faq = ''.join('<details><summary>%s</summary><p>%s</p></details>' % (E(q), a) for q, a in faqs)
