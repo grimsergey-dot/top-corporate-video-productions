@@ -15,7 +15,11 @@
    {
     "n": "Sergey Rodin",
     "t": "General Producer",
-    "li": "https://www.linkedin.com/in/rodin-sergey/"
+    "li": "https://www.linkedin.com/in/rodin-sergey/",
+    "soc": {
+     "youtube": "https://www.youtube.com/@RodinSergey",
+     "threads": "https://www.threads.com/@iamrodinsergey"
+    }
    },
    {
     "n": "Kseniia Golub",
@@ -341,7 +345,10 @@
    {
     "n": "Mike Alongi",
     "t": "Founder / Executive Producer / Director",
-    "li": "https://www.linkedin.com/in/michaelalongi/"
+    "li": "https://www.linkedin.com/in/michaelalongi/",
+    "soc": {
+     "instagram": "https://www.instagram.com/forfrontmike/"
+    }
    },
    {
     "n": "Randy Ford",
@@ -520,7 +527,10 @@
    {
     "n": "Matt Cross",
     "t": "Co-Founder, Executive Producer",
-    "li": "https://www.linkedin.com/in/themattcross/"
+    "li": "https://www.linkedin.com/in/themattcross/",
+    "soc": {
+     "instagram": "https://www.instagram.com/lastnamecross/"
+    }
    },
    {
     "n": "Lex Healy",
