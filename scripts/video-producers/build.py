@@ -43,6 +43,25 @@ TOTAL = {k: len(v['st']) for k, v in DATA.items()}
 for _k in DATA:
     DATA[_k]['st'] = [s for s in DATA[_k]['st'] if people(s['d'])[0]]
 
+# Video examples per studio: city ranking picks first, else the national brief pool (newest first).
+_CITY_BEST = {}
+for _k, _v in DATA.items():
+    for _s in _v['st']:
+        if _s.get('best') and _s['d'] not in _CITY_BEST:
+            _CITY_BEST[_s['d']] = _s['best']
+_POOL = {}
+for _x in json.load(open(os.path.join(ROOT, 'assets', 'brief-pool.json')))['v']:
+    _em = re.sub(r'([?&])autoplay=1&?', r'\1', _x[7] or '').rstrip('?&')
+    if not _em:
+        continue
+    _POOL.setdefault(_x[3], []).append(dict(em=_em, th=_x[6] or '', t=_x[1], c=_x[2] or '', y=_x[12] or '', u=_x[8] or ''))
+for _d in _POOL:
+    _POOL[_d].sort(key=lambda w: -(w['y'] or 0))
+for _k in DATA:
+    for _s in DATA[_k]['st']:
+        if not _s.get('best'):
+            _s['best'] = (_CITY_BEST.get(_s['d']) or _POOL.get(_s['d']) or [])[:5]
+
 
 def shell():
     h = open(os.path.join(ROOT, 'government-video-production-companies/index.html')).read()
@@ -96,6 +115,19 @@ CSS = '''<style>
 .vpc .none{font-size:14px;color:#4A3B78;margin:0}
 .vpc .acts{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}
 .vpc .acts .lnk{font-size:14px;font-weight:600}
+.vpc .vpw{grid-column:1/-1}
+.vpc .vpw .crw{grid-column:auto!important;grid-row:auto!important}
+.vpc .vpw .dpanel-in{padding:0}
+.vpc .vpw.open .dpanel-in{padding:6px 0 4px}
+.crwg{grid-template-columns:repeat(5,minmax(0,1fr))}
+.crw{padding:0!important;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;text-decoration:none;color:#F5F2FF}
+.crw .th{position:relative;aspect-ratio:16/9;background:#2B1478}
+.crw .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.crw .th i{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(245,242,255,.92);display:flex;align-items:center;justify-content:center}
+.crw .tx{padding:14px 16px 18px}
+.crw .tt{font-weight:600;font-size:14px;line-height:1.35}
+.crw .tc{font-size:12.5px;color:#CFC4FF;margin-top:6px}
+.crw:hover .th img{transform:scale(1.03);transition:transform .5s}
 .vpc .reel{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#2B1478}
 .vpc .reel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
 .vpc .reel:hover img{transform:scale(1.04)}
@@ -120,8 +152,8 @@ CSS = '''<style>
 .vpcta h2{font-size:30px;margin:0 0 12px;font-weight:600}
 .vpcta p{margin:0;font-size:17px;line-height:1.5;color:#E3DBFF;max-width:720px}
 .vpcta .btn{background:#fff;color:#1C0A45}
-@media (max-width:1100px){.vph{grid-template-columns:1fr;gap:28px}.vpc{grid-template-columns:56px minmax(0,1fr)}.vpc .reel{grid-column:2}.vpc .rk{width:56px;height:56px;font-size:19px}.vpp{grid-template-columns:repeat(2,minmax(0,1fr))}.vpfaq{grid-template-columns:1fr}}
-@media (max-width:760px){.vph h1{font-size:38px}.vph .intro{font-size:17px}.vpf b{font-size:30px}.vpt{flex-direction:column;align-items:stretch}.vpt nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}.vpt .near{align-self:flex-start}.vps-h{flex-direction:column;gap:8px}.vps-h h2,.vpfaq h2{font-size:26px}.vpc{grid-template-columns:1fr;padding:20px}.vpc .reel{grid-column:1}.vpc .rk{width:48px;height:48px;font-size:17px;border-radius:14px}.vpp{grid-template-columns:1fr}.vpcity{grid-template-columns:1fr}.vpcta{padding:32px 24px}.vpcta h2{font-size:24px}}
+@media (max-width:1100px){.crwg{grid-template-columns:repeat(3,minmax(0,1fr))}.vph{grid-template-columns:1fr;gap:28px}.vpc{grid-template-columns:56px minmax(0,1fr)}.vpc .reel{grid-column:2}.vpc .rk{width:56px;height:56px;font-size:19px}.vpp{grid-template-columns:repeat(2,minmax(0,1fr))}.vpfaq{grid-template-columns:1fr}}
+@media (max-width:760px){.crwg{grid-template-columns:repeat(2,minmax(0,1fr))}.crw .tx{padding:10px 12px 14px}.crw .tt{font-size:13px}.vph h1{font-size:38px}.vph .intro{font-size:17px}.vpf b{font-size:30px}.vpt{flex-direction:column;align-items:stretch}.vpt nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}.vpt .near{align-self:flex-start}.vps-h{flex-direction:column;gap:8px}.vps-h h2,.vpfaq h2{font-size:26px}.vpc{grid-template-columns:1fr;padding:20px}.vpc .reel{grid-column:1}.vpc .rk{width:48px;height:48px;font-size:17px;border-radius:14px}.vpp{grid-template-columns:1fr}.vpcity{grid-template-columns:1fr}.vpcta{padding:32px 24px}.vpcta h2{font-size:24px}}
 </style>'''
 
 PLAY = '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#1C0A45"><path d="M7 4 L20 12 L7 20 Z"/></svg>'
@@ -171,6 +203,12 @@ def card(i, S, loc_name):
         pp = '<div class="ph">Producers</div><p class="none">%s does not name its producers on its website. Send a brief and the studio will reply with the producer for your project.</p>' % E(S['n'])
     acts = ('<button type="button" class="btn btn-dark btn-sm" data-cr="%d:b">Send a brief</button>' % i +
             '<a class="btn btn-ghost btn-sm" href="%s" target="_blank" rel="noopener" data-studio="%s" data-place="producers">Visit site ↗</a>' % (E(S['u']), E(S['n'])))
+    works = S.get('best') or []
+    wid = 'w-%s' % S['d'].replace('.', '-')
+    if works:
+        lbl = '%d video example%s' % (len(works), '' if len(works) == 1 else 's')
+        acts += ('<button type="button" class="btn btn-ghost btn-sm" data-details data-studio="%s" aria-expanded="false" aria-controls="%s" data-lbl="%s">'
+                 '<span class="lbl">%s</span><svg class="chev" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>') % (E(S['n']), wid, lbl, lbl)
     if team:
         acts += '<a class="lnk" href="%s" target="_blank" rel="noopener nofollow">Team page on %s ↗</a>' % (E(team), E(S['d']))
     reel = ''
@@ -180,10 +218,19 @@ def card(i, S, loc_name):
         lab = 'Featured work' if r.get('isreel') is False else 'Showreel'
         reel = ('<a class="reel" href="%s" target="_blank" rel="noopener nofollow" data-cr="%d:r" data-studio="%s" aria-label="Play %s %s">%s'
                 '<span class="pl">%s</span><span class="rt">%s · %s</span></a>') % (E(r['em']), i, E(S['n']), E(S['n']), lab.lower(), img, PLAY, lab, E(S['n']))
+    panel = ''
+    if works:
+        panel = '<div class="dpanel vpw" id="%s"><div class="dpanel-in crwg">' % wid + ''.join(
+            ('<a class="pcard crw" href="%s" target="_blank" rel="noopener nofollow" data-cr="%d:%d" data-studio="%s"><div class="th">%s<i>%s</i></div>'
+             '<div class="tx"><div class="tt">%s</div><div class="tc">%s</div></div></a>') % (
+                E(w['em']), i, j, E(S['n']),
+                ('<img src="%s" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' % E(w['th'])) if w.get('th') else '',
+                PLAY, E(w['t']), E(' · '.join(str(x) for x in [w.get('c'), w.get('y')] if x)))
+            for j, w in enumerate(works)) + '</div></div>'
     return ('<article class="vpc" id="%s"><div class="rk">#%s</div><div><div class="top"><h3 class="disp"><a href="%s" target="_blank" rel="noopener" data-studio="%s" data-place="name">%s</a></h3>%s</div>'
-            '%s%s<div class="acts">%s</div></div>%s</article>') % (
+            '%s%s<div class="acts">%s</div></div>%s%s</article>') % (
         E(S['d'].replace('.', '-')), S['r'], E(S['u']), E(S['n']), E(S['n']), chips,
-        ('<p class="tg">%s</p>' % E(S['tag'])) if S.get('tag') else '', pp, acts, reel)
+        ('<p class="tg">%s</p>' % E(S['tag'])) if S.get('tag') else '', pp, acts, reel, panel)
 
 
 def faq_items(L):
