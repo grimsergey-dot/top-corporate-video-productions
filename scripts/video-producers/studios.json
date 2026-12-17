@@ -1,0 +1,5799 @@
+{
+ "national": {
+  "name": "USA",
+  "st": [
+   {
+    "n": "Digital Brew",
+    "u": "https://digitalbrew.com",
+    "d": "digitalbrew.com",
+    "r": 1,
+    "s": "92.3",
+    "city": "Orlando, FL",
+    "kind": "Full-service + AI",
+    "tag": "Animated and live-action explainers with the strongest track record in the ranking",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1201593902",
+     "t": "Digital Brew showreel",
+     "th": ""
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Levitate Media",
+    "u": "https://levitatemedia.com",
+    "d": "levitatemedia.com",
+    "r": 2,
+    "s": "84.5",
+    "city": "Alpharetta, GA",
+    "kind": "Live action + AI",
+    "tag": "B2B explainers, product demos and training — at scale",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/G04w64pTjdY?&rel=0&modestbranding=1",
+     "t": "Levitate Media showreel",
+     "th": "https://i.ytimg.com/vi/G04w64pTjdY/maxresdefault.jpg"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Lava Media",
+    "u": "https://lavamedia.us",
+    "d": "lavamedia.us",
+    "r": 3,
+    "s": "83.4",
+    "city": "San Diego, CA",
+    "kind": "Full-service + AI",
+    "tag": "Corporate, medtech and AI video — from 3D product animation to TV spots",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/5O8kGh_GEDM?&rel=0&modestbranding=1",
+     "t": "Lava Media showreel",
+     "th": "https://i.ytimg.com/vi/5O8kGh_GEDM/maxresdefault.jpg#z=1.417"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Gisteo",
+    "u": "https://gisteo.com",
+    "d": "gisteo.com",
+    "r": 4,
+    "s": "83.3",
+    "city": "Miami, FL",
+    "kind": "Full-service + AI",
+    "tag": "High-volume animated explainers and AI video for businesses",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1246324262",
+     "t": "Gisteo showreel",
+     "th": "https://i.vimeocdn.com/video/2225729812-b7dbf8bc5290c02c38facd5be56e13a3a47d63ad3b2744ddaa3c2a300a5ec297-d_1280?region=us"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "DreamItReel",
+    "u": "https://dreamitreel.com",
+    "d": "dreamitreel.com",
+    "r": 5,
+    "s": "80.2",
+    "city": "New York, NY",
+    "kind": "Live action",
+    "tag": "On-demand video production for brands and agencies",
+    "reel": {
+     "em": "https://player.vimeo.com/video/951573980?&h=452460a669",
+     "t": "DreamItReel showreel",
+     "th": "https://i.vimeocdn.com/video/1898138483-4cf0fc8fb19df4ea8c104fb110d3671baa0a3d02b82b9b895dad7f4be789e98a-d_1280?region=us"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Bottle Rocket Media",
+    "u": "https://bottlerocketmedia.net",
+    "d": "bottlerocketmedia.net",
+    "r": 6,
+    "s": "77.0",
+    "city": "Chicago, IL",
+    "kind": "Full-service + AI",
+    "tag": "Corporate, event and branded-documentary video for Chicago's biggest brands",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/G6v-vc_eEd8?rel=0&modestbranding=1",
+     "t": "Bottle Rocket Media showreel",
+     "th": "https://i.ytimg.com/vi/G6v-vc_eEd8/maxresdefault.jpg"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Indigo Productions",
+    "u": "https://indigoprod.com",
+    "d": "indigoprod.com",
+    "r": 7,
+    "s": "75.8",
+    "city": "New York, NY",
+    "kind": "Live action + AI",
+    "tag": "Corporate and financial video since 1990 — 269 five-star Google reviews",
+    "reel": {
+     "em": "https://player.vimeo.com/video/411468429",
+     "t": "Indigo Productions showreel",
+     "th": "https://i.vimeocdn.com/video/883543638-75b3e715528f01b3e42e079285e3b2f38cab56a5ce70bf08906eb7d065f630ba-d_1280?region=us"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Open Light Films",
+    "u": "https://openlightfilms.com",
+    "d": "openlightfilms.com",
+    "r": 8,
+    "s": "75.2",
+    "city": "San Francisco, CA",
+    "kind": "Live action",
+    "tag": "Live-action brand films and customer stories for Bay Area tech",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1129064304",
+     "t": "Open Light Films showreel",
+     "th": "https://i.vimeocdn.com/video/2072335097-4f4842071be2fbcc422b7bbfa5ecb854f341ba81012d95bc56ed153a079d27fa-d_1280?region=us#z=1.394&amp;dy=0.14"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Chronicle Cinema",
+    "u": "https://chroniclecinema.com",
+    "d": "chroniclecinema.com",
+    "r": 9,
+    "s": "74.6",
+    "city": "Louisville, KY",
+    "kind": "Live action + AI",
+    "tag": "Commercials, brand films and live event production from Kentucky",
+    "reel": {
+     "em": "https://player.vimeo.com/video/818470055?h=448b69d42c",
+     "t": "Chronicle Cinema showreel",
+     "th": "https://i.vimeocdn.com/video/1656851832-96f4e8f61d61646957386d545f13e50d71a796689b17771e4cf07af7b5f3383e-d_1280?region=us"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Brandefy",
+    "u": "https://brandefy.com",
+    "d": "brandefy.com",
+    "r": 10,
+    "s": "73.8",
+    "city": "Santa Monica, CA",
+    "kind": "Full-service + AI",
+    "tag": "3D animation and brand video with measured ad performance",
+    "reel": {
+     "em": "https://player.vimeo.com/video/578270825",
+     "t": "Brandefy showreel",
+     "th": "https://i.vimeocdn.com/video/1196199635-fbd52e27ec0437b71e211c0b021e47bf4f702ff093616c864fd124fb1aa58b1f-d_1280?region=us"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Storyfarm",
+    "u": "https://storyfarm.com",
+    "d": "storyfarm.com",
+    "r": 11,
+    "s": "73.4",
+    "city": "Baltimore, MD",
+    "kind": "Full-service",
+    "tag": "Journalist-founded storytelling studio for Fortune 500 brands",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/D9kkTOflZjM?rel=0&modestbranding=1",
+     "t": "Storyfarm showreel",
+     "th": "https://i.ytimg.com/vi/D9kkTOflZjM/maxres1.jpg#z=1.109"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Sparkhouse",
+    "u": "https://thesparkhouse.com",
+    "d": "thesparkhouse.com",
+    "r": 12,
+    "s": "73.3",
+    "city": "Costa Mesa, CA",
+    "kind": "Full-service",
+    "tag": "Product and e-commerce video — the most-reviewed studio in the ranking",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1084464267",
+     "t": "Sparkhouse showreel",
+     "th": ""
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Tiger House Films",
+    "u": "https://tigerhousefilms.com",
+    "d": "tigerhousefilms.com",
+    "r": 13,
+    "s": "71.0",
+    "city": "Los Angeles, CA",
+    "kind": "Live action + AI",
+    "tag": "National commercials and social campaigns for CPG brands",
+    "reel": {
+     "em": "https://player.vimeo.com/video/807836032",
+     "t": "Tiger House Films showreel",
+     "th": "https://i.vimeocdn.com/video/1631725946-53767e0f4b443bcd01eb3eea8454d58a64b4e1f42294d12fb92f2b4140cbad56-d_1280?region=us#z=1.383"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Sandwich",
+    "u": "https://sandwich.co",
+    "d": "sandwich.co",
+    "r": 14,
+    "s": "70.8",
+    "city": "Los Angeles, CA",
+    "kind": "Live action + AI",
+    "tag": "Product commercials and explainers for the best-known names in tech",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/jCw1vK6aiQY?rel=0&modestbranding=1",
+     "t": "Sandwich showreel",
+     "th": "https://i.ytimg.com/vi/jCw1vK6aiQY/hqdefault.jpg#z=1.387"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "ALCHEMYcreative",
+    "u": "https://alchemycreative.tv",
+    "d": "alchemycreative.tv",
+    "r": 15,
+    "s": "68.6",
+    "city": "San Francisco, CA",
+    "kind": "Full-service",
+    "tag": "Product launches and keynote films for enterprise software",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1222799544",
+     "t": "ALCHEMYcreative showreel",
+     "th": "https://i.vimeocdn.com/video/2195862753-5de04512626b3f2b9e8cf5f05477d6c63eddbccd0a87720d78c994685a8de14a-d_1280?region=us"
+    },
+    "e": true,
+    "band": ""
+   },
+   {
+    "n": "Grey Sky Films",
+    "u": "https://greyskyfilms.com",
+    "d": "greyskyfilms.com",
+    "r": 16,
+    "s": "68.5",
+    "city": "Succasunna, NJ",
+    "kind": "Live action + AI",
+    "tag": "Healthcare and pharma video, live action to 3D",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/aipePIJcCOw?rel=0&modestbranding=1",
+     "t": "Grey Sky Films showreel",
+     "th": "https://i.ytimg.com/vi/aipePIJcCOw/maxresdefault.jpg"
+    },
+    "e": false,
+    "band": ""
+   },
+   {
+    "n": "JV Studios",
+    "u": "https://thejvstudio.com",
+    "d": "thejvstudio.com",
+    "r": 17,
+    "s": "68.4",
+    "city": "Chicago, IL",
+    "kind": "Live action + AI",
+    "tag": "Commercials, corporate video and virtual production in Chicago",
+    "reel": null,
+    "e": false,
+    "band": ""
+   },
+   {
+    "n": "Cut to Create",
+    "u": "https://cuttocreate.com",
+    "d": "cuttocreate.com",
+    "r": 18,
+    "s": "68.2",
+    "city": "Houston, TX",
+    "kind": "Live action",
+    "tag": "Industrial, energy and safety video for Houston's heavy industry",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/EaBBMpdE6k4?rel=0&modestbranding=1",
+     "t": "Cut to Create showreel",
+     "th": "https://i.ytimg.com/vi/EaBBMpdE6k4/maxresdefault.jpg#z=1.352&amp;dy=-0.74"
+    },
+    "e": false,
+    "band": ""
+   },
+   {
+    "n": "Atlantic Pictures",
+    "u": "https://atlanticpictures.com",
+    "d": "atlanticpictures.com",
+    "r": 19,
+    "s": "68.1",
+    "city": "New York, NY",
+    "kind": "Full-service + AI",
+    "tag": "Award-winning brand films for real estate, finance and hospitality",
+    "reel": null,
+    "e": false,
+    "band": ""
+   },
+   {
+    "n": "Snowy Peak Films",
+    "u": "https://snowypeakfilms.com",
+    "d": "snowypeakfilms.com",
+    "r": 20,
+    "s": "68.0",
+    "city": "Denver, CO",
+    "kind": "Full-service",
+    "tag": "Event, training and brand video with transparent pricing",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1243393924",
+     "t": "Snowy Peak Films showreel",
+     "th": "https://i.vimeocdn.com/video/2221901453-afcce4ba8f4630ef1a32cfdabd5fdb6d286efd79db44586afa3c6a3fad8d2ea5-d_1280?region=us"
+    },
+    "e": false,
+    "band": ""
+   }
+  ]
+ },
+ "new-york": {
+  "name": "New York City",
+  "n": 21,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "ASL Productions",
+    "u": "https://aslproductions.com",
+    "d": "aslproductions.com",
+    "r": 1,
+    "s": "80.8",
+    "e": true,
+    "city": "Garment District",
+    "kind": "Live action",
+    "tag": "Corporate, event and branded video, NYC and nationwide since 2007",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1138258577",
+     "th": "https://i.vimeocdn.com/video/2084536933-93d582b9cc1f84125dde05d0bb2224238c20112f4341fe8104740cb8eab1481f-d_640",
+     "t": "GEICO World Series Announcement",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1138258577",
+      "th": "https://i.vimeocdn.com/video/2084536933-93d582b9cc1f84125dde05d0bb2224238c20112f4341fe8104740cb8eab1481f-d_640",
+      "t": "GEICO World Series Announcement",
+      "c": "GEICO",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1057506173",
+      "th": "https://i.vimeocdn.com/video/1983469904-e13f58aa118d407bef2afce93bf231ea24a6521a9b6673e6c8dc86de8901b99a-d_640",
+      "t": "P24-155 RSM ALPFA 2024 EDIT",
+      "c": "RSM US",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/993784117",
+      "th": "https://i.vimeocdn.com/video/1910011253-794760fe685477d2f2a97d41d04a1ad765cf823677c814241e06a82e43cb8f62-d_640",
+      "t": "Netflix & Intel - Seamless Streaming",
+      "c": "Netflix",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/910665640",
+      "th": "https://i.vimeocdn.com/video/1794760429-54be78bdb96f5b2c6e21a77b73313ecb5706bb7762f87bb1c4d800f7fdf02890-d_640",
+      "t": "Bacardi Next Level Sizzle (banner event)",
+      "c": "Bacardi",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1201480865",
+      "th": "https://i.vimeocdn.com/video/2168832401-ed062378f8b829e6e0d284514187209a0b53a9bb8f4ef8657dd72a385fdbf5dc-d_640",
+      "t": "ASL Productions for Bleacher Report and AT&T's Fan Connect",
+      "c": "Bleacher Report",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Luminoustudios",
+    "u": "https://luminoustudios.com",
+    "d": "luminoustudios.com",
+    "r": 2,
+    "s": "79.4",
+    "e": true,
+    "city": "East Harlem",
+    "kind": "Live action",
+    "tag": "Video production for paid social, CTV and branded content",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1138657791",
+     "th": "https://i.vimeocdn.com/video/2085053603-99e07679bf36f2e1eecf2dda4c25834921749a699ad34b8166f3f2f25a954423-d_640",
+     "t": "Neutrogena Holiday Gift Guide",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1138657791",
+      "th": "https://i.vimeocdn.com/video/2085053603-99e07679bf36f2e1eecf2dda4c25834921749a699ad34b8166f3f2f25a954423-d_640",
+      "t": "Neutrogena Holiday Gift Guide",
+      "c": "Neutrogena (Kenvue)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1187058322",
+      "th": "https://i.vimeocdn.com/video/2150892888-9e3d5472ac0f5a7e97489d956f3eaf483981a53afa1c7fda4b551d07f7145f49-d_640",
+      "t": "Burt's Bees social",
+      "c": "Burt's Bees (Clorox)",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1117966870",
+      "th": "https://i.vimeocdn.com/video/2058020044-65a75a6bccc81c38891c92f76ce3c19689bf617b32e0ceae35346f2a1f0cfd03-d_640",
+      "t": "Remitly Resting - MEX - ENG - 30 - 16x9 - CUT4",
+      "c": "Remitly",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1076449909",
+      "th": "https://i.vimeocdn.com/video/2006242860-479af0304dde36377e1727db1566a3630f94427e83f12fd3eb31e6c9979bdafb-d_640",
+      "t": "Pearhead",
+      "c": "Pearhead",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/949661801",
+      "th": "https://i.vimeocdn.com/video/1857692404-b3a1bae5626f39810e7b820f3dd4ee41c13cbb304dfc6aac0b8ae0f3cd1f36a1-d_640",
+      "t": "CheapOAir Concept 2 This is CheapOAir",
+      "c": "CheapOair",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Dreambear",
+    "u": "https://dreambear.org",
+    "d": "dreambear.org",
+    "r": 3,
+    "s": "79.2",
+    "e": true,
+    "city": "Lower East Side",
+    "kind": "Live action + animation",
+    "tag": "Production company and animation studio based in New York",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1236250765",
+     "th": "https://i.vimeocdn.com/video/2212696632-9ba644adddf593656776938e342cf9d827049d8a87b5d801b6d116a9775308c0-d_640",
+     "t": "Ford x Pittsburgh Pirates - The Line",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1236250765",
+      "th": "https://i.vimeocdn.com/video/2212696632-9ba644adddf593656776938e342cf9d827049d8a87b5d801b6d116a9775308c0-d_640",
+      "t": "Ford x Pittsburgh Pirates - The Line",
+      "c": "Ford",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1210835510",
+      "th": "https://i.vimeocdn.com/video/2180865909-664b2bcfbfec3292f477013e5783c2635e776a417482fe9b13d77f7320f26bd7-d_640",
+      "t": "Puma x Awge - Forever Suede",
+      "c": "Puma",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1119948005",
+      "th": "https://i.vimeocdn.com/video/2060566613-0c6c728396dbd57baea53f6f1cff0ecc7ea1f8100dda2274871a77d16df0a0df-d_640",
+      "t": "Dove Men+Care - Beastmode",
+      "c": "Dove Men+Care (Unilever)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1101902979",
+      "th": "https://i.vimeocdn.com/video/2039561237-0cb1f34b81d6107edc6737ad38fd9b06c021cd58923b56428a156d5d69b7f834-d_640",
+      "t": "TONE x TARGET: AMP’s Unexpected Collab",
+      "c": "Target",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1011090433",
+      "th": "https://i.vimeocdn.com/video/1928582356-34960015f23163c3744dd74808811e64953f7fdfbd987e82d3175f7f4f113a0b-d_640",
+      "t": "YAMAHA",
+      "c": "Yamaha",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "johnnypuetz Productions",
+    "u": "https://www.johnnypuetz.com",
+    "d": "johnnypuetz.com",
+    "r": 4,
+    "s": "79.2",
+    "e": true,
+    "city": "Williamsburg",
+    "kind": "Live action",
+    "tag": "Brand videos, commercials and social content in NYC",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/69ku3TCiPis",
+     "th": "https://i.ytimg.com/vi/69ku3TCiPis/hqdefault.jpg",
+     "t": "Showreel - Event Video Production NYC"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/liiDztA8feA",
+      "th": "https://i.ytimg.com/vi/liiDztA8feA/hqdefault.jpg",
+      "t": "SAP - A Day With Lewis Hamilton",
+      "c": "SAP",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1085069782",
+      "th": "https://i.vimeocdn.com/video/2016620074-dff47ff0f78437daecb09f5858fd6a32f8ade378095840f8972dc80d769e395b-d_640",
+      "t": "Samsung // Jager",
+      "c": "Samsung",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1085070487",
+      "th": "https://i.vimeocdn.com/video/2016620815-dc51b52b904ba70199e87c98582c28daf7dad9178d1ffef1caaaaa177eeb9e38-d_640",
+      "t": "LVMH - Inside",
+      "c": "LVMH",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/-OcRUyuOXLo",
+      "th": "https://i.ytimg.com/vi/-OcRUyuOXLo/hqdefault.jpg",
+      "t": "Inside the Meta Glasses Launch in NYC | Event Sizzle",
+      "c": "Meta",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1085045050",
+      "th": "https://i.vimeocdn.com/video/2180481005-dee438cb54630787b920c1a32b5d66151a202db60a3803c52b49eaa1f86dc09d-d_640",
+      "t": "Cirque du Soleil - NYC",
+      "c": "Cirque du Soleil",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Over the Edge Productions",
+    "u": "https://www.otenyc.com",
+    "d": "otenyc.com",
+    "r": 5,
+    "s": "79.0",
+    "e": true,
+    "city": "Hudson Square",
+    "kind": "Live action",
+    "tag": "Commercial production, advertising, branded content and entertainment",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1093846001",
+     "th": "https://i.vimeocdn.com/video/2027292197-3bf31404be4fce97d34b45f72d83b2f5f487903e4f05d0bc32641b63df1e0e74-d_640",
+     "t": "2025 Over the Edge Production Company Reel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1243765398",
+      "th": "https://i.vimeocdn.com/video/2222384504-bac37bd0bf8d7ada9ffb4b7de960d10bf238a61739ec34900945e10d17c21311-d_640",
+      "t": "Audible \"Best of the Year\" Ads with Live Set Changes",
+      "c": "Audible (Amazon)",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1135410875",
+      "th": "https://i.vimeocdn.com/video/2080728435-70757aab3366f19193372af72732cd91da993278576cf1db306720bc9a74e576-d_640",
+      "t": "Disney GENIE WAXSCARE (no end card) (1)",
+      "c": "Disney",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1095030273",
+      "th": "https://i.vimeocdn.com/video/2028735893-02ee88f6ad3d8aeb83da179877bec3956cbd6db9b3aaf65fbba5f064d61906e5-d_640",
+      "t": "MTV Unpluggged LLCoolJ Act01",
+      "c": "MTV (Paramount)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1074679934",
+      "th": "https://i.vimeocdn.com/video/2004080607-1bf6a136621750db95d51676ee85bc322fa2c1cafee098ddcd14da1a08a9a80c-d_640",
+      "t": "FOX | Herbal Essences \"See Her. She's a Hero\"",
+      "c": "FOX",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/957815545",
+      "th": "https://i.vimeocdn.com/video/1869777296-5b808a7c28fd5bd8496304599b88b230bcfcb12b464ed6d753d9529d1607539f-d_640",
+      "t": "Courtyard \"Hall of Fame Dad\"",
+      "c": "Marriott (Courtyard)",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Brazilero Studio",
+    "u": "https://brazilerostudio.com",
+    "d": "brazilerostudio.com",
+    "r": 6,
+    "s": "78.9",
+    "e": true,
+    "city": "DUMBO",
+    "kind": "Live action",
+    "tag": "Branding studio: design, campaigns and post-production",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1069043084",
+     "th": "https://i.vimeocdn.com/video/1997285123-8df8b8f8c79e8dd42e975504377af3027155e8bdf0e2d7c9c772d14bd5abda5d-d_640",
+     "t": "2025 showreel: Bigger, Bolder, Brazilero"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1005232515",
+      "th": "https://i.vimeocdn.com/video/1921805063-5e7fb8f3acff56ec69e1edbcdf8f95f407d5d0e21df6a85c36f6a1d71712e6d3-d_640",
+      "t": "Doritos - Try Another Angle Campaign",
+      "c": "PepsiCo (Doritos/Lay's/Brisk)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1010360158",
+      "th": "https://i.vimeocdn.com/video/1927706518-7ef04f18d8f73e8a504c6633f36a61b3cb9d4569e1610a2bf36573bbaa2f39bb-d_640",
+      "t": "Armani Acqua Di Gio Post Production",
+      "c": "Giorgio Armani",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1010361941",
+      "th": "https://i.vimeocdn.com/video/1927708678-e451813e7d52b93f53e179ae0b6e2fefe8e7eab0888f15d5c879f6200692dcc1-d_640",
+      "t": "Canon Commercial - Post Production",
+      "c": "Canon",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1010362120",
+      "th": "https://i.vimeocdn.com/video/1927708842-8d24015d758153730fae1a244f0310035f6b8315a785f610b5ee3f5f07fb6f45-d_640",
+      "t": "MGM Rewards - Hotels",
+      "c": "MGM Resorts",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1020105617",
+      "th": "https://i.vimeocdn.com/video/1938612550-3767fc868125f3347e2a7863cb9d8cd3c6a35ca0324d5c80f23716fddd6f71ae-d_640",
+      "t": "iHeart Media Incubation",
+      "c": "iHeartMedia",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Visual Country",
+    "u": "https://visualcountry.com",
+    "d": "visualcountry.com",
+    "r": 7,
+    "s": "77.8",
+    "e": true,
+    "city": "East Williamsburg",
+    "kind": "Live action + animation",
+    "tag": "Stop motion, video and photo studio making short-form content for brands",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1123669013",
+     "th": "https://i.vimeocdn.com/video/2065339423-9733bbfc20b8d1e7ddf8e3c403870d6b3d5753939922e895bdc9392a41e06534-d_640",
+     "t": "VC 2025 Sizzle Reel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1190155888",
+      "th": "https://i.vimeocdn.com/video/2154856688-7d8c8a61e564d38ffd71fa43e00305d2e6223d0ba25350fe45f669e914077cf8-d_640",
+      "t": "Home Depot Holiday '25 Broadcast",
+      "c": "The Home Depot",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1125286864",
+      "th": "https://i.vimeocdn.com/video/2067390740-51b236fd3bad340e98bb7c9d48aacb3464e23d3dff696dd6f41bb0cdb3441203-d_640",
+      "t": "Canon Ivy2 Travel",
+      "c": "Canon",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1017631672",
+      "th": "https://i.vimeocdn.com/video/1935669049-a9b9ac66b7de1692203fe65a339818f620fd1ec3638e68c1ba8a0d9183143e6a-d_640",
+      "t": "Hanes Period Underwear",
+      "c": "Hanes",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/936413980",
+      "th": "https://i.vimeocdn.com/video/1836509446-743822be253a3a22536e5cf0fb6b544ada97f35ebe900201c6615bcf5177d2a9-d_640",
+      "t": "SunChips Solar Eclipse Only Available During The Eclipse",
+      "c": "PepsiCo (SunChips)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1017225974",
+      "th": "https://i.vimeocdn.com/video/1935236596-630992e23b29d266a0cb50adc6c0b7b586e2ce0f875002cffe232f3b6d9aaf30-d_640",
+      "t": "OTF youtube-conversion 15-value treat BS edit7",
+      "c": "Orangetheory",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Transcendent Enterprise",
+    "u": "https://transcendententerprise.com",
+    "d": "transcendententerprise.com",
+    "r": 8,
+    "s": "75.2",
+    "e": true,
+    "city": "Chelsea",
+    "kind": "Live action",
+    "tag": "Corporate and healthcare video production in NYC",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/76KE-oYGHLY",
+     "th": "https://i.ytimg.com/vi/76KE-oYGHLY/hqdefault.jpg",
+     "t": "Transcendent Enterprise Video Production Reel 2019"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Xrp1GlMWdpk",
+      "th": "https://i.ytimg.com/vi/Xrp1GlMWdpk/hqdefault.jpg",
+      "t": "ProHEALTH Physician Recruitment Video | Optum Tri-State",
+      "c": "Optum (ProHEALTH)",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/nI9r1uLwVsw",
+      "th": "https://i.ytimg.com/vi/nI9r1uLwVsw/hqdefault.jpg",
+      "t": "How AI Systems Cause Harm | Emily Black, NYU Tandon | LED Wall Video",
+      "c": "NYU",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/1OEjhlNwhWg",
+      "th": "https://i.ytimg.com/vi/1OEjhlNwhWg/hqdefault.jpg",
+      "t": "Johnson Cornell Tech MBA | One-Year Tech MBA Program Video",
+      "c": "Cornell Tech",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/zd_L5DLycR8",
+      "th": "https://i.ytimg.com/vi/zd_L5DLycR8/hqdefault.jpg",
+      "t": "National Urban League Expungement Program | Profile Video: Deric Davis",
+      "c": "National Urban League",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/N7pP4Q9O82U",
+      "th": "https://i.ytimg.com/vi/N7pP4Q9O82U/hqdefault.jpg",
+      "t": "NSBE in Ghana: Engineering Chapter Visits | Short Documentary",
+      "c": "NSBE",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Halleloo Creative",
+    "u": "https://www.halleloo.com",
+    "d": "halleloo.com",
+    "r": 9,
+    "s": "73.2",
+    "e": true,
+    "city": "East Williamsburg",
+    "kind": "Live action",
+    "tag": "Video for food and beverage, real estate, publishing and nonprofits",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1152998465",
+     "th": "https://i.vimeocdn.com/video/2104797901-04485b33423b5165ba93b70db63b803b0b9ea0ed04d2a3acb0187f644da11429-d_640",
+     "t": "Halleloo Real Estate Showreel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1113048642",
+      "th": "https://i.vimeocdn.com/video/2051455483-ad92418231f1e7ee367549af29a3c67b18decda2913c76a6aafc9138fbb97c2f-d_640",
+      "t": "Jameson | Summer Social Campaign",
+      "c": "Pernod Ricard (Jameson/Glenlivet)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1077747086",
+      "th": "https://i.vimeocdn.com/video/2007834359-510080547f8ebd8af0dbc98a9627a91b16d0005b7bb73219ccfcdc02e92b3bda-d_640",
+      "t": "VITA COCO ESPRESSO MARTINI",
+      "c": "Vita Coco",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1059489244",
+      "th": "https://i.vimeocdn.com/video/1985849366-7841b397a7aafa1ec237f38e28f01a31177ec5d7e98b97d14fe130a2592229ae-d_640",
+      "t": "Sesame Workshop Election Day",
+      "c": "Sesame Workshop",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1161905750",
+      "th": "https://i.vimeocdn.com/video/2117471205-849dc2e8dc022d8b4dffb67794f0eeb1c2bb108aa348f1a074b669633a0cb2d7-d_640",
+      "t": "Girls Who Invest | 10 Year Anniversary Video",
+      "c": "Girls Who Invest",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1161912714",
+      "th": "https://i.vimeocdn.com/video/2117482748-07a336ff07e7c93105a3e3571317c4067ac75b65e4d7deda08743343729204db-d_640",
+      "t": "UrbanDigs | Commercial",
+      "c": "UrbanDigs",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "DreamItReel",
+    "u": "https://dreamitreel.com",
+    "d": "dreamitreel.com",
+    "r": 10,
+    "s": "71.2",
+    "e": true,
+    "city": "NoMad",
+    "kind": "Live action + animation",
+    "tag": "Commercials, 3D animation and brand video",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/KugZ2RVAJs0",
+     "th": "https://i.ytimg.com/vi/KugZ2RVAJs0/hqdefault.jpg",
+     "t": "DreamItReel Sizzle Animation Sizzle"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/-pInvFhHj-8",
+      "th": "https://i.ytimg.com/vi/-pInvFhHj-8/hqdefault.jpg",
+      "t": "Vodafone Promo",
+      "c": "Vodafone",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Melty Cone Video",
+    "u": "https://www.meltycone.com",
+    "d": "meltycone.com",
+    "r": 11,
+    "s": "67.0",
+    "e": true,
+    "city": "Windsor Terrace",
+    "kind": "Live action",
+    "tag": "Corporate, social media and explainer videos",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/146671916",
+     "th": "https://i.vimeocdn.com/video/577595300-aae0530e75fc5a98de31ba56fbf0f508b48e9e9ad062a466b5d0d4d77e165f78-d_640",
+     "t": "Melty Cone Video Work Highlights Reel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/910674405",
+      "th": "https://i.vimeocdn.com/video/1794774982-50e37d7a057b8cd0210178f64f6ba26ac9f13b4c0447ecb81edf7c93775774a0-d_640",
+      "t": "one medical - welcoming",
+      "c": "One Medical (Amazon)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1019833092",
+      "th": "https://i.vimeocdn.com/video/1938287662-7cb8ebbe3e2fe2980e71b4022d861d38b8aba8f284fecdb943fd949fa0ff2f52-d_640",
+      "t": "Children's Aid - Imagination",
+      "c": "Children's Aid",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1248816293",
+      "th": "https://i.vimeocdn.com/video/2229014263-46949d1564f0dc93b397ef77a0e311f147a9be375f32239d96a1207b75b4e2aa-d_640",
+      "t": "Asphalt Green - Stories That Move",
+      "c": "Asphalt Green",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1132629213",
+      "th": "https://i.vimeocdn.com/video/2076926947-3608a48d99b40b3b981cb12682139bccce3e6bb73bc1df3ff680848fee57ef69-d_640",
+      "t": "Reggora",
+      "c": "Reggora",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1025432460",
+      "th": "https://i.vimeocdn.com/video/1945005447-5ca878bf900c0f88dc5e3fe770466ade996523d129dc7c30df970674af5976ee-d_640",
+      "t": "CFBRANDSAFETY2024MAINWIDE 5",
+      "c": "Channel Factory",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Boundless Creative",
+    "u": "https://boundlesscreative.com",
+    "d": "boundlesscreative.com",
+    "r": 12,
+    "s": "65.1",
+    "e": true,
+    "city": "DUMBO",
+    "kind": "Live action",
+    "tag": "Video production agency for tech brands: launches, docs and events",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/wSdXHE1xO3c",
+     "th": "https://i.ytimg.com/vi/wSdXHE1xO3c/hqdefault.jpg",
+     "t": "Boundless Creative 2025 Reel"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/oTpVStvATEg",
+      "th": "https://i.ytimg.com/vi/oTpVStvATEg/hqdefault.jpg",
+      "t": "Hubspot Pickleball Tech Week 2026",
+      "c": "HubSpot",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Ry-gBs5rfHc",
+      "th": "https://i.ytimg.com/vi/Ry-gBs5rfHc/hqdefault.jpg",
+      "t": "a16z Tech Week 2026 Teaser",
+      "c": "a16z",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/qclF0iVQA1k",
+      "th": "https://i.ytimg.com/vi/qclF0iVQA1k/hqdefault.jpg",
+      "t": "Ivo Collaborate",
+      "c": "Ivo",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/ol0vvI9syUE",
+      "th": "https://i.ytimg.com/vi/ol0vvI9syUE/hqdefault.jpg",
+      "t": "Monologue by Every - Launch Video",
+      "c": "Every",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/ih_2DHysGqY",
+      "th": "https://i.ytimg.com/vi/ih_2DHysGqY/hqdefault.jpg",
+      "t": "Flint Series A Announcement",
+      "c": "Flint",
+      "y": 2025,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "East of Normal",
+    "u": "https://www.eastofnormal.com",
+    "d": "eastofnormal.com",
+    "r": 13,
+    "s": "63.9",
+    "e": true,
+    "city": "Flatiron",
+    "kind": "Live action",
+    "tag": "Photo and video for hospitality and beauty brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1019178012",
+     "th": "https://i.vimeocdn.com/video/1937541333-8c24a966ef2c3831428724f95457bb4be5090044cb57467adc008f5777bde81c-d_640",
+     "t": "MAC Techniques - Rebellious",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1019178012",
+      "th": "https://i.vimeocdn.com/video/1937541333-8c24a966ef2c3831428724f95457bb4be5090044cb57467adc008f5777bde81c-d_640",
+      "t": "MAC Techniques - Rebellious",
+      "c": "MAC (Estée Lauder)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1159377629",
+      "th": "https://i.vimeocdn.com/video/2113721136-cf91861b328a4182cf2571421dc2051d8cf1173991bb841af0a17af037c754d0-d_640",
+      "t": "Elle O'zbekiston by Nico Ramirez",
+      "c": "Elle O'zbekiston (licensee edition)",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1091598084",
+      "th": "https://i.vimeocdn.com/video/2024473062-0ba3684e9402eb0a6c657d33a373370b6dc6315f14159608469ed62ae3475948-d_640",
+      "t": "The Hacienda Motel",
+      "c": "The Hacienda Motel",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1215937697",
+      "th": "https://i.vimeocdn.com/video/2187599819-f663633c046d6fc3162557af9a6a8c44fc0c477f49f40860be68bb80cfde5d73-d_640",
+      "t": "Four Season New York",
+      "c": "Four Seasons",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1064080066",
+      "th": "https://i.vimeocdn.com/video/1991318988-de61ec05931dd4d10f9deaf72b7930312703b7f98a290abede24faa19c88cbf4-d_640",
+      "t": "Becca Glow Shield",
+      "c": "",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Studio 44 Productions",
+    "u": "https://www.studio44.pro",
+    "d": "studio44.pro",
+    "r": 14,
+    "s": "63.1",
+    "e": true,
+    "city": "Midtown East",
+    "kind": "Live action",
+    "tag": "Photo and video production in New York and Amsterdam",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/EanCuiFJBxM",
+     "th": "https://i.ytimg.com/vi/EanCuiFJBxM/hqdefault.jpg",
+     "t": "Shopify x Leap | Case Study Video Production | Studio 44 Productions",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/EanCuiFJBxM",
+      "th": "https://i.ytimg.com/vi/EanCuiFJBxM/hqdefault.jpg",
+      "t": "Shopify x Leap | Case Study Video Production | Studio 44 Productions",
+      "c": "Shopify",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/AVU6yYGJO-U",
+      "th": "https://i.ytimg.com/vi/AVU6yYGJO-U/hqdefault.jpg",
+      "t": "Dell Technologies | Corporate & Event Video Production | Studio 44 Productions",
+      "c": "Dell Technologies",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/vtU4s46QQjY",
+      "th": "https://i.ytimg.com/vi/vtU4s46QQjY/hqdefault.jpg",
+      "t": "POP MART | Event Video | Studio 44 Productions",
+      "c": "POP MART",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/X5BXvSg-ldU",
+      "th": "https://i.ytimg.com/vi/X5BXvSg-ldU/hqdefault.jpg",
+      "t": "SailGP x Leyton | Event Video | Studio 44 Productions",
+      "c": "SailGP",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/84Lp8IUwoNc",
+      "th": "https://i.ytimg.com/vi/84Lp8IUwoNc/hqdefault.jpg",
+      "t": "KNIME Data Summit | Interview Video | Studio 44 Productions",
+      "c": "KNIME",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Surreel Films",
+    "u": "https://www.surreel.com",
+    "d": "surreel.com",
+    "r": 15,
+    "s": "60.6",
+    "e": true,
+    "city": "Tribeca",
+    "kind": "Live action",
+    "tag": "Commercials, TV shows, documentaries and branded content",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1062955123",
+     "th": "https://i.vimeocdn.com/video/1989975891-4f7dda35cb5eb9bff2e34771a3b8b323ea5301efa1d76363f98ee2f966b5f2c8-d_640",
+     "t": "Chelsea Guitars - AMEX / Google",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1062955123",
+      "th": "https://i.vimeocdn.com/video/1989975891-4f7dda35cb5eb9bff2e34771a3b8b323ea5301efa1d76363f98ee2f966b5f2c8-d_640",
+      "t": "Chelsea Guitars - AMEX / Google",
+      "c": "American Express (Shop Small)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1188295680",
+      "th": "https://i.vimeocdn.com/video/2152528252-9ca6bd81ff64f0c531b6fa99d448e0fe91e05a9320e36dbb088cd7d44aec6621-d_640",
+      "t": "UHY 1",
+      "c": "UHY",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1064832588",
+      "th": "https://i.vimeocdn.com/video/1992221350-86ffa1fb8c7fb9c0627ed896623a69a34440f9c32e095ffddad4e50c9a5d4536-d_640",
+      "t": "Created - Liza Koshy",
+      "c": "Created",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/951377549",
+      "th": "https://i.vimeocdn.com/video/1860506423-6128d8c7f768370ebbbadca24a830cf605dc7c5d922998d08731b4a28ede5142-d_640",
+      "t": "Ellen's Stardust Diner Partnership with God's Love We Deliver, June 2024",
+      "c": "Ellen's Stardust Diner",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/925152985",
+      "th": "https://i.vimeocdn.com/video/1818622698-2917eaf3d24e07be3cd663597605d4a354668291a95d8c87b012f9a4831b1b01-d_640",
+      "t": "Local Roots",
+      "c": "Local Roots",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Prosper Digital TV",
+    "u": "https://prosperdigital.tv",
+    "d": "prosperdigital.tv",
+    "r": 16,
+    "s": "59.6",
+    "e": true,
+    "city": "Sunset Park",
+    "kind": "Live action",
+    "tag": "Commercials, documentaries and public service campaigns",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/wv0-87s3aI0",
+     "th": "https://i.ytimg.com/vi/wv0-87s3aI0/hqdefault.jpg",
+     "t": "Columbia's Spark: Igniting Entrepreneur Dreams",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/wv0-87s3aI0",
+      "th": "https://i.ytimg.com/vi/wv0-87s3aI0/hqdefault.jpg",
+      "t": "Columbia's Spark: Igniting Entrepreneur Dreams",
+      "c": "Columbia University",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/5wmDNSgBedw",
+      "th": "https://i.ytimg.com/vi/5wmDNSgBedw/hqdefault.jpg",
+      "t": "NYSOH - Commercial (Enrollment Deadline)",
+      "c": "NY State of Health",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/FHB7iDfgkx8",
+      "th": "https://i.ytimg.com/vi/FHB7iDfgkx8/hqdefault.jpg",
+      "t": "Episode 5 BUILT WITH PURPOSE: Samuel H. Scripps Theater Center #documentary #theater #filmmaking",
+      "c": "Samuel H. Scripps Theater Center",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/u4RT0p-u5Xk",
+      "th": "https://i.ytimg.com/vi/u4RT0p-u5Xk/hqdefault.jpg",
+      "t": "NYCEM Notify NYC - Power Outage",
+      "c": "NYC Emergency Management",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/_js2Z20hz6g",
+      "th": "https://i.ytimg.com/vi/_js2Z20hz6g/hqdefault.jpg",
+      "t": "NYCEM Notify NYC - Basement Alerts",
+      "c": "NYC Aging",
+      "y": 2025,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "No Frames",
+    "u": "https://www.no-frames.com",
+    "d": "no-frames.com",
+    "r": 17,
+    "s": "58.6",
+    "e": true,
+    "city": "Greenpoint",
+    "kind": "Live action",
+    "tag": "Commercials, CTV spots and branded content since 2002",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1235902322",
+     "th": "https://i.vimeocdn.com/video/2212251404-2db11e24081d67bbef3a17662ae7062e3a69aa60501c476c7bb258e1ef12dd4d-d_640",
+     "t": "LG - Signature / Iconic / Seamless / Tailored Collection",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1235902322",
+      "th": "https://i.vimeocdn.com/video/2212251404-2db11e24081d67bbef3a17662ae7062e3a69aa60501c476c7bb258e1ef12dd4d-d_640",
+      "t": "LG - Signature / Iconic / Seamless / Tailored Collection",
+      "c": "LG Electronics",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1172989939",
+      "th": "https://i.vimeocdn.com/video/2133014568-ee9b6b6ee8d591b60a5f80df62a27f42b45801de3da2c1095bbd242874e3c670-d_640",
+      "t": "Red Lobster - Seafood Pairing",
+      "c": "Red Lobster",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1096306315",
+      "th": "https://i.vimeocdn.com/video/2030341625-f766d37aa4bbe98e584942dc2f7f46374027e1aa5f3659c093d12ec32d13ad36-d_640",
+      "t": "Indian Motorycle - POWERPLUS - Features and Benefits",
+      "c": "Indian Motorcycle (Polaris)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1082235684",
+      "th": "https://i.vimeocdn.com/video/2013181936-47b7a08b7cc31a2649085babe986031568d1a9bc365e5ff942fd53715d893375-d_640",
+      "t": "QDOBA Cholula Hot & Sweet Chicken",
+      "c": "QDOBA",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1045514187",
+      "th": "https://i.vimeocdn.com/video/1969103467-a7f82270baadf1401935f20f94b8f6d7b8f7a854cdad55629027c01a8431c4c9-d_640",
+      "t": "Conair Gifting",
+      "c": "Conair",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Fused Films",
+    "u": "https://www.fusedfilms.com",
+    "d": "fusedfilms.com",
+    "r": 18,
+    "s": "55.4",
+    "e": true,
+    "city": "Greenpoint",
+    "kind": "Live action",
+    "tag": "Corporate films, branded content, interviews and event videos",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1057969971",
+     "th": "https://i.vimeocdn.com/video/1984049870-6c3462e85a3529caa227fb2a38131b4eab6ef9c8162300f65f1ea3f604cd6f8c-d_640",
+     "t": "Champion 100 Year, Promo Video",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1057969971",
+      "th": "https://i.vimeocdn.com/video/1984049870-6c3462e85a3529caa227fb2a38131b4eab6ef9c8162300f65f1ea3f604cd6f8c-d_640",
+      "t": "Champion 100 Year, Promo Video",
+      "c": "Champion (Hanesbrands)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1201575356",
+      "th": "https://i.vimeocdn.com/video/2168951446-05e60ec6bb38fe57f2ba9e82e894a43f337e46bcd8bc7cb8ce86582681529d88-d_640",
+      "t": "Responsible Media Summit",
+      "c": "Responsible Media Summit",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1201986508",
+      "th": "https://i.vimeocdn.com/video/2169485147-bb403514307786ad0814aa9a7e52c5deee205fd063a1f3475c6de0ca5e971dd8-d_640",
+      "t": "Unitiled Art in collaboration with Vortic, Miami",
+      "c": "Vortic",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1201638441",
+      "th": "https://i.vimeocdn.com/video/2169027465-f6a99970fa1410617d683b72c168825721f26941ed64e270535d465d045fb30a-d_640",
+      "t": "CMO Summit, Recap Video",
+      "c": "CMO Summit",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1135529269",
+      "th": "https://i.vimeocdn.com/video/2080883446-e4f397586265d5c7299f69931018ab3f2955f8ce47c66c469ab65ad06ae55e12-d_640",
+      "t": "FLOW Brooklyn, Event",
+      "c": "FLOW",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Devotive",
+    "u": "https://devotive.com",
+    "d": "devotive.com",
+    "r": 19,
+    "s": "51.8",
+    "e": true,
+    "city": "Prospect Heights",
+    "kind": "Live action",
+    "tag": "Stories that matter: documentary films for causes and institutions",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/222274219",
+     "th": "https://i.vimeocdn.com/video/640761704-f9f16535df44727120a4d0857feca6d550fc5d3f16470ef1e76d6eb8e95bd06e-d_640",
+     "t": "Devotive Splash Reel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1210651420",
+      "th": "https://i.vimeocdn.com/video/2182538345-7fe0a36b0ba7ef1cf766bae00d8e964b55692c485f447be32660b6897fb6d78e-d_640",
+      "t": "Girls Inc. - 2026 NEA Human and Civil Rights Awards - Mary Hatwood Futrell Award",
+      "c": "Girls Inc.",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1166796256",
+      "th": "https://i.vimeocdn.com/video/2124556469-16a6eff9f3c8fc88bd757696358300dba9f9961a7b34ec0cbd2997eef01159a3-d_640",
+      "t": "NEAF 2026 | Janet Damon - Horace Mann Awardee",
+      "c": "National Education Association / NEA Foundation",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1210651647",
+      "th": "https://i.vimeocdn.com/video/2182540258-5750d4134a8f7da0d80e92ca241a8d848e7796f5635f2f166ca19db3eaf1136a-d_640",
+      "t": "Education Minnesota - 2026 NEA Human and Civil Rights Awards - NEA President's Award",
+      "c": "Education Minnesota",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1210651486",
+      "th": "https://i.vimeocdn.com/video/2182539406-6a5bdff6455c0694b7f40fb3f0e351472df1826c01b14f82f80f3da06c4f9565-d_640",
+      "t": "The Fairness Campaign - 2026 NEA Human and Civil Rights Awards - Virginia Uribe Memorial Award for Creative Leadership",
+      "c": "The Fairness Campaign",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1187493373",
+      "th": "https://i.vimeocdn.com/video/2151852823-7e90d5809976229ab564889d488b8762703f7445b7d312cd6a2f30878f043a4d-d_640",
+      "t": "Mississippi Minority Farmers Alliance - 2025 NEA Human and Civil Rights Awards - Reg Weaver Human and Civil Rights Award",
+      "c": "Mississippi Minority...",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Scribe Bunny",
+    "u": "https://scribebunny.com",
+    "d": "scribebunny.com",
+    "r": 20,
+    "s": "50.4",
+    "e": true,
+    "city": "Hudson Square",
+    "kind": "Animation & motion",
+    "tag": "Explainer, product demo and onboarding videos for SaaS brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/sjiyofp9Ja4",
+     "th": "https://i.ytimg.com/vi/sjiyofp9Ja4/hqdefault.jpg",
+     "t": "Scribe Bunny Show reel 2024 | Video Animation"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/2pY-brLa3Lo",
+      "th": "https://i.ytimg.com/vi/2pY-brLa3Lo/hqdefault.jpg",
+      "t": "Cloudinary Ad project | Scribe Bunny |Animated Videos",
+      "c": "Cloudinary",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/5RFCDozxWP4",
+      "th": "https://i.ytimg.com/vi/5RFCDozxWP4/hqdefault.jpg",
+      "t": "Stretch Zone Animated Video| Scribe Bunny |Animated Videos",
+      "c": "Stretch Zone",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/hoSFhIiAPVA",
+      "th": "https://i.ytimg.com/vi/hoSFhIiAPVA/hqdefault.jpg",
+      "t": "Engaging Networks Video | Scribe Bunny | Animated Videos",
+      "c": "Engaging Networks",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Qv1W_bL_AP8",
+      "th": "https://i.ytimg.com/vi/Qv1W_bL_AP8/hqdefault.jpg",
+      "t": "Fatigue Science | 2D Animated Video | Video Animation",
+      "c": "Fatigue Science",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/NyznFjkCJjA",
+      "th": "https://i.ytimg.com/vi/NyznFjkCJjA/hqdefault.jpg",
+      "t": "Vanderbilt Insurance",
+      "c": "Vanderbilt Insurance",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Visual Science",
+    "u": "https://visual-science.com",
+    "d": "visual-science.com",
+    "r": 21,
+    "s": "46.8",
+    "e": true,
+    "city": "Battery Park City",
+    "kind": "Animation & motion",
+    "tag": "Medical and scientific animation for biotech and pharma",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1217051193",
+     "th": "https://i.vimeocdn.com/video/2188638061-2e97c6d009919cb15a6bdeb3c476c89b5c68073785f0af5e970e6c4b9b683138-d_640",
+     "t": "Astellas. ASP5541 3D MoA of Sustained Abiraterone Delivery for Prostate Cancer",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1217051193",
+      "th": "https://i.vimeocdn.com/video/2188638061-2e97c6d009919cb15a6bdeb3c476c89b5c68073785f0af5e970e6c4b9b683138-d_640",
+      "t": "Astellas. ASP5541 3D MoA of Sustained Abiraterone Delivery for Prostate Cancer",
+      "c": "Astellas",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1065672099",
+      "th": "https://i.vimeocdn.com/video/1993227433-51816e151b526963560e311cf3c72a88bf7036c6521690bda77ad77fe63b39ab-d_640",
+      "t": "Apogee Therapeutics APG279 MoA animation",
+      "c": "Apogee Therapeutics",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/923512124",
+      "th": "https://i.vimeocdn.com/video/1907068323-5b334b71048b6644e9b21fd015998e636564b1483496567acc5c8a3d237fb631-d_640",
+      "t": "ARC Institute Bridge RNA animation",
+      "c": "Arc Institute",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1217052153",
+      "th": "https://i.vimeocdn.com/video/2188639207-21e96b443c7f6aef166f7ae4bfeff61ae756e386a10571319574a77fe24bbc0c-d_640",
+      "t": "Candel Therapeutics CAN-2409",
+      "c": "Candel Therapeutics",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1213195440",
+      "th": "https://i.vimeocdn.com/video/2183803171-aa1df7938640b3d1979dc07576e4ca48048df82dc1f31095892dca12a16bb850-d_640",
+      "t": "ORUKA. IL-23 Inhibition and TRM Depletion MoA",
+      "c": "Oruka Therapeutics",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   }
+  ]
+ },
+ "chicago": {
+  "name": "Chicago",
+  "n": 20,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "Mark Campbell Productions",
+    "u": "https://markcampbellproductions.com",
+    "d": "markcampbellproductions.com",
+    "r": 1,
+    "s": "85.4",
+    "e": true,
+    "city": "Uptown",
+    "kind": "Live action",
+    "tag": "Corporate event and conference video in Chicago",
+    "band": "Leader",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/knVDLwGuVB0",
+     "th": "https://i.ytimg.com/vi/knVDLwGuVB0/hqdefault.jpg",
+     "t": "Chicago corporate highlight reel - corporate conference sizzle – Mark Campbell Productions"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/UpVg6IrkTYs",
+      "th": "https://i.ytimg.com/vi/UpVg6IrkTYs/hqdefault.jpg",
+      "t": "Golin L'Oreal Stand Up Campaign Sizzle",
+      "c": "L'Oreal (via Golin)",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/biS0Bbt0zLA",
+      "th": "https://i.ytimg.com/vi/biS0Bbt0zLA/hqdefault.jpg",
+      "t": "Jack Morton Southwest Airlines x Cubs Brand Activation Sizzle",
+      "c": "Southwest Airlines (via Jack Morton)",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/g4iBkn4Ucvg",
+      "th": "https://i.ytimg.com/vi/g4iBkn4Ucvg/hqdefault.jpg",
+      "t": "Sun Life DentaQuest Ribbon Cutting Milwaukee Sizzle Video",
+      "c": "Sun Life",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/M2bnMvYvPNQ",
+      "th": "https://i.ytimg.com/vi/M2bnMvYvPNQ/hqdefault.jpg",
+      "t": "IQPC EY MxD Tour 2025",
+      "c": "EY",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/CNpSvDrbmZ8",
+      "th": "https://i.ytimg.com/vi/CNpSvDrbmZ8/hqdefault.jpg",
+      "t": "Monks Google Cloud IMTS Paul Testimonial",
+      "c": "Google Cloud (via Monks)",
+      "y": 2025,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Skalawag Productions",
+    "u": "https://skalawag.com",
+    "d": "skalawag.com",
+    "r": 2,
+    "s": "83.6",
+    "e": true,
+    "city": "West Town",
+    "kind": "Live action",
+    "tag": "Food and beverage video production",
+    "band": "Leader",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/gFggr7H_1aU",
+     "th": "https://i.ytimg.com/vi/gFggr7H_1aU/hqdefault.jpg",
+     "t": "Skalawag Productions Reel 2026"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/mLP2kx132sg",
+      "th": "https://i.ytimg.com/vi/mLP2kx132sg/hqdefault.jpg",
+      "t": "Kitchen Aid Color of the Year PDP Video",
+      "c": "KitchenAid (Whirlpool)",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/YbVuPFuC1DE",
+      "th": "https://i.ytimg.com/vi/YbVuPFuC1DE/hqdefault.jpg",
+      "t": "How Fannie and Freddie Can Help Make Housing Affordable",
+      "c": "Fannie Mae / Freddie Mac",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/oDjOF5u3KSY",
+      "th": "https://i.ytimg.com/vi/oDjOF5u3KSY/hqdefault.jpg",
+      "t": "Starbucks: \"A Better Chill\" Vanilla Sweet Cream Cold Foam",
+      "c": "Starbucks",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/pBS9qmfHT94",
+      "th": "https://i.ytimg.com/vi/pBS9qmfHT94/hqdefault.jpg",
+      "t": "P.F. Chang's: Summer in Tokyo",
+      "c": "P.F. Chang's",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/lZIr8BPBgTI",
+      "th": "https://i.ytimg.com/vi/lZIr8BPBgTI/hqdefault.jpg",
+      "t": "Chicago Route 66: Lou Mitchell",
+      "c": "Chicago White Sox",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Video One Productions",
+    "u": "https://video1pro.com",
+    "d": "video1pro.com",
+    "r": 3,
+    "s": "77.9",
+    "e": false,
+    "city": "Bucktown",
+    "kind": "Live action",
+    "tag": "Corporate, event and interview video production in Chicago",
+    "band": "Leader",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/SYaxqdCa7_0",
+     "th": "https://i.ytimg.com/vi/SYaxqdCa7_0/hqdefault.jpg",
+     "t": "Video One Productions Manufacturing Demo Reel"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Inpo50tahTc",
+      "th": "https://i.ytimg.com/vi/Inpo50tahTc/hqdefault.jpg",
+      "t": "Calgary Economic Development Event",
+      "c": "Calgary Economic Development",
+      "y": "2026",
+      "pl": "youtube",
+      "u": "https://www.youtube.com/watch?v=Inpo50tahTc"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/vkDTU9vYaPU",
+      "th": "https://i.ytimg.com/vi/vkDTU9vYaPU/hqdefault.jpg",
+      "t": "Matsuura/Seabrook Marketing Interview",
+      "c": "Matsuura",
+      "y": "2026",
+      "pl": "youtube",
+      "u": "https://www.youtube.com/watch?v=vkDTU9vYaPU"
+     }
+    ]
+   },
+   {
+    "n": "Picture North",
+    "u": "https://picturenorth.com",
+    "d": "picturenorth.com",
+    "r": 4,
+    "s": "76.5",
+    "e": true,
+    "city": "South Loop",
+    "kind": "Live action",
+    "tag": "Commercial production company",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1115870706",
+     "th": "https://i.vimeocdn.com/video/2055347241-8c207712d567f409d5bb139b79f546dd493e4c1aeb88ad892ef3dcb4fa9e5a46-d_640",
+     "t": "Ford - Name Calling",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1115870706",
+      "th": "https://i.vimeocdn.com/video/2055347241-8c207712d567f409d5bb139b79f546dd493e4c1aeb88ad892ef3dcb4fa9e5a46-d_640",
+      "t": "Ford - Name Calling",
+      "c": "Ford",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1071857157",
+      "th": "https://i.vimeocdn.com/video/2000659929-f020a8abe9c7aaf6ef1cc5116bc8640d57940d3478be09252904942b1b17881a-d_640",
+      "t": "IKEA - Glory Of Love",
+      "c": "IKEA",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1071857217",
+      "th": "https://i.vimeocdn.com/video/2032091160-445381962c703f738706d2a05eec4bfc79ed42da2a54e10c0736c955a4890fa9-d_640",
+      "t": "Porsche - The Taycan Cross Turismo",
+      "c": "Porsche",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1047319003",
+      "th": "https://i.vimeocdn.com/video/1972065253-0435236c16fdf1ee73e4447cf9470c72948c83591972ab762059df83acfc4a27-d_640",
+      "t": "Jeep - Beautiful Things :50",
+      "c": "Jeep (Stellantis)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1047999888",
+      "th": "https://i.vimeocdn.com/video/1972060755-660b5ca7a2a072734005fa94cc794f2829ca32666562329b052b139cb9419fe0-d_640",
+      "t": "Clorox - So Good",
+      "c": "Clorox",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Sarofsky",
+    "u": "https://www.sarofsky.com",
+    "d": "sarofsky.com",
+    "r": 5,
+    "s": "74.2",
+    "e": true,
+    "city": "West Loop",
+    "kind": "Live action + animation",
+    "tag": "Design-driven branding agency and production company: main titles and spots",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1111640352",
+     "th": "https://i.vimeocdn.com/video/2049780485-b54245a0908f4304f7081005fd2784fcabba567f45013907ddb217c5efa5ddf8-d_640",
+     "t": "\"Superman\" Main-on-End Title Sequence",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1111640352",
+      "th": "https://i.vimeocdn.com/video/2049780485-b54245a0908f4304f7081005fd2784fcabba567f45013907ddb217c5efa5ddf8-d_640",
+      "t": "\"Superman\" Main-on-End Title Sequence",
+      "c": "Warner Bros. / DC (Superman)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1045740192",
+      "th": "https://i.vimeocdn.com/video/1969369473-20990829cc78b72d6a17a3ee1cfa9ccd5201117702eecd275eabe0433ee55687-d_640",
+      "t": "Goosebumps: The Vanishing Main Title Sequence",
+      "c": "Disney+ (Goosebumps)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/915284370",
+      "th": "https://i.vimeocdn.com/video/1802917655-25889e9076986aa4c4e9b395836f19f3223539e6a2d7e77c327c5faa6321a9c1-d_640",
+      "t": "We Were the Lucky Ones - Main Title Sequence",
+      "c": "Apple TV (We Were the Lucky Ones)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1233793944",
+      "th": "https://i.vimeocdn.com/video/2209569060-3ff235386242d62f6c3b2d54f5481b146529488b89de9ad040313d606abda8a3-d_640",
+      "t": "Petro-Canada Honk 9x16 French-version",
+      "c": "Petro-Canada (Suncor)",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1214297974",
+      "th": "https://i.vimeocdn.com/video/2185208296-f03ee40d91a93e11072cb4977c43022293bbede106cbfa9e54e78a135639765e-d_640",
+      "t": "Furious Main Title Card",
+      "c": "Universal (Furious)",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Daily Planet Productions",
+    "u": "https://www.dailyplanetltd.com",
+    "d": "dailyplanetltd.com",
+    "r": 6,
+    "s": "72.8",
+    "e": true,
+    "city": "River North",
+    "kind": "Live action",
+    "tag": "Commercial production for brands and agencies",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1072556551",
+     "th": "https://i.vimeocdn.com/video/2029578287-195e587c45fbd71a130671a5ff988d38115c407b41e17030130755f7b844dc90-d_640",
+     "t": "United Airlines New Route Reveal",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1072556551",
+      "th": "https://i.vimeocdn.com/video/2029578287-195e587c45fbd71a130671a5ff988d38115c407b41e17030130755f7b844dc90-d_640",
+      "t": "United Airlines New Route Reveal",
+      "c": "United Airlines",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1072555496",
+      "th": "https://i.vimeocdn.com/video/2001494401-666d51fb0c8fdcc7d6f8989b95fdd683fb1b0969b43a758dd692083a2f282ec7-d_640",
+      "t": "Samsung Sustainability",
+      "c": "Samsung",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1073185147",
+      "th": "https://i.vimeocdn.com/video/2002270838-c812b7b0d907415b65cec92f0352e16aa43a96aa463296db095891f43651e3b6-d_640",
+      "t": "Cheez-It Aged by Audio",
+      "c": "Cheez-It (Kellanova)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1236353107",
+      "th": "https://i.vimeocdn.com/video/2212831466-93be83fbd3648f8deb910455de652ce879dfe48631f872e655cc8346d43301a3-d_640",
+      "t": "Feeding America Holiday Campaign 2026",
+      "c": "Feeding America",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1236246478",
+      "th": "https://i.vimeocdn.com/video/2212689733-ac3a50046474c9891018b3549ac3c611c212418ee539b61040c4d23ce5288d21-d_640",
+      "t": "Lurie Children's Hospital - Nails",
+      "c": "Lurie Children's Hospital",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "p3 mediaworks",
+    "u": "https://www.p3mediaworks.com",
+    "d": "p3mediaworks.com",
+    "r": 7,
+    "s": "71.5",
+    "e": true,
+    "city": "Ravenswood",
+    "kind": "Live action",
+    "tag": "Creative video agency in Chicago",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1238515494",
+     "th": "https://i.vimeocdn.com/video/2218932947-0d28f11f66b035ab8d7ea1cc49594147194c6c4462b8f3b1344a2c40349f7fe6-d_640",
+     "t": "Randstad - Rebrand Launch",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1238515494",
+      "th": "https://i.vimeocdn.com/video/2218932947-0d28f11f66b035ab8d7ea1cc49594147194c6c4462b8f3b1344a2c40349f7fe6-d_640",
+      "t": "Randstad - Rebrand Launch",
+      "c": "Randstad",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1231703815",
+      "th": "https://i.vimeocdn.com/video/2206925101-858a8f40cdac73b4d6893a71bd0a59b6ba58fdbf2eefbae94a7f1c8105229944-d_640",
+      "t": "BlackRock - Brand Video",
+      "c": "BlackRock",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1239639462",
+      "th": "https://i.vimeocdn.com/video/2217231243-30d7ac3c681a8e5a0b0f45782f5596584ec2bd8bfb859a3e05569f93e7013257-d_640",
+      "t": "Sun Communities - Culture Stories - Anna (Mobile Mammography)",
+      "c": "Sun Communities",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1228993574",
+      "th": "https://i.vimeocdn.com/video/2203540774-fbfe5d501b32736064e5e3e66f6582a2bd7cc4b54f4a6aada70e5126b22b2709-d_640",
+      "t": "3819 LZB 100 - 100 Years in the Life - Manufacturing",
+      "c": "La-Z-Boy",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1058768709",
+      "th": "https://i.vimeocdn.com/video/2157625660-2b7e60ba26c6bc9b858df34860d91a71e7f5334731e24346fc6c02e65e3940c1-d_640",
+      "t": "Option Care Health - Ricardo Profile",
+      "c": "Option Care Health",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Taste Media Group",
+    "u": "https://tastemediagroup.com",
+    "d": "tastemediagroup.com",
+    "r": 8,
+    "s": "71.1",
+    "e": true,
+    "city": "Lincoln Park",
+    "kind": "Live action + animation",
+    "tag": "Video, motion and livestreaming services",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1060594829",
+     "th": "https://i.vimeocdn.com/video/1987167032-f84f32e760d7b6d4c9d65ffcf140cb3b43ac7e3298cc7a3c12a03f790fd26d9d-d_640",
+     "t": "BGCA-TMobile 2025 30 second 3",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1060594829",
+      "th": "https://i.vimeocdn.com/video/1987167032-f84f32e760d7b6d4c9d65ffcf140cb3b43ac7e3298cc7a3c12a03f790fd26d9d-d_640",
+      "t": "BGCA-TMobile 2025 30 second 3",
+      "c": "T-Mobile (BGCA x T-Mobile)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1131842251",
+      "th": "https://i.vimeocdn.com/video/2075895626-55c7d35d31fbc28a35bd658e30719d74cfc457039855a7ad37f8eff11500f140-d_640",
+      "t": "Rheem Innovation",
+      "c": "Rheem Manufacturing (Rheem/Ruud)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1042545044",
+      "th": "https://i.vimeocdn.com/video/1965545326-77ab3af79b8474949e79c58526621b642bd3dcd0f9f70124fbeb0958b435cc71-d_640",
+      "t": "NCTM 2024 Student Presentations",
+      "c": "NCTM",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1020425506",
+      "th": "https://i.vimeocdn.com/video/1938992470-c77db6bc76c8f6d882cc3a46403a54fd5fc7f55dea5e4a11b573f03664da4643-d_640",
+      "t": "BGCA PANDACARES 100 David Wang 1",
+      "c": "Panda Restaurant Group (PandaCares)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1008133832",
+      "th": "https://i.vimeocdn.com/video/1925114936-c6d7c40cb9a5584423ebb9e2101b617424f67916816ed63c9298d0c3e25481bf-d_640",
+      "t": "BGCA STEM TEXT",
+      "c": "Boys & Girls Clubs of America",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Mimi Productions",
+    "u": "https://www.mimiproductions.com",
+    "d": "mimiproductions.com",
+    "r": 9,
+    "s": "68.9",
+    "e": true,
+    "city": "North Center",
+    "kind": "Live action",
+    "tag": "Chicago video production company",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1139037106",
+     "th": "https://i.vimeocdn.com/video/2085557117-5fc52d41588515f6b6ebda148f42efc26a6f6844b69c9600c7d53afdebeaa4ec-d_640",
+     "t": "Nokia Sanmina with VP Harris",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1139037106",
+      "th": "https://i.vimeocdn.com/video/2085557117-5fc52d41588515f6b6ebda148f42efc26a6f6844b69c9600c7d53afdebeaa4ec-d_640",
+      "t": "Nokia Sanmina with VP Harris",
+      "c": "Nokia (with Sanmina)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1037618907",
+      "th": "https://i.vimeocdn.com/video/1959646057-7d728e6f30ae0fc12018227d69b065a83cde9963e5eaed213b78fa219fd9f1ad-d_640",
+      "t": "Chancellor Salgado 33rd Motorola Solutions Tribute Video",
+      "c": "Motorola Solutions",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1235596443",
+      "th": "https://i.vimeocdn.com/video/2211880122-bb587c1ce60a4c34ce5e0f51988a63ef96bc8fbe566bbf08c57f5becaa7cd149-d_640",
+      "t": "MSI Limitless Campaign",
+      "c": "Museum of Science and Industry",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1223493672",
+      "th": "https://i.vimeocdn.com/video/2196725795-c5e3e31109aefa6e4bb6df1f9a6e15e12455a25e801dc3ffe5490bb20a862d88-d_640",
+      "t": "CHFH 2026 Together We Empower",
+      "c": "Chicagoland Habitat for Humanity",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/923901164",
+      "th": "https://i.vimeocdn.com/video/1816406788-6581b4d92108055ad318ee94829aa246c7314eb0c5b4f24070ce86c7e9f719d0-d_640",
+      "t": "Scale Lit Beyond Books 2024 1",
+      "c": "Scale Lit",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Production House",
+    "u": "https://www.productionhousechicago.com",
+    "d": "productionhousechicago.com",
+    "r": 10,
+    "s": "68.2",
+    "e": false,
+    "city": "Old Irving Park",
+    "kind": "Live action",
+    "tag": "Chicago video agency",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1106062796",
+     "th": "https://i.vimeocdn.com/video/2042729319-b273e9abe227c8c6e14d2127bfd2e5ff014baebd93ed04cc35cea2f035371078-d_640",
+     "t": "RSM - Employee Story - 4",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1106062796",
+      "th": "https://i.vimeocdn.com/video/2042729319-b273e9abe227c8c6e14d2127bfd2e5ff014baebd93ed04cc35cea2f035371078-d_640",
+      "t": "RSM - Employee Story - 4",
+      "c": "RSM US",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1003793599",
+      "th": "https://i.vimeocdn.com/video/1920253937-f201a4088ef85340d5880d25eef947f1d7da3d22c657d5f3ea5ec406a6242ef8-d_640",
+      "t": "CERAVE EVENT COVERAGE",
+      "c": "CeraVe (L'Oreal)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1238522374",
+      "th": "https://i.vimeocdn.com/video/2215700725-defa0d970cc6de6ae3b56766724ba2bfe3aa4cf8344cfa3a0763cc2d34921b6d-d_640",
+      "t": "NEIU-30-SPOT",
+      "c": "Northeastern Illinois University",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1174832739",
+      "th": "https://i.vimeocdn.com/video/2135511661-08b643e757b4a6dbfee8088ec715f4668d6ef53acb8d628d2da3964b34f9fc76-d_640",
+      "t": "Pet Honesty - Ingredient Intervention - DC",
+      "c": "Pet Honesty",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1141396680",
+      "th": "https://i.vimeocdn.com/video/2088762778-4f2d9cab542c7053aff8127c603953b501ba85113b0ef442443333bd7b64e963-d_640",
+      "t": "Tricoci Student Spotlight - Abbigail Rios",
+      "c": "Tricoci University",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "JV Studios",
+    "u": "https://thejvstudio.com",
+    "d": "thejvstudio.com",
+    "r": 11,
+    "s": "65.8",
+    "e": true,
+    "city": "Bridgeport",
+    "kind": "Live action",
+    "tag": "Commercial video, corporate content and creative storytelling",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1177087159",
+     "th": "https://i.vimeocdn.com/video/2138329012-b6cb7bec0e098d95bdb7c134d373d00ea979fa76ae69423ec7bd444ea7228e6e-d_640",
+     "t": "Louisville Slugger - Bat Day with Ronald Acuna Jr.",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1177087159",
+      "th": "https://i.vimeocdn.com/video/2138329012-b6cb7bec0e098d95bdb7c134d373d00ea979fa76ae69423ec7bd444ea7228e6e-d_640",
+      "t": "Louisville Slugger - Bat Day with Ronald Acuna Jr.",
+      "c": "Louisville Slugger",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1170319555",
+      "th": "https://i.vimeocdn.com/video/2129396587-bd1d37f01802b62ecef60f5b30b07511eea85282ff154df1776a2095aa5cdd74-d_640",
+      "t": "Bingo Night - YMCA Learning Hub",
+      "c": "YMCA",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1146727206",
+      "th": "https://i.vimeocdn.com/video/2096271357-e9552d00efa18d3864ac61c612533b00ea16c06a4e6f5f287f6004cacb4eafc8-d_640",
+      "t": "Wilson - Closer Than You Think",
+      "c": "Wilson Sporting Goods",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1123951156",
+      "th": "https://i.vimeocdn.com/video/2065689153-804192b275b7eb7b8e45d520fa1fe96674cdbc0bd456e90fd721d77eb6c6da3a-d_640",
+      "t": "Skyzone - The Glow Experience",
+      "c": "Sky Zone",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1050923654",
+      "th": "https://i.vimeocdn.com/video/1978255126-c4a9fe8c5ad1c9e786f869558aa28d89f7d9df8b7d0c18439035d4ab28dd6ce7-d_640",
+      "t": "FABTECH 2025 Hype Video",
+      "c": "FABTECH (FMA)",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Digital Kitchen",
+    "u": "https://www.thisisdk.com",
+    "d": "thisisdk.com",
+    "r": 12,
+    "s": "65.8",
+    "e": true,
+    "city": "West Loop",
+    "kind": "Animation & motion",
+    "tag": "Global creative studio: main titles and design for networks and brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1252134930",
+     "th": "https://i.vimeocdn.com/video/2233201355-72cd0bc6be061f4f96b6495392ea3b6098b37ca893ae38bd566c315376b8f7ab-d_640",
+     "t": "Yellowjackets S4 Main Title for Showtime/Paramount +",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1252134930",
+      "th": "https://i.vimeocdn.com/video/2233201355-72cd0bc6be061f4f96b6495392ea3b6098b37ca893ae38bd566c315376b8f7ab-d_640",
+      "t": "Yellowjackets S4 Main Title for Showtime/Paramount +",
+      "c": "Showtime / Paramount (Yellowjackets)",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1208934874",
+      "th": "https://i.vimeocdn.com/video/2178377499-aec72173138cf1c66fda53a07a85a7601bc11a015150d0136eec7c77fd8ef873-d_640",
+      "t": "The Westies Main Title for MGM+",
+      "c": "Amazon (Prime Video, MGM+)",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1096005234",
+      "th": "https://i.vimeocdn.com/video/2029946746-468c9217a39e61ac8c25cd69b4f45e2d0e2a89624e946818418b8b93fb88992c-d_640",
+      "t": "Smoke Main Title for Apple TV",
+      "c": "Apple TV",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/903779531",
+      "th": "https://i.vimeocdn.com/video/1815402840-14321bd669781ecb1e5e806deb0431cdbe6531d704f9c55d8fc07b3c446a334c-d_640",
+      "t": "Death and Other Details Main Title for Hulu",
+      "c": "Hulu (Death and Other Details)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1196428173",
+      "th": "https://i.vimeocdn.com/video/2162547429-9ac76dce76c3617014529b23d52d3694984be8b5b6452c961fe2e31abd87bcb6-d_640",
+      "t": "The Climate Pledge Arena - Turn The Tide Installation",
+      "c": "Climate Pledge Arena",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Bottle Rocket Media",
+    "u": "https://bottlerocketmedia.net",
+    "d": "bottlerocketmedia.net",
+    "r": 13,
+    "s": "62.9",
+    "e": true,
+    "city": "West Loop",
+    "kind": "Live action + animation",
+    "tag": "Corporate video and motion design in Chicago",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/G6v-vc_eEd8",
+     "th": "https://i.ytimg.com/vi/G6v-vc_eEd8/hqdefault.jpg",
+     "t": "Bottle Rocket Media | Company Reel"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/oUfsiZCcnZg",
+      "th": "https://i.ytimg.com/vi/oUfsiZCcnZg/hqdefault.jpg",
+      "t": "Sarepta Gene Therapy",
+      "c": "Sarepta Therapeutics",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/P168qBpkSEw",
+      "th": "https://i.ytimg.com/vi/P168qBpkSEw/hqdefault.jpg",
+      "t": "Explore the MDRT Global Conference | Bottle Rocket Media",
+      "c": "MDRT",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/SCfDMy37VnI",
+      "th": "https://i.ytimg.com/vi/SCfDMy37VnI/hqdefault.jpg",
+      "t": "The Future of Fleet Management | Uptake",
+      "c": "Uptake",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/8iLKK7euGZg",
+      "th": "https://i.ytimg.com/vi/8iLKK7euGZg/hqdefault.jpg",
+      "t": "Basis Technologies | Seamless | Why Ad Agencies Are Switching to This AI-Powered Platform",
+      "c": "Basis Technologies",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/mw1wa556QI0",
+      "th": "https://i.ytimg.com/vi/mw1wa556QI0/hqdefault.jpg",
+      "t": "The Legacy Behind the Go-To Cleaning Product | Jelmar",
+      "c": "Jelmar (CLR)",
+      "y": 2025,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "ForFront Media",
+    "u": "https://forfront.media",
+    "d": "forfront.media",
+    "r": 14,
+    "s": "61.8",
+    "e": true,
+    "city": "Portage Park",
+    "kind": "Live action + animation",
+    "tag": "Corporate video production and motion graphics",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/qmJr5iL_vvA",
+     "th": "https://i.ytimg.com/vi/qmJr5iL_vvA/hqdefault.jpg",
+     "t": "Highlight Reel | Corporate Video Production"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/vk1rYpizW-s",
+      "th": "https://i.ytimg.com/vi/vk1rYpizW-s/hqdefault.jpg",
+      "t": "Build Skills, Build Your Future | Job Corps Trades Paul Simon Chicago, IL",
+      "c": "Job Corps (US Dept. of Labor)",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/N5t692e6FBc",
+      "th": "https://i.ytimg.com/vi/N5t692e6FBc/hqdefault.jpg",
+      "t": "Built to Last | The Story of Aunt Martha’s Strength, Growth & Resilience",
+      "c": "Aunt Martha's Health",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/0YYD-1F2q7k",
+      "th": "https://i.ytimg.com/vi/0YYD-1F2q7k/hqdefault.jpg",
+      "t": "Crafting Flavor with Purpose | Javo Foodservice Brand Story & Values",
+      "c": "Javo Beverage",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/p3AJVcTcewk",
+      "th": "https://i.ytimg.com/vi/p3AJVcTcewk/hqdefault.jpg",
+      "t": "What the Community Loves | The Centered Life Therapy | Stories from Chicago’s Suburbs",
+      "c": "The Centered Life Therapy",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/VEpL4Szus1s",
+      "th": "https://i.ytimg.com/vi/VEpL4Szus1s/hqdefault.jpg",
+      "t": "50 Years of Flavor Innovation / Grecian Delight Kronos",
+      "c": "Grecian Delight Kronos",
+      "y": "2026",
+      "pl": "youtube",
+      "u": "https://www.youtube.com/watch?v=VEpL4Szus1s"
+     }
+    ]
+   },
+   {
+    "n": "Real Video Production Co.",
+    "u": "https://realvideo.co",
+    "d": "realvideo.co",
+    "r": 15,
+    "s": "60.0",
+    "e": false,
+    "city": "The Loop",
+    "kind": "Live action",
+    "tag": "Video for colleges, municipalities and businesses",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/Ivvz5slq8Cs",
+     "th": "https://i.ytimg.com/vi/Ivvz5slq8Cs/hqdefault.jpg",
+     "t": "Real Video Production Co. | Sizzle Reel"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/At_rp-8m5tU",
+      "th": "https://i.ytimg.com/vi/At_rp-8m5tU/hqdefault.jpg",
+      "t": "Real Video Production Co. | National Louis University — Danielle Morgan :30 Broadcast Spot",
+      "c": "National Louis University",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/G9kH7-v_18Q",
+      "th": "https://i.ytimg.com/vi/G9kH7-v_18Q/hqdefault.jpg",
+      "t": "Real Video Production Co. | Oakton College — Bushra Khan :30 Broadcast Spot",
+      "c": "Oakton College",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/KGN3qMXu6bA",
+      "th": "https://i.ytimg.com/vi/KGN3qMXu6bA/hqdefault.jpg",
+      "t": "Real Video Production Co. | Aurora University - Your Future Our Promise :15 Broadcast Spot",
+      "c": "Aurora University",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Rx_XWRJHGv4",
+      "th": "https://i.ytimg.com/vi/Rx_XWRJHGv4/hqdefault.jpg",
+      "t": "Real Video Production Co. | Oakton College — John Maye :30 Broadcast Spot",
+      "c": "Oak Lawn Police",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/5NrVrTEtx00",
+      "th": "https://i.ytimg.com/vi/5NrVrTEtx00/hqdefault.jpg",
+      "t": "Real Video Production Co. | Share Foundation — Lauren's Story",
+      "c": "Share Foundation",
+      "y": 2024,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Chromatone Studios",
+    "u": "https://www.chromatonestudios.com",
+    "d": "chromatonestudios.com",
+    "r": 16,
+    "s": "58.6",
+    "e": true,
+    "city": "Bucktown",
+    "kind": "Live action",
+    "tag": "Creative agency for photo and video production",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/jASS9R8tUvc",
+     "th": "https://i.ytimg.com/vi/jASS9R8tUvc/hqdefault.jpg",
+     "t": "COACH | Charmed | Chicago Astrology Event (2024)",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/jASS9R8tUvc",
+      "th": "https://i.ytimg.com/vi/jASS9R8tUvc/hqdefault.jpg",
+      "t": "COACH | Charmed | Chicago Astrology Event (2024)",
+      "c": "Coach (Tapestry)",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/4mQVeZ4t3Sk",
+      "th": "https://i.ytimg.com/vi/4mQVeZ4t3Sk/hqdefault.jpg",
+      "t": "Almond Board | Cereal Crispy Almond Chips Recipe",
+      "c": "Almond Board of California",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Hz2GLH_JmdM",
+      "th": "https://i.ytimg.com/vi/Hz2GLH_JmdM/hqdefault.jpg",
+      "t": "OFTV | Educational Creator",
+      "c": "OFTV",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/xMTo3q0Kp_w",
+      "th": "https://i.ytimg.com/vi/xMTo3q0Kp_w/hqdefault.jpg",
+      "t": "City Cruises Chicago | Spirit Of Navy Pier",
+      "c": "City Cruises",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/z7Mv8HNSsz4",
+      "th": "https://i.ytimg.com/vi/z7Mv8HNSsz4/hqdefault.jpg",
+      "t": "Haibayo - Argyle Street Creative Fundraiser",
+      "c": "Haibayo",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Studio Sage",
+    "u": "https://studiosage.com",
+    "d": "studiosage.com",
+    "r": 17,
+    "s": "53.4",
+    "e": false,
+    "city": "Near North Side",
+    "kind": "Live action",
+    "tag": "Ads, launch trailers and brand videos",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1019530092",
+     "th": "https://i.vimeocdn.com/video/1937927991-945a4f69214c4f0317aa2012e27f94df4fef7128139a360a1ee0d0f0a84712d0-d_640",
+     "t": "MOOD Erewhon Celebration Video",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1019530092",
+      "th": "https://i.vimeocdn.com/video/1937927991-945a4f69214c4f0317aa2012e27f94df4fef7128139a360a1ee0d0f0a84712d0-d_640",
+      "t": "MOOD Erewhon Celebration Video",
+      "c": "Erewhon",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1228975953",
+      "th": "https://i.vimeocdn.com/video/2203518870-059fe7f3facf1c23554a8a4cc073d43d11124e564ef5604d1b350c97de1c576d-d_640",
+      "t": "Airdoctor - Trailer",
+      "c": "AirDoctor",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1105285389",
+      "th": "https://i.vimeocdn.com/video/2041775469-d3c226194be55182c65ae4764b48da7d4ae755b59efea4a2863e469a0a500b58-d_640",
+      "t": "Pathfinder Video Fund IX",
+      "c": "Pathfinder Ventures",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1071833944",
+      "th": "https://i.vimeocdn.com/video/2000633363-2c6962a251fe0568e97bc77f038cb59b8bdffd4d54dede4b69dbca6d5b69eb87-d_640",
+      "t": "MOOD Swap the grind",
+      "c": "MOOD",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1067484655",
+      "th": "https://i.vimeocdn.com/video/1995407102-5719d1e21c5e90961f7b52b18f78291be07c5323f76c06ff17ab2416ea87e455-d_640",
+      "t": "Website Version The Tantric Mastermind 2025",
+      "c": "The Tantric Mastermind / Layla Martin",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Vantage Point Visuals",
+    "u": "https://www.vantagepointvisuals.com",
+    "d": "vantagepointvisuals.com",
+    "r": 18,
+    "s": "52.9",
+    "e": true,
+    "city": "McKinley Park",
+    "kind": "Live action",
+    "tag": "Cinematic content for agencies, brands and nonprofits",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1225035720",
+     "th": "https://i.vimeocdn.com/video/2207349308-6a13ba05fc71e812b091e4c136a89d6b479cf24fa4a1ef97a3ec96fa1bdcafee-d_640",
+     "t": "The Point - Reel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/997392390",
+      "th": "https://i.vimeocdn.com/video/1916101608-c5dc1865dfcc5c3f4146a92c12ef7f245fe64091ca52021726c41f7dbf48ca39-d_640",
+      "t": "EMCOR Services Team Mechanical & Saint Patrick High School",
+      "c": "EMCOR",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1211569162",
+      "th": "https://i.vimeocdn.com/video/2181796834-085b80ec9c4756416e95a3d5ab2a5d461a3e22f47ba5a3c819089ae33f9cfbdf-d_640",
+      "t": "FootJoy - TempoSeries",
+      "c": "FootJoy (Acushnet)",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1213305901",
+      "th": "https://i.vimeocdn.com/video/2184054119-21b0c47d97c99bcaaf947d48b438e5980caf751e6399fe8e88db8b1ca1499592-d_640",
+      "t": "The PGA Tour - Presidents Cup - First Tee - 90 sec",
+      "c": "PGA Tour",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1241276064",
+      "th": "https://i.vimeocdn.com/video/2219246635-f749342881a61aaaa1cfc78f8511f9b60a8c99aeb714a3331c5922f540f1dd24-d_640",
+      "t": "Barefoot Dreams - Caleb Wilson",
+      "c": "Barefoot Dreams",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1056802203",
+      "th": "https://i.vimeocdn.com/video/2131073320-da8c064be521b8119c7d5b13b6144dd1ef3244783850f23c52d1ba45085029eb-d_640",
+      "t": "Saint Patrick High School - 2025 Green & Gold",
+      "c": "Saint Patrick High School",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Demo Duck",
+    "u": "https://demoduck.com",
+    "d": "demoduck.com",
+    "r": 19,
+    "s": "49.8",
+    "e": false,
+    "city": "West Town",
+    "kind": "Live action + animation",
+    "tag": "Explainer video company: animation, live action and mixed media",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/YPiJya_6PEQ",
+     "th": "https://i.ytimg.com/vi/YPiJya_6PEQ/hqdefault.jpg",
+     "t": "Demo Duck - Video Production Company - Reel"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/NPS-1tIzAHs",
+      "th": "https://i.ytimg.com/vi/NPS-1tIzAHs/hqdefault.jpg",
+      "t": "Animated Product Video for Rippling",
+      "c": "Rippling",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/ezRk3DqJaTg",
+      "th": "https://i.ytimg.com/vi/ezRk3DqJaTg/hqdefault.jpg",
+      "t": "Live Action Commercial For Rippling",
+      "c": "ConnectWise (ScreenConnect)",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://player.vimeo.com/video/932511336",
+      "th": "https://i.vimeocdn.com/video/1830497272-2294f150f9d9bbff3ebf4cfdbc7cf173b04a880dd4fdacdcdfa6b0381cbd9a70-d_640",
+      "t": "Beumer BG Pouch System Animation",
+      "c": "Beumer Group",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/YX1N36V1XLg",
+      "th": "https://i.ytimg.com/vi/YX1N36V1XLg/hqdefault.jpg",
+      "t": "Animated Video For BetterCloud",
+      "c": "BetterCloud",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Fyj6btT5Lhs",
+      "th": "https://i.ytimg.com/vi/Fyj6btT5Lhs/hqdefault.jpg",
+      "t": "Mixed Media Commercial for the Atlantic 10 Conference",
+      "c": "Atlantic 10 Conference",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Big Foot Media",
+    "u": "https://www.bigfootcreates.com",
+    "d": "bigfootcreates.com",
+    "r": 20,
+    "s": "49.0",
+    "e": true,
+    "city": "North Center",
+    "kind": "Live action",
+    "tag": "Creative strategy and content agency: video, design and photography",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1156224784",
+     "th": "https://i.vimeocdn.com/video/2109289701-23190311e9c537e337d22275a3bdbe6e40042cd6326d73056ce3ffc6ca0b89ba-d_640",
+     "t": "Big Foot Media | 2026 Showreel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1204017550",
+      "th": "https://i.vimeocdn.com/video/2172256169-c46179496ba2c8696f4705e1558b3b226ef21efa7f4f254d33e94d818efe05f3-d_640",
+      "t": "Lyric Opera Chicago | 26-27 Season Announcement",
+      "c": "Lyric Opera of Chicago",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1185912505",
+      "th": "https://i.vimeocdn.com/video/2180257439-6f76376172a2af6ee0b23fb609ff23cf3a4d0d3a1c20ae304e025432208aa629-d_640",
+      "t": "Joffrey Ballet | 26-27 Season Announcement Trailer",
+      "c": "Joffrey Ballet",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1032008446",
+      "th": "https://i.vimeocdn.com/video/1992814015-80b0d2ab11751bab067e016a7ffc325fecfcf952482f3a95645eca28cf1c3d82-d_640",
+      "t": "HON | Confer Designer Profile",
+      "c": "HNI (Allsteel, HON)",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1219927012",
+      "th": "https://i.vimeocdn.com/video/2192245075-f6ec4e718833400b188113a18fa3eeb8f051e104e5ee06ce5a49d7b69c0c4834-d_640",
+      "t": "Chicago Park District | Chicago Onscreen 2026 Trailer",
+      "c": "Chicago Park District",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1092490918",
+      "th": "https://i.vimeocdn.com/video/2025580796-eabe15877bf2c0be06e076773c017455c2f2b353621d8c22954e4a6854a31974-d_640",
+      "t": "ISTC | Mentor Matching Engine",
+      "c": "ISTC",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   }
+  ]
+ },
+ "washington-dc": {
+  "name": "Washington, DC",
+  "n": 12,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "RaffertyWeiss Media",
+    "u": "https://raffertyweiss.com",
+    "d": "raffertyweiss.com",
+    "r": 1,
+    "s": "81.4",
+    "e": false,
+    "city": "Bethesda, MD",
+    "kind": "Live action + animation",
+    "tag": "Video production, PSAs, explainers and live events, Bethesda MD / Washington DC",
+    "band": "Leader",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/agRhuw5HKVU",
+     "th": "https://i.ytimg.com/vi/agRhuw5HKVU/hqdefault.jpg",
+     "t": "RaffertyWeiss Media 30-Second Reel: Video Production, Bethesda MD / Washington DC"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/R3v58JKc-fw",
+      "th": "https://i.ytimg.com/vi/R3v58JKc-fw/hqdefault.jpg",
+      "t": "ODEP Career Track Challenge Animation",
+      "c": "US DOL ODEP",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/-2K3866TZQY",
+      "th": "https://i.ytimg.com/vi/-2K3866TZQY/hqdefault.jpg",
+      "t": "What Goes Into Launching a New Train Fleet? Amtrak Airo Launch",
+      "c": "Amtrak",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/UVfTqdif680",
+      "th": "https://i.ytimg.com/vi/UVfTqdif680/hqdefault.jpg",
+      "t": "How Does the Beer Industry Support American Farmers? | Beer Institute",
+      "c": "Beer Institute",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/HDkDR5pXtpU",
+      "th": "https://i.ytimg.com/vi/HDkDR5pXtpU/hqdefault.jpg",
+      "t": "How Bias Gets Into AI: An Animated Explainer for Nonprofits | Project Evident",
+      "c": "Project Evident",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/DZeU6zNmgaA",
+      "th": "https://i.ytimg.com/vi/DZeU6zNmgaA/hqdefault.jpg",
+      "t": "Why Should You Know Your LDL Cholesterol? | Black Heart Association",
+      "c": "Black Heart Association",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "522 Productions",
+    "u": "https://www.522productions.com",
+    "d": "522productions.com",
+    "r": 2,
+    "s": "77.4",
+    "e": true,
+    "city": "Old Town Alexandria, VA",
+    "kind": "Live action",
+    "tag": "Video production for associations, federal agencies and nonprofits",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1058782649",
+     "th": "https://i.vimeocdn.com/video/1985004162-b9f70ad22b212b7cf0c09a6e1efc2946dbca2293c3d0ac311ca9ab9af4fdc578-d_640",
+     "t": "Booz Allen Hamilton - ARS Framework Ideation Video",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1058782649",
+      "th": "https://i.vimeocdn.com/video/1985004162-b9f70ad22b212b7cf0c09a6e1efc2946dbca2293c3d0ac311ca9ab9af4fdc578-d_640",
+      "t": "Booz Allen Hamilton - ARS Framework Ideation Video",
+      "c": "Booz Allen Hamilton",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1208930477",
+      "th": "https://i.vimeocdn.com/video/2178369590-a9d4785bc1b4ea57f5ecfad47893b188b6aadabab482dd30fda14a0bff06a7a9-d_640",
+      "t": "FBI World That Ought to Be 30Sec",
+      "c": "FBI",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1214395157",
+      "th": "https://i.vimeocdn.com/video/2185320036-e05143dbb73c7e3850df7a6d934d5f8efe3c7c585443236c0ddecd8f26e32155-d_640",
+      "t": "Sentara - Community First Commercial",
+      "c": "Sentara",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1214135673",
+      "th": "https://i.vimeocdn.com/video/2184980499-7f9076d3d170072316fad5b04c432ee749da4c1cdd2a5a86c2e521dddfbfdbf5-d_640",
+      "t": "University of Maryland Police Department Recruitment Video",
+      "c": "University of Maryland",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1174127138",
+      "th": "https://i.vimeocdn.com/video/2134632144-23a059e96a683bfe0cb4a9e8c4e2cb0f8d8037f35284f7420e6348b065e5f426-d_640",
+      "t": "ACOG - E-learning Module 1",
+      "c": "ACOG",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Metamer Studios",
+    "u": "https://metamer.io",
+    "d": "metamer.io",
+    "r": 3,
+    "s": "75.0",
+    "e": true,
+    "city": "Dupont Circle",
+    "kind": "Live action + animation",
+    "tag": "Mission-driven video and animation for nonprofits, unions and policy groups",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/7XM387p4Vfo",
+     "th": "https://i.ytimg.com/vi/7XM387p4Vfo/hqdefault.jpg",
+     "t": "Union Plus // 2024 Union Power America Celebration",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/lHprbt3nrLw",
+      "th": "https://i.ytimg.com/vi/lHprbt3nrLw/hqdefault.jpg",
+      "t": "FDNY // Rescue Ride Along",
+      "c": "FDNY",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/13L6fuguPLU",
+      "th": "https://i.ytimg.com/vi/13L6fuguPLU/hqdefault.jpg",
+      "t": "Aspen Institute // Aspen Security Form Highlights",
+      "c": "Aspen Institute",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/lX61hku8_Sw",
+      "th": "https://i.ytimg.com/vi/lX61hku8_Sw/hqdefault.jpg",
+      "t": "Mary's Center // Maria Honoree Video",
+      "c": "Mary's Center",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/53pcxhyatL0",
+      "th": "https://i.ytimg.com/vi/53pcxhyatL0/hqdefault.jpg",
+      "t": "Jubilee Housing // 50th Anniversary History",
+      "c": "Jubilee Housing",
+      "y": 2024,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Pixeldust Studios",
+    "u": "https://pixeldust.tv",
+    "d": "pixeldust.tv",
+    "r": 4,
+    "s": "74.2",
+    "e": true,
+    "city": "Bethesda, MD",
+    "kind": "Live action + animation",
+    "tag": "Animation and video production studio",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/804110438",
+     "th": "https://i.vimeocdn.com/video/1623166692-c79ef8c8c253de6ea7e185ceb723c56d6100847602f5cdfe85986fd318d215dd-d_640",
+     "t": "Pixeldust Video Production Reel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1081653027",
+      "th": "https://i.vimeocdn.com/video/2012488446-8bfc8a5da8020ed4917c03f4420a082093f617d79da99326d8ec18dd28bf3e34-d_640",
+      "t": "Discovery Channel - Apocalypse How Remaster",
+      "c": "Discovery Channel",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/930288615",
+      "th": "https://i.vimeocdn.com/video/1826930804-ebe0f2e72b2c3fc3590721ab1d6d557d2235943551a978965589c9982145c62e-d_640",
+      "t": "Booz Allen GDS AMP - Cameron Mayer",
+      "c": "Booz Allen Hamilton",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/933389882",
+      "th": "https://i.vimeocdn.com/video/1831821010-c4462884061fb1ea788c9a6ac373d5f062c3f1a3efba1ac9533e89dca885dd1a-d_640",
+      "t": "ANTA - KAI 1 Commercial",
+      "c": "ANTA",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/903114133",
+      "th": "https://i.vimeocdn.com/video/1783037287-ccb8808f1a97819a463e4773ae8dc4ab88907e0d57563503f255a7666fcadfcc-d_640",
+      "t": "Kraft Heinz: Supply Chain Management",
+      "c": "Kraft Heinz",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1064458342",
+      "th": "https://i.vimeocdn.com/video/1991776441-ef4165d84375c46025a4117ac1a4a536ed620a759a39df5771f9a21b869cd369-d_640",
+      "t": "JAG Army Corps - Live Action Recruitment Video",
+      "c": "JAG Army Corps",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "CineSalon",
+    "u": "https://www.cine.salon",
+    "d": "cine.salon",
+    "r": 5,
+    "s": "71.9",
+    "e": true,
+    "city": "Cleveland Park",
+    "kind": "Live action",
+    "tag": "Branded content, commercials and corporate video, Washington DC and Los Angeles",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/FipnTmsHqiQ",
+     "th": "https://i.ytimg.com/vi/FipnTmsHqiQ/hqdefault.jpg",
+     "t": "Washington DC Video Production Company | CineSalon"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1058707613",
+      "th": "https://i.vimeocdn.com/video/1984917087-b90a07e2b7c644c5c7b43560a1113ed509a981ff80c86c0d4cb1efa43b08227f-d_640?region=us",
+      "t": "KLEENEX",
+      "c": "Kimberly-Clark",
+      "y": "2025",
+      "pl": "vimeo",
+      "u": "https://vimeo.com/1058707613"
+     },
+     {
+      "em": "https://player.vimeo.com/video/915746308",
+      "th": "https://i.vimeocdn.com/video/1802978203-3ab0251b8a74bc69fadf5e3ee5dfefd42427dcb9125a7d67be36e3aca1f0f0b9-d_640?region=us",
+      "t": "Toyota Foodies with Tim (@bayarea.foodies)",
+      "c": "Toyota",
+      "y": "2024",
+      "pl": "vimeo",
+      "u": "https://vimeo.com/915746308"
+     },
+     {
+      "em": "https://player.vimeo.com/video/991772377",
+      "th": "https://i.vimeocdn.com/video/1907641217-80f3dca6c867a0f48e27fd6165323116d6f7acbd5280d394871a10397f913b0d-d_640?region=us",
+      "t": "USCG - SLATTERY",
+      "c": "US Coast Guard",
+      "y": "2024",
+      "pl": "vimeo",
+      "u": "https://vimeo.com/991772377"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1170343014",
+      "th": "https://i.vimeocdn.com/video/2129428818-c44f8e66201dd7440f5b16872b3331a1f8154a921a6dfc43edd0126fd73845cc-d_640?region=us",
+      "t": "Loan Guaranty Service PSA - Amy & Brian (VA)",
+      "c": "US Dept of Veterans Affairs",
+      "y": "2026",
+      "pl": "vimeo",
+      "u": "https://vimeo.com/1170343014"
+     },
+     {
+      "em": "https://player.vimeo.com/video/906196556",
+      "th": "https://i.vimeocdn.com/video/1787847619-560304517c1cae49c47c78697cd3ef12166bfe7b50575e066af48c998e6f7d56-d_640?region=us",
+      "t": "U.S. EPA Recruitment Video",
+      "c": "US EPA",
+      "y": "2024",
+      "pl": "vimeo",
+      "u": "https://vimeo.com/906196556"
+     }
+    ]
+   },
+   {
+    "n": "DMV productions",
+    "u": "https://dmvproductions.com",
+    "d": "dmvproductions.com",
+    "r": 6,
+    "s": "65.1",
+    "e": true,
+    "city": "Mount Pleasant",
+    "kind": "Live action",
+    "tag": "Video production services in Washington, DC",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1030095671",
+     "th": "https://i.vimeocdn.com/video/1950559606-1e6e8daa5ab02c36981ea9e39760af3548a73be0b5cf39496325780ca46d3928-d_640",
+     "t": "DMVpro Director's Reel"
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1176288931",
+      "th": "https://i.vimeocdn.com/video/2137334510-14f53dcbb1e7902c29bef610a773e3529d3a8ee7b9202803c948c2308e0a845c-d_640",
+      "t": "Vervineus International Women's Day",
+      "c": "National Endowment for Financial Education",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1011501139",
+      "th": "https://i.vimeocdn.com/video/1929079945-a1424874dc10548920c7ca68eb53c8a77a2e8781892292b21cea39bbf8d81e76-d_640",
+      "t": "American Councils YES Event Recap",
+      "c": "American University",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/926667112",
+      "th": "https://i.vimeocdn.com/video/1821043301-a1bd9f385414af164be7eaf975fdaa374c946b8c9ec547cd24232bfcbfa8d802-d_640",
+      "t": "Lori Keleher USAID .mp4",
+      "c": "USAID",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/926668710",
+      "th": "https://i.vimeocdn.com/video/1821045987-a2bfdb45ed33336f87911f30b29b065ccbf1f40b78a47bf2a0ddc76e6010e7c8-d_640?region=us",
+      "t": "AU TPP TeachingFellows 1020.mp4",
+      "c": "American University",
+      "y": "2024",
+      "pl": "vimeo",
+      "u": "https://vimeo.com/926668710"
+     },
+     {
+      "em": "https://player.vimeo.com/video/926668807",
+      "th": "https://i.vimeocdn.com/video/1821046027-69f5da0ad4741a5c740d90e17db215d3c777d1b92ed987f1f547e25ff8c1c1db-d_640?region=us",
+      "t": "Alliance for a Healthier Generation Conference Sizzle",
+      "c": "Alliance for a Healthier Generation",
+      "y": "2024",
+      "pl": "vimeo",
+      "u": "https://vimeo.com/926668807"
+     }
+    ]
+   },
+   {
+    "n": "Nonagon Productions",
+    "u": "https://nonagonproductions.com",
+    "d": "nonagonproductions.com",
+    "r": 7,
+    "s": "54.4",
+    "e": true,
+    "city": "Falls Church, VA",
+    "kind": "Live action",
+    "tag": "Brand story, recruitment and commercial video",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/wofogtOBowA",
+     "th": "https://i.ytimg.com/vi/wofogtOBowA/hqdefault.jpg",
+     "t": "2024 Show Reel"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/7_DO5JXt6B8",
+      "th": "https://i.ytimg.com/vi/7_DO5JXt6B8/hqdefault.jpg",
+      "t": "Grocery Outlet IFH Campaign | Promotional Video",
+      "c": "Grocery Outlet",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/owI3LjLHddQ",
+      "th": "https://i.ytimg.com/vi/owI3LjLHddQ/hqdefault.jpg",
+      "t": "Xometry | Recruitment Video",
+      "c": "Xometry",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/laSdwuGCdEY",
+      "th": "https://i.ytimg.com/vi/laSdwuGCdEY/hqdefault.jpg",
+      "t": "JLAB GO Air Sport Commercial",
+      "c": "JLab",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/2ARHUeDUXYM",
+      "th": "https://i.ytimg.com/vi/2ARHUeDUXYM/hqdefault.jpg",
+      "t": "Virginia Heart | Patient Education Video",
+      "c": "Virginia Heart",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/v4oZ1n6mpi0",
+      "th": "https://i.ytimg.com/vi/v4oZ1n6mpi0/hqdefault.jpg",
+      "t": "Options for Senior America | Franchise Video",
+      "c": "Options for Senior America",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "LGND",
+    "u": "https://lgnd.com",
+    "d": "lgnd.com",
+    "r": 8,
+    "s": "53.5",
+    "e": true,
+    "city": "Dupont Circle",
+    "kind": "Live action + animation",
+    "tag": "Creative for complex missions: defense, aerospace and infrastructure brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/2oZyp_amQ68",
+     "th": "https://i.ytimg.com/vi/2oZyp_amQ68/hqdefault.jpg",
+     "t": "LGND ANTHEM // Shape The Future [2026] A Signal"
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/oBXhpPgtfCQ",
+      "th": "https://i.ytimg.com/vi/oBXhpPgtfCQ/hqdefault.jpg",
+      "t": "Bechtel x LGND",
+      "c": "Bechtel",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/6-S6e3d-eZc",
+      "th": "https://i.ytimg.com/vi/6-S6e3d-eZc/hqdefault.jpg",
+      "t": "Janes x LGND",
+      "c": "Janes",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/JJ8FGYfaFm0",
+      "th": "https://i.ytimg.com/vi/JJ8FGYfaFm0/hqdefault.jpg",
+      "t": "Iridium // Our DNA",
+      "c": "Iridium",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/SvILgpZh1_E",
+      "th": "https://i.ytimg.com/vi/SvILgpZh1_E/hqdefault.jpg",
+      "t": "Aireon // Around The World",
+      "c": "Aireon",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/wTd6OIWFWGc",
+      "th": "https://i.ytimg.com/vi/wTd6OIWFWGc/hqdefault.jpg",
+      "t": "American Society of Civil Engineers // Mississippi",
+      "c": "ASCE",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Barrie Creative",
+    "u": "https://barriecreative.com",
+    "d": "barriecreative.com",
+    "r": 9,
+    "s": "47.9",
+    "e": true,
+    "city": "Union Market",
+    "kind": "Live action",
+    "tag": "Commercials, promos and brand films",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1171821267",
+     "th": "https://i.vimeocdn.com/video/2131448409-c25c14642b1fcdae4eee9d68a3aed0bcf6efb65f70c09f3688eb5a324d23b9e9-d_640",
+     "t": "Where Learning Grows ｜ Kiddie Academy",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1171821267",
+      "th": "https://i.vimeocdn.com/video/2131448409-c25c14642b1fcdae4eee9d68a3aed0bcf6efb65f70c09f3688eb5a324d23b9e9-d_640",
+      "t": "Where Learning Grows ｜ Kiddie Academy",
+      "c": "Kiddie Academy",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1069387483",
+      "th": "https://i.vimeocdn.com/video/1997703210-ae16dd29bf80878473c6cd8376e3159f2f900ac46215b9b7153d068277e72c82-d_640",
+      "t": "APCIA THERE GOES MY SON Music Video",
+      "c": "APCIA",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/989776793",
+      "th": "https://i.vimeocdn.com/video/1905507426-343dc6c537612c722ea0f43c3d7c26f6c618b637bc4b70f7fbed9f8a34616ab4-d_640",
+      "t": "CareFirst Brand Anthem",
+      "c": "CareFirst",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/899901237",
+      "th": "https://i.vimeocdn.com/video/1873139154-fa7f3c76673ba2f1df2ffcbae66d4f9bbd4291f41807956fb3b219cbf048f778-d_640",
+      "t": "JHU-Bloomberg Center Welcome",
+      "c": "JHU Bloomberg Center",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1030931488",
+      "th": "https://i.vimeocdn.com/video/1962676355-96f9cd231d65528d11107562117ba90b626339bc77f21e8266230356600f11fc-d_640",
+      "t": "Amwell Delivery ABC captions",
+      "c": "Amwell",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Roman Mediaworks",
+    "u": "https://romanmediaworks.com",
+    "d": "romanmediaworks.com",
+    "r": 10,
+    "s": "44.8",
+    "e": false,
+    "city": "Palisades",
+    "kind": "Live action",
+    "tag": "Video production for Navy, DLA and federal training programs",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/970784786",
+     "th": "https://i.vimeocdn.com/video/1884421849-474e38bc26cfb51d438bbee54c934afbdca86bb495551c7915958f505c53e8a1-d_640",
+     "t": "Navy League STEM Expo",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/970784786",
+      "th": "https://i.vimeocdn.com/video/1884421849-474e38bc26cfb51d438bbee54c934afbdca86bb495551c7915958f505c53e8a1-d_640",
+      "t": "Navy League STEM Expo",
+      "c": "US Navy / NAVSUP",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1058543770",
+      "th": "https://i.vimeocdn.com/video/2055496013-79b0541970490289402b9dbde572d6fcb97bb226d9fa2cf3c66ca005f6224b49-d_640",
+      "t": "Navy Alcohol and Drug Abuse Prevention - Specimen Collection",
+      "c": "Navy League",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1096750494",
+      "th": "https://i.vimeocdn.com/video/2030889033-a5c9b95f90de1486b0eea84caad3671ab85b391052dc1a4ea9d27d55fc20e213-d_640",
+      "t": "Innovating Safe Lithium Battery Disposal",
+      "c": "Defense Logistics Agency",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1077771158",
+      "th": "https://i.vimeocdn.com/video/2007864151-af9147f6f7f9b2bf7fb74dda234ade26408c7c9c21b1d8ec7f97c9b1cfb45dbb-d_640",
+      "t": "NAVSUP FLC Sigonella",
+      "c": "NAVSUP",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1096743023",
+      "th": "https://i.vimeocdn.com/video/2030879664-a3273aa60c28081e82d4712a68c672102b32b8400855964bb31a080b55610b1c-d_640",
+      "t": "DLA...Make An Impact, DLA Police",
+      "c": "Defense Logistics Agency",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Toy Box Studios",
+    "u": "https://www.toyboxstudios.com",
+    "d": "toyboxstudios.com",
+    "r": 11,
+    "s": "40.1",
+    "e": true,
+    "city": "Downtown",
+    "kind": "Live action",
+    "tag": "Documentary-style video for nonprofits, venues and events",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/933240379",
+     "th": "https://i.vimeocdn.com/video/1831611664-f742c69b8dc3033154c9b097a9bc933fe47a8ad6f18d6992ca5fd13f409ea7b7-d_640",
+     "t": "Debbies Dream Foundation: Capitol Hill Week",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/933240379",
+      "th": "https://i.vimeocdn.com/video/1831611664-f742c69b8dc3033154c9b097a9bc933fe47a8ad6f18d6992ca5fd13f409ea7b7-d_640",
+      "t": "Debbies Dream Foundation: Capitol Hill Week",
+      "c": "Debbie's Dream Foundation",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1101077170",
+      "th": "https://i.vimeocdn.com/video/2036466563-fab4a5d8f85b77742d169ccf17ed990f05f8abfd89ec19c8fdc50b8981de52ee-d_640",
+      "t": "Children and Screens: Day 1 highlights",
+      "c": "Children and Screens",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/a1201jEYkzU",
+      "th": "https://i.ytimg.com/vi/a1201jEYkzU/hqdefault.jpg",
+      "t": "TEASER What Virginia Tastes Like: a story of heritage grains",
+      "c": "Virginia 4-H",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1181609072",
+      "th": "https://i.vimeocdn.com/video/2144015009-f0ed824b181409e1e20bfc755abc491d574c7874d869e49e492844e788a6655d-d_640",
+      "t": "Stover Hall",
+      "c": "Stover Hall",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1079601690",
+      "th": "https://i.vimeocdn.com/video/2010044685-a901fdead3711017a1e6b005b25329d34d32e85bfce0f684cdcb67cd0fd1a38f-d_640",
+      "t": "RADical Hope 2025",
+      "c": "RADical Hope",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Rescue Media",
+    "u": "https://therescuemedia.com",
+    "d": "therescuemedia.com",
+    "r": 12,
+    "s": "36.8",
+    "e": true,
+    "city": "Alexandria, VA",
+    "kind": "Live action",
+    "tag": "Video production company in Alexandria, VA",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1198784172",
+     "th": "https://i.vimeocdn.com/video/2166384132-eb0ef92358b29f2b72a49e752de48bb2e088f7b00f9c698f69d00d312cfa8458-d_640",
+     "t": "2026 National ProStart Invitational",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1198784172",
+      "th": "https://i.vimeocdn.com/video/2166384132-eb0ef92358b29f2b72a49e752de48bb2e088f7b00f9c698f69d00d312cfa8458-d_640",
+      "t": "2026 National ProStart Invitational",
+      "c": "National Restaurant Association",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1225749720",
+      "th": "https://i.vimeocdn.com/video/2210953343-ce2f2f847bf76cd8c3793cd16def83cd1c09a29c444e606164a93314aa57fdba-d_640",
+      "t": "A Fractured Fairytale - The Inn at Little Washington",
+      "c": "The Inn at Little Washington",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1164797377",
+      "th": "https://i.vimeocdn.com/video/2121612314-ba30197ffca6bbcd24f14804c79e43ceb4b2f7dca3bf3f4bfddeef9b5c63d01c-d_640",
+      "t": "Adaptive Resistance Exercise (ARX) - Body Imperium",
+      "c": "Body Imperium",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1053820731",
+      "th": "https://i.vimeocdn.com/video/1979061733-56cc7f5821fbbc6aae4535efab47db572576e137aa5a7c3554ae70de873784b4-d_640",
+      "t": "Reservoir Distillery",
+      "c": "Reservoir Distillery",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/929694143",
+      "th": "https://i.vimeocdn.com/video/1825863145-2c9bbcc3bfe94d1af7852c26dc86887131fd154f47dddb0a0e4cd239df388533-d_640",
+      "t": "ManyHands 20th Anniversary",
+      "c": "ManyHands",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   }
+  ]
+ },
+ "san-francisco": {
+  "name": "San Francisco",
+  "n": 16,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "New Revolution Media",
+    "u": "https://www.newrevmedia.com",
+    "d": "newrevmedia.com",
+    "r": 1,
+    "s": "88.9",
+    "e": true,
+    "city": "Potrero Hill",
+    "kind": "Live action + animation",
+    "tag": "Event films, docu-series and social ads for big tech brands",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1145431141",
+     "th": "https://i.vimeocdn.com/video/2094394358-9950dde499902fc6ba935ce3aec88cc4e45e84211c81710f52a8e62232f46060-d_640",
+     "t": "2026 Sizzle Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1254336028",
+      "th": "https://i.vimeocdn.com/video/2236117797-4a7ff64b11d14d865c78b6f1c04c0b94bc93f4fdca01e622a09ccbd95351a21f-d_640",
+      "t": "Adobe Skill Exchange NYC 2026",
+      "c": "Adobe",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1201896515",
+      "th": "https://i.vimeocdn.com/video/2169350681-6efbd562fad66ac146d183b9b65fa1438ffda594314dd29ad028db21f3b40106-d_640",
+      "t": "Meta 2026 Performance Marketing Summit",
+      "c": "Meta",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1118813268",
+      "th": "https://i.vimeocdn.com/video/2059111524-b44c53be1a1226a6944991780171556bc2d20cf31344f6149dd2d27c1deb6eab-d_640",
+      "t": "Discord GamesCom 2025 - Köln, Germany",
+      "c": "Discord",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1043773807",
+      "th": "https://i.vimeocdn.com/video/1967042044-cbb163e0ae48b119cb59a7de8155b5199a9705311c15ceefe4bf6de57b18cd7a-d_640",
+      "t": "Samsung QLED Super Big Fan Challenge",
+      "c": "Samsung",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1147104683",
+      "th": "https://i.vimeocdn.com/video/2096764606-69322b4158a3fd97811d83deeaadc5e4c0324a5f78d5d31775221161825ec1da-d_640",
+      "t": "Robinhood Fire Dance Keynote Intro",
+      "c": "Robinhood",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Kasey Bruce Media",
+    "u": "https://kaseybrucemedia.com",
+    "d": "kaseybrucemedia.com",
+    "r": 2,
+    "s": "83.1",
+    "e": true,
+    "city": "Lower Pacific Heights",
+    "kind": "Live action",
+    "tag": "Brand stories and event recaps for nonprofits, schools and growing companies",
+    "band": "Leader",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/u-Qd6zWasTU",
+     "th": "https://i.ytimg.com/vi/u-Qd6zWasTU/hqdefault.jpg",
+     "t": "La Casa de las Madres Brand Story Video",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/9clixsCGq5E",
+      "th": "https://i.ytimg.com/vi/9clixsCGq5E/hqdefault.jpg",
+      "t": "Booz Allen Event Recap: RSAC Conference",
+      "c": "Booz Allen Hamilton",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/8gcR-vVw6TE",
+      "th": "https://i.ytimg.com/vi/8gcR-vVw6TE/hqdefault.jpg",
+      "t": "Annual DoorDash Founder's Race - 2025",
+      "c": "DoorDash",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/PsXAFjwxl14",
+      "th": "https://i.ytimg.com/vi/PsXAFjwxl14/hqdefault.jpg",
+      "t": "The Central Kitchen Brand Story Video",
+      "c": "The Central Kitchen",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/qrHMZ94jStE",
+      "th": "https://i.ytimg.com/vi/qrHMZ94jStE/hqdefault.jpg",
+      "t": "YMCA Sizzle Reel, San Francisco Bay Area",
+      "c": "YMCA",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/kWPcQxgID9U",
+      "th": "https://i.ytimg.com/vi/kWPcQxgID9U/hqdefault.jpg",
+      "t": "Ebbies 2026 Recap: SF Chamber of Commerce at the California Academy of Sciences",
+      "c": "San Francisco Chamber of Commerce",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Gorilla Creative",
+    "u": "https://www.gorillacreative.com",
+    "d": "gorillacreative.com",
+    "r": 3,
+    "s": "78.5",
+    "e": true,
+    "city": "SoMa",
+    "kind": "Live action + animation",
+    "tag": "Customer stories, explainers and keynote openers for software companies",
+    "band": "Leader",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/p9-1nashcEI",
+     "th": "https://i.ytimg.com/vi/p9-1nashcEI/hqdefault.jpg",
+     "t": "Lindy Flowers saves time and finds peace of mind with QuickBooks live experts",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/p9-1nashcEI",
+      "th": "https://i.ytimg.com/vi/p9-1nashcEI/hqdefault.jpg",
+      "t": "Lindy Flowers saves time and finds peace of mind with QuickBooks live experts",
+      "c": "Intuit QuickBooks",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/DthSoAnZQzk",
+      "th": "https://i.ytimg.com/vi/DthSoAnZQzk/hqdefault.jpg",
+      "t": "The Dayforce Suite: Your all-in-one HCM software solution",
+      "c": "Dayforce",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/urqt9GXRYiw",
+      "th": "https://i.ytimg.com/vi/urqt9GXRYiw/hqdefault.jpg",
+      "t": "Revolutionize Your Travel Marketing with Sojern",
+      "c": "Sojern",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/BI0vZAd7p50",
+      "th": "https://i.ytimg.com/vi/BI0vZAd7p50/hqdefault.jpg",
+      "t": "Wildly Native Flower Farm flourishes with help from QuickBooks live experts",
+      "c": "Intuit QuickBooks",
+      "y": 2024,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "LV Productions",
+    "u": "https://www.lv-prod.com",
+    "d": "lv-prod.com",
+    "r": 4,
+    "s": "74.1",
+    "e": true,
+    "city": "Jackson Square",
+    "kind": "Live action + animation",
+    "tag": "Launch films, case studies and 3D animation for AI startups",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/899625042",
+     "th": "https://i.vimeocdn.com/video/2104789773-d49100df72952b9075ae3677c077dec89df3c910377ff8b59bee40a57e56b11c-d_640",
+     "t": "Thoughtful AI - 3D Explainer Video",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/899625042",
+      "th": "https://i.vimeocdn.com/video/2104789773-d49100df72952b9075ae3677c077dec89df3c910377ff8b59bee40a57e56b11c-d_640",
+      "t": "Thoughtful AI - 3D Explainer Video",
+      "c": "Thoughtful AI",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Avocados and Coconuts",
+    "u": "https://www.avocadosandcoconuts.com",
+    "d": "avocadosandcoconuts.com",
+    "r": 5,
+    "s": "71.0",
+    "e": true,
+    "city": "SoMa",
+    "kind": "Live action",
+    "tag": "TV and online campaigns with a documentary eye for people",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/904293292",
+     "th": "https://i.vimeocdn.com/video/1784817006-a215a24270d9eaef27b3634afea8eb0638f72ef8b02455c07b19bcbcbef6c6f4-d_640",
+     "t": "Reel 2024",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1015478188",
+      "th": "https://i.vimeocdn.com/video/1933559018-6aea8336d9220121de468ad14f64dd98da9817a1ad0d6097ef28c4f187460931-d_640",
+      "t": "Expedia: Olympics \"Secret Route\" :30",
+      "c": "Expedia",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1049776722",
+      "th": "https://i.vimeocdn.com/video/1974187699-83926ab7a2e760aaaf6045aea612809118f0bdadc263e598bb3d2e23f4410266-d_640",
+      "t": "Special Olympics (National) \"Do Something Special - Special Is\"",
+      "c": "Special Olympics",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1082683703",
+      "th": "https://i.vimeocdn.com/video/2013721633-33a1e7b9d7f188da349b00fbf904c58e73a0cbb923d02619f7de4d645dcc254c-d_640",
+      "t": "Golden State Valkyries \"Firsts\" :65",
+      "c": "Golden State Valkyries",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1083702075",
+      "th": "https://i.vimeocdn.com/video/2014960200-1d5c67d55fc7a833881147f43236489f32cdb2252f4a69b63cc2666632b13e5e-d_640",
+      "t": "AllTrails \"Feels\" :60 (2025)",
+      "c": "AllTrails",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1026324240",
+      "th": "https://i.vimeocdn.com/video/1946086440-f7c3b3a9ddfc74b3cce0772299c9b4d81602d77c74acf4e78e3baf6773bee2b8-d_640",
+      "t": "Ancestry Holiday 2024 \"December\" :30",
+      "c": "Ancestry",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Think Foundry",
+    "u": "https://www.thinkfoundry.com",
+    "d": "thinkfoundry.com",
+    "r": 6,
+    "s": "70.4",
+    "e": true,
+    "city": "Northern Waterfront",
+    "kind": "Live action",
+    "tag": "Robotics, automotive and product films by former in-house producers",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/9YwX0l_2-mU",
+     "th": "https://i.ytimg.com/vi/9YwX0l_2-mU/hqdefault.jpg",
+     "t": "Think Foundry Reel 2026",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/JzMR2smuo-s",
+      "th": "https://i.ytimg.com/vi/JzMR2smuo-s/hqdefault.jpg",
+      "t": "SANDISK x Pokemon USB-C Flash Drive",
+      "c": "Sandisk",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/t_Om4dfIjVs",
+      "th": "https://i.ytimg.com/vi/t_Om4dfIjVs/hqdefault.jpg",
+      "t": "Phenom 100EX Virtual Tour - Embraer Executive",
+      "c": "Embraer",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Eu5mYMavctM",
+      "th": "https://i.ytimg.com/vi/Eu5mYMavctM/hqdefault.jpg",
+      "t": "Introducing Figure 03",
+      "c": "Figure",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/A8ZdP4it51A",
+      "th": "https://i.ytimg.com/vi/A8ZdP4it51A/hqdefault.jpg",
+      "t": "Kamila - Lyra Member Story",
+      "c": "Lyra Health",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/jIgZKuVkcws",
+      "th": "https://i.ytimg.com/vi/jIgZKuVkcws/hqdefault.jpg",
+      "t": "Matic: \"The Best Robot Vacuum\" - The Verge",
+      "c": "Matic Robots",
+      "y": 2025,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Transparent House",
+    "u": "https://www.transparenthouse.com",
+    "d": "transparenthouse.com",
+    "r": 7,
+    "s": "68.6",
+    "e": true,
+    "city": "Jackson Square",
+    "kind": "Animation",
+    "tag": "CG product films and launch animation for consumer electronics brands",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1248839374",
+     "th": "https://i.vimeocdn.com/video/2229043709-849ee2cf6588ad9501ebedae6ced4e8740d0dba33b32baa89baf412ea0f2ef5f-d_640",
+     "t": "2026-2027 Agency Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1202416608",
+      "th": "https://i.vimeocdn.com/video/2170071528-86e6a43adcd05d1932dec46cbadc3f8f5032f972318d0249895e0d172473f9fb-d_640",
+      "t": "Logitech Spotlight 2",
+      "c": "Logitech",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/974524217",
+      "th": "https://i.vimeocdn.com/video/1888843069-7239e92217f940231592aebd583ec3bc520aae785e0efbbba9ef7b4c2f5ece06-d_640",
+      "t": "Legrand Infinity",
+      "c": "Legrand AV",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1219943456",
+      "th": "https://i.vimeocdn.com/video/2192268506-de65b81af358d0de300c7c42ff65dd876cda0ab59b751468ec3e1c97fbfb36a7-d_640",
+      "t": "JLab Jelle Reveal",
+      "c": "JLab",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/919836974",
+      "th": "https://i.vimeocdn.com/video/1809527110-11cde72428673ef6322db60542820f1aecba982e3551e55347452859fc39f079-d_640",
+      "t": "Netscope Zero Trust Engine",
+      "c": "Netskope",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1240010635",
+      "th": "https://i.vimeocdn.com/video/2217714130-750206e5681b0d9f2acf71995251f8ade1400419ab4f4d9abf008e2b0d362e22-d_640",
+      "t": "Kensington Mac Book Neo Family",
+      "c": "Kensington",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Rough House",
+    "u": "https://www.roughhouse.com",
+    "d": "roughhouse.com",
+    "r": 8,
+    "s": "67.9",
+    "e": true,
+    "city": "SoMa",
+    "kind": "Live action",
+    "tag": "Commercials and social content, from shoot through edit and finishing",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1216268960",
+     "th": "https://i.vimeocdn.com/video/2187657949-f6c28f0fb07c75c1a6285f5407691e5c158d24844294f0aef461d3ed7f4d2c97-d_640",
+     "t": "OpenAI - Trusted Contact",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1218438962",
+      "th": "https://i.vimeocdn.com/video/2190369458-78e16150f0caa6ffd729dec3fd7115b9f88d26b699890df934a8746e6d7c04ba-d_640",
+      "t": "Meta - Stuntman Boz",
+      "c": "Meta",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1216268960",
+      "th": "https://i.vimeocdn.com/video/2187657949-f6c28f0fb07c75c1a6285f5407691e5c158d24844294f0aef461d3ed7f4d2c97-d_640",
+      "t": "OpenAI - Trusted Contact",
+      "c": "OpenAI",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1152737043",
+      "th": "https://i.vimeocdn.com/video/2104427542-e6d58cb0ac1dc4994681281ead2540af8a0d0eec5d6fbcc0aac39c4b9ff24a0b-d_640",
+      "t": "Honda - Black Friday",
+      "c": "Honda",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1111195898",
+      "th": "https://i.vimeocdn.com/video/2049125226-ce0f2a1a1472f2e1b94a50f42f5da2263173999155ae8f8896436b773f973fec-d_640",
+      "t": "Pilot - Fuel Kit 30",
+      "c": "Pilot Travel Centers",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1192711226",
+      "th": "https://i.vimeocdn.com/video/2158035271-bc7d0bb4f83f8cc9c812771cd328f2c5734f37db9837286b5036479f4d39ba19-d_640",
+      "t": "Driscolls - Strawberries for Life",
+      "c": "Driscoll's",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Capitola Media",
+    "u": "https://www.capitolamedia.com",
+    "d": "capitolamedia.com",
+    "r": 9,
+    "s": "67.5",
+    "e": true,
+    "city": "Northern Waterfront",
+    "kind": "Live action + animation",
+    "tag": "Corporate films, commercials and live events for large enterprises",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/ORE-zIv3XCY",
+     "th": "https://i.ytimg.com/vi/ORE-zIv3XCY/hqdefault.jpg",
+     "t": "Capitola Media Video Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Czc_AbApNyk",
+      "th": "https://i.ytimg.com/vi/Czc_AbApNyk/hqdefault.jpg",
+      "t": "Deloitte NavigAite AI Legal Platform Commercial I",
+      "c": "Deloitte",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/WFTnxtHYPKw",
+      "th": "https://i.ytimg.com/vi/WFTnxtHYPKw/hqdefault.jpg",
+      "t": "Rancho Los Amigos Physician Recruitment (LA County, Supervisor Hahn)",
+      "c": "Los Angeles County Health Services",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/FnX2rYMPw5s",
+      "th": "https://i.ytimg.com/vi/FnX2rYMPw5s/hqdefault.jpg",
+      "t": "Hint Water Times Square Billboard Animation",
+      "c": "Hint Water",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/1o_y_b62KZ0",
+      "th": "https://i.ytimg.com/vi/1o_y_b62KZ0/hqdefault.jpg",
+      "t": "OpenRelay Launch Video",
+      "c": "OpenRelay",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "STMNT Studios",
+    "u": "https://www.stmntstudios.com",
+    "d": "stmntstudios.com",
+    "r": 10,
+    "s": "66.8",
+    "e": true,
+    "city": "Tenderloin",
+    "kind": "Live action + animation",
+    "tag": "Product launches and ads shot in its own seven-set studio",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/aprJELg0l44",
+     "th": "https://i.ytimg.com/vi/aprJELg0l44/hqdefault.jpg",
+     "t": "STMNT Studios 2026 Showreel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/mmAjN46WrKI",
+      "th": "https://i.ytimg.com/vi/mmAjN46WrKI/hqdefault.jpg",
+      "t": "Plaid Intelligent Finance Product Launch Video",
+      "c": "Plaid",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/KatJ67lJ2SY",
+      "th": "https://i.ytimg.com/vi/KatJ67lJ2SY/hqdefault.jpg",
+      "t": "Samuel Adams Summer Ale Yard Games Advertisement 2025",
+      "c": "Samuel Adams",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/_se9LCT8F5w",
+      "th": "https://i.ytimg.com/vi/_se9LCT8F5w/hqdefault.jpg",
+      "t": "Ethos Term Life Insurance Advertisement 2025",
+      "c": "Ethos",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/MyPRAUBC1lk",
+      "th": "https://i.ytimg.com/vi/MyPRAUBC1lk/hqdefault.jpg",
+      "t": "How Cursor can run your company featuring Innate Robotics",
+      "c": "Cursor",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/vZyZ5ZfZWqo",
+      "th": "https://i.ytimg.com/vi/vZyZ5ZfZWqo/hqdefault.jpg",
+      "t": "Trebellar $18M Series A Funding Announcement Video",
+      "c": "Trebellar",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Spacebar Video Productions",
+    "u": "https://spacebarvideo.com",
+    "d": "spacebarvideo.com",
+    "r": 11,
+    "s": "63.0",
+    "e": true,
+    "city": "Portola",
+    "kind": "Live action + animation",
+    "tag": "Product, event and nonprofit videos from a small local crew",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1103575125",
+     "th": "https://i.vimeocdn.com/video/2039621841-b94d3ff420f65ba7263aa82eb04f208b6ab4dcce55490e4338834042ec541664-d_640",
+     "t": "Spacebar Video 2026 Demo Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1103511069",
+      "th": "https://i.vimeocdn.com/video/2039546401-957cd1b4aecc3ce13c534edde0205c6d05975a7cd89292ba1db383d4d47abec8-d_640",
+      "t": "Twilio - SIGNAL 2025",
+      "c": "Twilio",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1103524406",
+      "th": "https://i.vimeocdn.com/video/2039561251-709c7f69298a7d98606dd01fed0deb11b286682b4863ae4f015d5ddf01fdd174-d_640",
+      "t": "UCSF School of Medicine Parody Music Video 2025",
+      "c": "UCSF School of Medicine",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1059781879",
+      "th": "https://i.vimeocdn.com/video/2039572215-1d9933fbe46898852f188a5d31d3fa62e5ff38b969d78b70fe5f9e10f06a3c16-d_640",
+      "t": "Eightfold.ai - Tech Focus Workforce",
+      "c": "Eightfold AI",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/990773874",
+      "th": "https://i.vimeocdn.com/video/1906584806-7fb94f2b03718ef5834f1cef149227212ba64faaeef09d70eca0d1a2aa13e632-d_640",
+      "t": "Audiokinetic Wwise Audio",
+      "c": "Audiokinetic",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1119934467",
+      "th": "https://i.vimeocdn.com/video/2102963030-5df4c70107a233fee3f97594bd90113674bdb875825eed12d234b995c7f937a8-d_640",
+      "t": "resilinc.ai",
+      "c": "Resilinc",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Bidar Video Production",
+    "u": "https://www.bidarvideo.com",
+    "d": "bidarvideo.com",
+    "r": 12,
+    "s": "62.9",
+    "e": true,
+    "city": "Financial District",
+    "kind": "Live action",
+    "tag": "Event recaps, interviews and training videos around the Bay Area",
+    "band": "Also qualified",
+    "reel": null,
+    "best": []
+   },
+   {
+    "n": "THE WEREHAUS",
+    "u": "https://thewerehaus.com",
+    "d": "thewerehaus.com",
+    "r": 13,
+    "s": "62.5",
+    "e": true,
+    "city": "Dogpatch",
+    "kind": "Live action + animation",
+    "tag": "Launch videos, product demos and branded series for technology companies",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1152320464",
+     "th": "https://i.vimeocdn.com/video/2103837150-8aaa884339d7776aba69cf3d9bea4ccfe89968ad4e414cab5e85de144e8ee863-d_640",
+     "t": "ALSO: RJ Scaringe and Chris Yu Introduce the TM-B",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1151660991",
+      "th": "https://i.vimeocdn.com/video/2102933428-6b33ba173dfe85998751de19522d520bf9464a14198b93541f310d8b6804dab2-d_640",
+      "t": "WALMART BUSINESS x INC: 787 Coffee",
+      "c": "Walmart Business",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/937862506",
+      "th": "https://i.vimeocdn.com/video/2125522542-a4cf41b378f73961736fbf4b7f9cbfe04e80b74de16968f2bb061a83c182d015-d_640",
+      "t": "AUTODESK: Fusion Industry Cloud",
+      "c": "Autodesk",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1165770260",
+      "th": "https://i.vimeocdn.com/video/2123174071-eb4eb59d8eb6f396ad3461050c096f5a77f2a1fd58ecadd49fe7cdc6d0b1327a-d_640",
+      "t": "SIERRA.AI: David - Troubleshooting",
+      "c": "Sierra",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1152320464",
+      "th": "https://i.vimeocdn.com/video/2103837150-8aaa884339d7776aba69cf3d9bea4ccfe89968ad4e414cab5e85de144e8ee863-d_640",
+      "t": "ALSO: RJ Scaringe and Chris Yu Introduce the TM-B",
+      "c": "ALSO",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1159425715",
+      "th": "https://i.vimeocdn.com/video/2115133083-758e978f70d5ff7cf3ecce6ebbb2c5289ef2c06ca854696970bd6a3f375f7572-d_640",
+      "t": "BITWARDEN: Credential Lifecycle",
+      "c": "Bitwarden",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "BT Studio",
+    "u": "https://www.bt.studio",
+    "d": "bt.studio",
+    "r": 14,
+    "s": "54.0",
+    "e": true,
+    "city": "Mission District",
+    "kind": "Live action",
+    "tag": "Launch films and customer stories for enterprise software companies",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1129048417",
+     "th": "https://i.vimeocdn.com/video/2097864942-a6c56d92e2809d2aa9f238069549a96ac6f95332b0cecd07b312c076aabe89ac-d_640",
+     "t": "ConductorOne: Series B Announcement",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/996433256",
+      "th": "https://i.vimeocdn.com/video/1912601012-d9d1df109f5ab673d96630c4de805a7248092ca15f9d81ca035af10a038055d9-d_640",
+      "t": "Webflow: Lattice Customer Story",
+      "c": "Webflow",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1145345497",
+      "th": "https://i.vimeocdn.com/video/2099494058-367e31648369a11adef66a2d3fcaabe8c31a84dbec66ffe9abb007041390f58a-d_640",
+      "t": "AssemblyAI: Metaview Customer Story",
+      "c": "AssemblyAI",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1129048417",
+      "th": "https://i.vimeocdn.com/video/2097864942-a6c56d92e2809d2aa9f238069549a96ac6f95332b0cecd07b312c076aabe89ac-d_640",
+      "t": "ConductorOne: Series B Announcement",
+      "c": "ConductorOne",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1043153476",
+      "th": "https://i.vimeocdn.com/video/1966296615-0614d9e64cabae6a9f6a19e198609d62888ebd647f8efe2735d7e31235accbaa-d_640",
+      "t": "Nexus Network Launch Film",
+      "c": "Nexus",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1067511135",
+      "th": "https://i.vimeocdn.com/video/2005497440-3fc7185befe720e6a992e937143d1a587f4edaf9e269b6b4e7433377282dac8b-d_640",
+      "t": "Hamilton Families - Tia's Story",
+      "c": "Hamilton Families",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Criminal",
+    "u": "https://criminalsf.com",
+    "d": "criminalsf.com",
+    "r": 15,
+    "s": "54.0",
+    "e": true,
+    "city": "Financial District",
+    "kind": "Live action",
+    "tag": "Customer stories and brand films for enterprise software, plus political ads",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/998946290",
+     "th": "https://i.vimeocdn.com/video/1915080136-e7d5050c9a008de0aa7b883812a836108cf0174ea9631609409133353c5c77ab-d_640",
+     "t": "2024 Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1227908894",
+      "th": "https://i.vimeocdn.com/video/2202248713-7d04f16f6df9c362ece7d118814c63885ddcda1cdb885da7daf395e39d2bde09-d_640",
+      "t": "Salesforce – F1 Customer Film",
+      "c": "Salesforce",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1137899430",
+      "th": "https://i.vimeocdn.com/video/2084066416-1218c9667cd34ed401e99ac7a8c04a3f8c06c78060b4c8e0c1b36fe7f6964307-d_640",
+      "t": "ServiceNow – Adobe",
+      "c": "ServiceNow",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1123019861",
+      "th": "https://i.vimeocdn.com/video/2064554913-8762be7ba4b8f498e67e63809750c4c2c9e09241d8f021e8428a5899402490bb-d_640",
+      "t": "Okta – Box",
+      "c": "Okta",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1125970212",
+      "th": "https://i.vimeocdn.com/video/2068268417-5dca64093ca83e88ae5f65580876200ca062b3e0db7ee0ba9369ee894692f5e2-d_640",
+      "t": "Slack – reMarkable",
+      "c": "Slack (Salesforce)",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1037586701",
+      "th": "https://i.vimeocdn.com/video/1959607008-4545f729d59d3d45d960d7bd201e270bff517db0595ef683c7e6b3cceed0d508-d_640",
+      "t": "Salesforce.org – (RED)",
+      "c": "Salesforce.org",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Wild Horse Productions",
+    "u": "https://www.wildhorseproductions.com",
+    "d": "wildhorseproductions.com",
+    "r": 16,
+    "s": "53.1",
+    "e": true,
+    "city": "Mission Bay",
+    "kind": "Live action",
+    "tag": "Conference highlights, interviews and customer stories for tech and science",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/BsL5s1exBjs",
+     "th": "https://i.ytimg.com/vi/BsL5s1exBjs/hqdefault.jpg",
+     "t": "Hesai CES 2024 Booth tour",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/BsL5s1exBjs",
+      "th": "https://i.ytimg.com/vi/BsL5s1exBjs/hqdefault.jpg",
+      "t": "Hesai CES 2024 Booth tour",
+      "c": "Hesai Technology",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/DmpYVKQYtcA",
+      "th": "https://i.ytimg.com/vi/DmpYVKQYtcA/hqdefault.jpg",
+      "t": "NIRI Conference Highlight 2024",
+      "c": "National Investor Relations Institute",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/VoP3TGT9q5E",
+      "th": "https://i.ytimg.com/vi/VoP3TGT9q5E/hqdefault.jpg",
+      "t": "iF DESIGN AWARD 2024 winner series: Teague visit and interview",
+      "c": "iF Design Award",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/GZSxUQgJqn4",
+      "th": "https://i.ytimg.com/vi/GZSxUQgJqn4/hqdefault.jpg",
+      "t": "SparkSF USD - Reading literacy video",
+      "c": "San Francisco Unified School District",
+      "y": 2025,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/6Un8cuKQixI",
+      "th": "https://i.ytimg.com/vi/6Un8cuKQixI/hqdefault.jpg",
+      "t": "Anecdote AI - Customer success story with Minoan",
+      "c": "Anecdote AI",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   }
+  ]
+ },
+ "boston": {
+  "name": "Boston",
+  "n": 8,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "309 Productions",
+    "u": "https://www.309productions.com",
+    "d": "309productions.com",
+    "r": 1,
+    "s": "84.0",
+    "e": false,
+    "city": "Winthrop, MA",
+    "kind": "Live action",
+    "tag": "Corporate video, event recaps and brand stories from a Winthrop team",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1094902957",
+     "th": "https://i.vimeocdn.com/video/2035632886-30d57e8a50efd659f11c4899392f2b652c52a3ac2466ccc8894aaaf7afdf731f-d_640",
+     "t": "Sam's Club - Freeze The Club Event Recap 60",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1094902957",
+      "th": "https://i.vimeocdn.com/video/2035632886-30d57e8a50efd659f11c4899392f2b652c52a3ac2466ccc8894aaaf7afdf731f-d_640",
+      "t": "Sam's Club - Freeze The Club Event Recap 60",
+      "c": "Sam's Club",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1069611197",
+      "th": "https://i.vimeocdn.com/video/1998037841-08885b9a10bc3b724a55e53e6e147ed0052f63b0ee8f98a87f6f381a743b9a8d-d_640",
+      "t": "BOA - Giving Day - Boston Marathon",
+      "c": "Bank of America",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1123044003",
+      "th": "https://i.vimeocdn.com/video/2103840207-f374ac0eeec6b83a5ce2f091d5e6ef23f3e06c3d2fd8a60cf6ab7b1fe115a64a-d_640",
+      "t": "K:BOS 2025 - Klaviyo Recap",
+      "c": "Klaviyo",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1104005166",
+      "th": "https://i.vimeocdn.com/video/2040164416-4861782011b19f66e038d09ce980d5e72f44b4a32e340162edd90ab9b52813ab-d_640",
+      "t": "Harvard Kennedy School - Field Lab (20th Anniversary) - Recap",
+      "c": "Harvard Kennedy School",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1219037233",
+      "th": "https://i.vimeocdn.com/video/2191181968-57c9361275e2fb97fc478f65095384caf14e48a66a1318a00fec72f5d5d40771-d_640",
+      "t": "Aliquippa, PA - Jennifer Damico - Walk the Walk - Hudl",
+      "c": "Hudl",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "ELEMENT Productions",
+    "u": "https://element.cc",
+    "d": "element.cc",
+    "r": 2,
+    "s": "77.5",
+    "e": true,
+    "city": "Back Bay",
+    "kind": "Live action",
+    "tag": "Commercials and brand films for major consumer and healthcare brands",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1109422553",
+     "th": "https://i.vimeocdn.com/video/2046937752-027d7dadc66cba9072570e7e592365a09d1fd7728f20b87552c2ad6760237dc9-d_640",
+     "t": "Deloitte - Together Makes Progress: Driving Range",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1109422553",
+      "th": "https://i.vimeocdn.com/video/2046937752-027d7dadc66cba9072570e7e592365a09d1fd7728f20b87552c2ad6760237dc9-d_640",
+      "t": "Deloitte - Together Makes Progress: Driving Range",
+      "c": "Deloitte",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1169931516",
+      "th": "https://i.vimeocdn.com/video/2128869054-75f9ef4271e59b0b43e9a0812d2ad9eaa06101ecb1d87fa88d6e4dbf339813aa-d_640",
+      "t": "Dunkin' - Interception",
+      "c": "Dunkin'",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1091810653",
+      "th": "https://i.vimeocdn.com/video/2024747561-95898b9b6b9544ffc367baa3f6f825e896f62b8da1f580153187da07b4d1c48c-d_640",
+      "t": "Boston Celtics - Because of You",
+      "c": "Boston Celtics",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1142588917",
+      "th": "https://i.vimeocdn.com/video/2090402754-40dfc5f7830b54a90838d5699f80bcd90d87c3567b5e891cc86121ef09cb7419-d_640",
+      "t": "Toyota - Once a Knight: Zamboni Machine",
+      "c": "Toyota",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1128314556",
+      "th": "https://i.vimeocdn.com/video/2071334407-a2ad7b2c73fdbce92bb0e12464c53e311a531d4573b8298ae93fb66e1627d15c-d_640",
+      "t": "IKEA - Rewards from IKEA Family",
+      "c": "IKEA",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Sound and Vision Media",
+    "u": "https://www.soundandvisionmedia.com",
+    "d": "soundandvisionmedia.com",
+    "r": 3,
+    "s": "68.5",
+    "e": true,
+    "city": "Revere, MA",
+    "kind": "Live action + animation",
+    "tag": "TV commercials and corporate video from a full studio in Revere",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1216134644",
+     "th": "https://i.vimeocdn.com/video/2187485893-7da39de8e9c0bcc0152a80021052654e408e4152b201339e8cca70c497bbf9da-d_640",
+     "t": "Corporate Demo Reel 2026",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/CkcOTxYqzvE",
+      "th": "https://i.ytimg.com/vi/CkcOTxYqzvE/hqdefault.jpg",
+      "t": "Marylou's Paparazzi 30s",
+      "c": "Marylou's Coffee",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://player.vimeo.com/video/964637960",
+      "th": "https://i.vimeocdn.com/video/1877219069-13b42487268ea6c35049d6b935de369f7c314d7825e52ce08ad1fb84c595bce1-d_640",
+      "t": "Rawal APR Control",
+      "c": "Rawal Devices",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1237660935",
+      "th": "https://i.vimeocdn.com/video/2214517363-5e99d7e8f72f26662ec8b77c771dd6165886884b62e0f333462f0357a609a365-d_640",
+      "t": "FIBA Company Overview",
+      "c": "FIBA",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/Ezfma2YsLhs",
+      "th": "https://i.ytimg.com/vi/Ezfma2YsLhs/hqdefault.jpg",
+      "t": "SMEG + Warrendale Appliance 30B",
+      "c": "Warrendale Appliance",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/LFvttofsbgg",
+      "th": "https://i.ytimg.com/vi/LFvttofsbgg/hqdefault.jpg",
+      "t": "Barry Feinstein March 2025 A",
+      "c": "Barry Feinstein",
+      "y": 2025,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Sweet Rickey",
+    "u": "https://www.sweetrickey.com",
+    "d": "sweetrickey.com",
+    "r": 4,
+    "s": "67.6",
+    "e": true,
+    "city": "Financial District",
+    "kind": "Live action",
+    "tag": "Woman-owned commercial production company with a roster of directors",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1137763008",
+     "th": "https://i.vimeocdn.com/video/2083893836-7c2462886d7c07d6c4ac36d07528b00f6004d910c14bcf51cb0f0941de73cb3e-d_640",
+     "t": "Sam Adams - Your Cousin from Boston and Marchandy",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1137763008",
+      "th": "https://i.vimeocdn.com/video/2083893836-7c2462886d7c07d6c4ac36d07528b00f6004d910c14bcf51cb0f0941de73cb3e-d_640",
+      "t": "Sam Adams - Your Cousin from Boston and Marchandy",
+      "c": "Samuel Adams",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1137007694",
+      "th": "https://i.vimeocdn.com/video/2082871466-8e83c9704399633debe8250838a4306fd103642f1ddf90a83cfb7dfec3967e2c-d_640",
+      "t": "Prime x NBA - Neighbor",
+      "c": "Amazon Prime Video",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1053173284",
+      "th": "https://i.vimeocdn.com/video/1978291167-fbe43ab72e15926ac8ab1bcb8eeb9bf68b9db43cd6d180a8227ea07628e97a5b-d_640",
+      "t": "Liberty Mutual - Truth Tellers: Biberty Baby",
+      "c": "Liberty Mutual",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1015435975",
+      "th": "https://i.vimeocdn.com/video/1933517349-1bbab0e9d56a4982de505490170762c45ed3e36840ab2ffd17c116c579685cce-d_640",
+      "t": "DraftKings Summer Blockbuster",
+      "c": "DraftKings",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/911653176",
+      "th": "https://i.vimeocdn.com/video/1796282441-a502ae84013da03598c2af4d7a8e0fcdc8056c7227bb9c1b21f5d8a4bff1c742-d_640",
+      "t": "PETA - Don't Take My Cheese Away",
+      "c": "PETA",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Above Summit",
+    "u": "https://www.abovesummit.com",
+    "d": "abovesummit.com",
+    "r": 5,
+    "s": "63.5",
+    "e": true,
+    "city": "Somerville, MA",
+    "kind": "Live action",
+    "tag": "Drone, FPV and specialty-camera films for universities and brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/932889686",
+     "th": "https://i.vimeocdn.com/video/1831085511-f5effd6eab0160c34f2e661c439a252f52f06bb2c84606dd5e31f8b9e60c03f8-d_640",
+     "t": "2024 Arm Car Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/907875491",
+      "th": "https://i.vimeocdn.com/video/1988115427-dcd6368c73774fdb8a310998b91a6bbe6c103a6f9ca17ba7db8a57d183c38bb0-d_640",
+      "t": "Harvard College Come Write the Next Chapter",
+      "c": "Harvard College",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1060998703",
+      "th": "https://i.vimeocdn.com/video/1987651790-2311bb4a3453a67d3dff58698d8df6d577aab9cc1e9c9e318b73d9d69d26dbe6-d_640",
+      "t": "MIT Sloan 2024 Admissions Campaign",
+      "c": "MIT Sloan",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/940966091",
+      "th": "https://i.vimeocdn.com/video/1843437236-1b45cd2c8caf652c8ae429b101efbc88f9a57f860466eac99f9803b37afb4356-d_640",
+      "t": "Boston University CCDS FPV Flythrough",
+      "c": "Boston University",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1004624789",
+      "th": "https://i.vimeocdn.com/video/1921194159-27b84ee2c017c77fb0d3f842e03a2e5b23a0e67040b489090941397639303c49-d_640",
+      "t": "US Ski Team Lake Placid",
+      "c": "U.S. Ski Team",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1013401466",
+      "th": "https://i.vimeocdn.com/video/1931379966-6d796c00fbaa45562759233e8a9c6a158fe73360b66d880be1127e7b433e9c11-d_640",
+      "t": "High Noon Boston Vodka Iced Tea Party",
+      "c": "High Noon",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "NewView.Media",
+    "u": "https://www.newview.media",
+    "d": "newview.media",
+    "r": 6,
+    "s": "61.5",
+    "e": true,
+    "city": "Kendall Square, Cambridge",
+    "kind": "Live action + animation",
+    "tag": "Video campaigns for innovation, life science and nonprofit organizations",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/v7O2u-SOBns",
+     "th": "https://i.ytimg.com/vi/v7O2u-SOBns/hqdefault.jpg",
+     "t": "NewView.Media Marketing Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/R3JHA6o65zY",
+      "th": "https://i.ytimg.com/vi/R3JHA6o65zY/hqdefault.jpg",
+      "t": "Takeda Learning Center Overview Video",
+      "c": "Takeda",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/ITnnqSwTrnc",
+      "th": "https://i.ytimg.com/vi/ITnnqSwTrnc/hqdefault.jpg",
+      "t": "UK British Consulate PVD Fanzone Event Highlight",
+      "c": "British Consulate-General",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/X8W8RXmrw7I",
+      "th": "https://i.ytimg.com/vi/X8W8RXmrw7I/hqdefault.jpg",
+      "t": "MassChallenge Healthcare Symposium Event Kickoff Video 2026",
+      "c": "MassChallenge",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/cIwCNf54qhY",
+      "th": "https://i.ytimg.com/vi/cIwCNf54qhY/hqdefault.jpg",
+      "t": "Venture Café Global Gathering in Japan 2026 - Event Highlight Video",
+      "c": "Venture Cafe",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/o651ofmCRCI",
+      "th": "https://i.ytimg.com/vi/o651ofmCRCI/hqdefault.jpg",
+      "t": "Massachusetts Children's Alliance (MACA) Animation Campaign",
+      "c": "Massachusetts Children's Alliance",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   },
+   {
+    "n": "Skillman Video Group",
+    "u": "https://www.skillmanvideogroup.com",
+    "d": "skillmanvideogroup.com",
+    "r": 7,
+    "s": "53.4",
+    "e": true,
+    "city": "Back Bay",
+    "kind": "Live action",
+    "tag": "Corporate video that explains expert and complex work",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1202226894",
+     "th": "https://i.vimeocdn.com/video/2205138849-a9090b3ecaa8f05ca2229a6e841e514c6742adbc52b200763959c7cd4c2447c8-d_640",
+     "t": "NDSS Donor Video 2026",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1202226894",
+      "th": "https://i.vimeocdn.com/video/2205138849-a9090b3ecaa8f05ca2229a6e841e514c6742adbc52b200763959c7cd4c2447c8-d_640",
+      "t": "NDSS Donor Video 2026",
+      "c": "National Down Syndrome Society",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/937798512",
+      "th": "https://i.vimeocdn.com/video/2134971304-02edfee9a34a22d6ca0d2b346c7b3d0746998e34fd7a37756c278d4dd474c040-d_640",
+      "t": "L.E.K. - Staying on Top of Guest Expectations",
+      "c": "L.E.K. Consulting",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1095715203",
+      "th": "https://i.vimeocdn.com/video/2117373473-5f1f1496f52663d209574b5ebe0d2337f3ebe595642ff5e8fe17b8ff289747fe-d_640",
+      "t": "Gustavo Preston Brand Video 2025",
+      "c": "Gustavo Preston",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1173786342",
+      "th": "https://i.vimeocdn.com/video/2134198249-897c444cf168e924726dcfb0b8ec7dca8a929c647418b2f08b810c3b9070a476-d_640",
+      "t": "Introduction to SoftWave",
+      "c": "SoftWave",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1174435917",
+      "th": "https://i.vimeocdn.com/video/2135018144-ab9aef8bb7da86673016bfbf05aa022637288450910a2890cb28dfe9b1ddaadb-d_640",
+      "t": "Introduction to Nutrition and Whole Health Solutions",
+      "c": "Nutrition and Whole Health Solutions",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Motif Media",
+    "u": "https://www.motifmedia.com",
+    "d": "motifmedia.com",
+    "r": 8,
+    "s": "51.9",
+    "e": true,
+    "city": "South Boston",
+    "kind": "Live action",
+    "tag": "Documentary-style video for builders, manufacturers and building brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/H1MuWX9sMEg",
+     "th": "https://i.ytimg.com/vi/H1MuWX9sMEg/hqdefault.jpg",
+     "t": "Andersen - High-performance project with Mullen Building & the Modern Craftsman",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/H1MuWX9sMEg",
+      "th": "https://i.ytimg.com/vi/H1MuWX9sMEg/hqdefault.jpg",
+      "t": "Andersen - High-performance project with Mullen Building & the Modern Craftsman",
+      "c": "Andersen Windows & Doors",
+      "y": 2024,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/imV5amK4Ke8",
+      "th": "https://i.ytimg.com/vi/imV5amK4Ke8/hqdefault.jpg",
+      "t": "Steele Canvas - Made in America Since 1921",
+      "c": "Steele Canvas Basket",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/JrUhR6j9eMk",
+      "th": "https://i.ytimg.com/vi/JrUhR6j9eMk/hqdefault.jpg",
+      "t": "Wasted* - Turning Your Pee Into Fertilizer",
+      "c": "Wasted* PBC",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/z0W8tuyf2qE",
+      "th": "https://i.ytimg.com/vi/z0W8tuyf2qE/hqdefault.jpg",
+      "t": "JB Sash & Door - Built for Generations: Historic Window Replacement in Newburyport",
+      "c": "JB Sash & Door",
+      "y": 2026,
+      "pl": "youtube"
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/-EacRRJJ5zc",
+      "th": "https://i.ytimg.com/vi/-EacRRJJ5zc/hqdefault.jpg",
+      "t": "Kuiken Brothers - How to Install Base Moulding in an Out-of-Level Home",
+      "c": "Kuiken Brothers",
+      "y": 2026,
+      "pl": "youtube"
+     }
+    ]
+   }
+  ]
+ },
+ "atlanta": {
+  "name": "Atlanta",
+  "n": 6,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "Lucie Content",
+    "u": "https://luciecontent.com",
+    "d": "luciecontent.com",
+    "r": 1,
+    "s": "81.2",
+    "e": true,
+    "city": "West Midtown",
+    "kind": "Live action",
+    "tag": "Journalist-founded studio filming Georgia institutions, hotels and nonprofits",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1043121733",
+     "th": "https://i.vimeocdn.com/video/1966254843-8512b3b93ac29b62123b8bacf19a63c44c0cdbc0a246e7882408c0c5a88fca76-d_640",
+     "t": "Lucie Content Sizzle Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1015316116",
+      "th": "https://i.vimeocdn.com/video/1933394743-9bd40c4c258a2465317e0c920ed52f90d12cb61423a0da533b9759b186e839cd-d_640",
+      "t": "Dillard's | Antonio Melani Commercial",
+      "c": "Dillard's",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1127603252",
+      "th": "https://i.vimeocdn.com/video/2070375685-cb2c5b97d0d55dea7ad2eb31133663eb0b35352b839c296024f36cc39b270c67-d_640",
+      "t": "Signia by Hilton Atlanta | The Art of Now Sizzle",
+      "c": "Signia by Hilton Atlanta",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1151930601",
+      "th": "https://i.vimeocdn.com/video/2103301636-3355296e03ddac3c0122d410599ae7e1d301c25b97394020baf08e6b6062a862-d_640",
+      "t": "GWCC 50th Anniversary",
+      "c": "Georgia World Congress Center",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1073721826",
+      "th": "https://i.vimeocdn.com/video/2002926663-18e03e8a9915fc8a21329afcb4e8557b9b3a5f8445e3c219587d617bff874d68-d_640",
+      "t": "Emory AI Dive | Research Showcase Symposium Recap",
+      "c": "Emory University",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1056150245",
+      "th": "https://i.vimeocdn.com/video/1981846206-db42dc3296d11ac043842ef6a6e2f873404e09995a00f0f6346b51c295d2143e-d_640",
+      "t": "GDOT | SASHTO 2024 Conference Sizzle",
+      "c": "Georgia Department of Transportation",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Spots Films",
+    "u": "https://www.spotsfilms.com",
+    "d": "spotsfilms.com",
+    "r": 2,
+    "s": "68.0",
+    "e": true,
+    "city": "Inman Park",
+    "kind": "Live action",
+    "tag": "Commercial production house for restaurant, tourism and public-health campaigns",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1235588751",
+     "th": "https://i.vimeocdn.com/video/2211871293-7fcb661c8910967d4e284a76b46c712f4c1ed102230a16a65b1decef504bd2ab-d_640",
+     "t": "Spots Films - Food Montage (Oct 2026)",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1184865304",
+      "th": "https://i.vimeocdn.com/video/2148127551-af51537915847d1f1fc89d117fb2a75d0cdc95c99df5ac30589498624fd4be5a-d_640",
+      "t": "Visit Pennsylvania 2026 :60",
+      "c": "Visit Pennsylvania",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1027032881",
+      "th": "https://i.vimeocdn.com/video/2064549841-e44fae566b56ce6efa11b3470d43ae2f506653e4940e343b67f512aa5ef92b3b-d_640",
+      "t": "Popeyes - Chicken Wraps :15",
+      "c": "Popeyes",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1174912930",
+      "th": "https://i.vimeocdn.com/video/2135613436-7d117a8e2e6cc51dbb9c12b9049ef8fd9d82001c7b47cf5015259b9aba22a3d0-d_640",
+      "t": "Jack's - Comeback :30 (C3)",
+      "c": "Jack's Family Restaurants",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/927710840",
+      "th": "https://i.vimeocdn.com/video/1822724879-832064b3b0d7e365bb11c2d68136241adde90a354ae432c964af65fb8c7f473b-d_640",
+      "t": "CDC - HIV PSA",
+      "c": "CDC",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1214372170",
+      "th": "https://i.vimeocdn.com/video/2185288771-087ac5b50a0fdcb7dd1f86e9cb0c32f6aa58695952912fc710abeedfe7588b91-d_640",
+      "t": "AIR - Video 1 (2026 Version)",
+      "c": "American Institutes for Research",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Mixed Bag Media",
+    "u": "https://www.mixedbagmedia.tv",
+    "d": "mixedbagmedia.tv",
+    "r": 3,
+    "s": "64.9",
+    "e": true,
+    "city": "Decatur, GA",
+    "kind": "Live action",
+    "tag": "Documentary-style video for universities, hospitals, labs and manufacturers",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1001647897",
+     "th": "https://i.vimeocdn.com/video/1917887829-7a3ad01ad0477b573a41d1a4a69b7d2c0a37c151806f2be398055e79aba03d1c-d_640",
+     "t": "Healthcare Demo reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1191596197",
+      "th": "https://i.vimeocdn.com/video/2156650248-55cb796012191c11b979074676c1167a7b203be2215e12619b1763de130ab457-d_640",
+      "t": "Gladstone Institutes & AI: Thinking Microscope",
+      "c": "Gladstone Institutes",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1137644675",
+      "th": "https://i.vimeocdn.com/video/2089738967-cdef92c3e01da6f70cc51f2fd2ed2ec24e7973308d7196bd61e6b02195d91b09-d_640",
+      "t": "Emory Healthcare: Aortic Dissection",
+      "c": "Emory Healthcare",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1098326242",
+      "th": "https://i.vimeocdn.com/video/2032918101-f847ade2756f8cbcb2a8709c9757c165825c0a78d6940e048ce23b9e6562c264-d_640",
+      "t": "Georgia Tech - QCF Student Recruitment",
+      "c": "Georgia Tech",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1179922631",
+      "th": "https://i.vimeocdn.com/video/2141894013-c94a609413390b668e9bdb11cab87f7400f5e871cc2f88dab28a6b1f5ff65e32-d_640",
+      "t": "Wayne-Sanderson Farms: Five Year Plan (2026)",
+      "c": "Wayne-Sanderson Farms",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1238062619",
+      "th": "https://i.vimeocdn.com/video/2215063856-05a03010c899180385c33f421a466518615fc9a1f6843e9eaa1a47853b7497a1-d_640",
+      "t": "Printpack 70th Anniversary: Timeline",
+      "c": "Printpack",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "The Idea Studio",
+    "u": "https://www.theideastudio.co",
+    "d": "theideastudio.co",
+    "r": 4,
+    "s": "56.2",
+    "e": true,
+    "city": "Chamblee, GA",
+    "kind": "Live action + animation",
+    "tag": "Live-action and animated business films from a Chamblee studio",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1154417927",
+     "th": "https://i.vimeocdn.com/video/2106735692-87fd2ff15da2f38d3d771346e993bf04046f240e8778aff62968a859c32be212-d_640",
+     "t": "The Idea Studio - Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1137713508",
+      "th": "https://i.vimeocdn.com/video/2083832043-8594c04db47e3127347eafca1ccd1434510c97ff941f462b52d5ea7187864280-d_640",
+      "t": "CentiMark Case Farms - Case Study",
+      "c": "CentiMark",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1024131064",
+      "th": "https://i.vimeocdn.com/video/1943417234-f34122e179958b45e8f6edca11f6a31280b21f2984b1c2669ab60d301a4928fd-d_640",
+      "t": "ARC - State of the Region 2024",
+      "c": "Atlanta Regional Commission",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1133223996",
+      "th": "https://i.vimeocdn.com/video/2078822592-6993ac063c48b0f8f5644ee4b487411d6a43e82c45e334bdc6311e3aa9f8d979-d_640",
+      "t": "Worksource Atlanta - Dislocated Workers",
+      "c": "WorkSource Atlanta",
+      "y": 2025,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1215311579",
+      "th": "https://i.vimeocdn.com/video/2188609221-c048aeafc45e23fdbff9ed572f37c276c0974a0ca47121138df30c94f123485c-d_640",
+      "t": "HighMatch - Manufacturing Solution",
+      "c": "HighMatch",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1078730359",
+      "th": "https://i.vimeocdn.com/video/2062327088-c45a6f3389a7c45dbfd3c02517f0462e0c483b0f9af23c8f44e9dbbaad6e4e64-d_640",
+      "t": "Volcan Tequila Spot",
+      "c": "Volcan Tequila",
+      "y": 2025,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Killshot Media",
+    "u": "https://www.killshotmedia.com",
+    "d": "killshotmedia.com",
+    "r": 5,
+    "s": "50.1",
+    "e": true,
+    "city": "East Atlanta Village",
+    "kind": "Live action",
+    "tag": "Cinematic commercials, short documentaries and music videos",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/948894927",
+     "th": "https://i.vimeocdn.com/video/1856317086-341fb6220410800ac011e64a9b7e7cc3b9babb3e32b255328fe60bf3e60c664e-d_640",
+     "t": "Killshot Media Reel",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1152941164",
+      "th": "https://i.vimeocdn.com/video/2104734447-39692a8b0cd8e982efb55f500740f1bc1f24036915fd99674cc879d18f8e4547-d_640",
+      "t": "SAGE - This is Atlanta",
+      "c": "Sage",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1161478412",
+      "th": "https://i.vimeocdn.com/video/2116878974-2a7407aeda7b579c5976ec869d96e0f9bc24a1bbf4cf3fbb93038351d463129c-d_640",
+      "t": "Northwest Exterminating | Peace at Home",
+      "c": "Northwest Exterminating",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1152962818",
+      "th": "https://i.vimeocdn.com/video/2104750119-fe96bd895da70adb637dd27789a14226551c0d3eb580750481775f7d0e8f4e05-d_640",
+      "t": "New Life Community Alliance",
+      "c": "New Life Community Alliance",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/932557006",
+      "th": "https://i.vimeocdn.com/video/1830587724-584f38a346ae5917357590c978601d9c16f5d47f3ceafe31b1669abb7927553a-d_640",
+      "t": "Human Food Bar",
+      "c": "Human Food Bar",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/926387756",
+      "th": "https://i.vimeocdn.com/video/1821937656-f24001f25a7ef4dedf8e8b2d4fa78e1867e94007f60591194a6eed90f3d50e41-d_640",
+      "t": "Garrett Mechanical",
+      "c": "Garrett Mechanical",
+      "y": 2024,
+      "pl": "vimeo"
+     }
+    ]
+   },
+   {
+    "n": "Juice Factory Media",
+    "u": "https://www.juicefactorymedia.com",
+    "d": "juicefactorymedia.com",
+    "r": 6,
+    "s": "47.4",
+    "e": true,
+    "city": "Candler Park",
+    "kind": "Live action + animation",
+    "tag": "Playful, scripted ad campaigns for food, consumer and software brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1102626548",
+     "th": "https://i.vimeocdn.com/video/2038416580-c0ed1b5ecd044910af51f5ebef11868d2239cdcd912f1254e574fdff0d1947c4-d_640",
+     "t": "Makeswift - Love At First Site (Marketers vs Devs)",
+     "isreel": false
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1030593804",
+      "th": "https://i.vimeocdn.com/video/2038415792-ec98120a2cd4e3bff08267103ef08921ff8b384e1812aaadfa04ea54520c854e-d_640",
+      "t": "Let's Freddy's - Anthem Brand Awareness Spot (60s)",
+      "c": "Freddy's Frozen Custard & Steakburgers",
+      "y": 2024,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1202557734",
+      "th": "https://i.vimeocdn.com/video/2183315128-2c495d332274203488b0b4b0d80d3f3c71411e5260b6ad305efb649aafd6f42a-d_640",
+      "t": "BigCommerce Payments [Live Action 30s Spot 2026]",
+      "c": "BigCommerce",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1176380989",
+      "th": "https://i.vimeocdn.com/video/2137897415-0ce861350101487ef4958699c67dda6786e2e56564ebf1130abae6ce6389ceee-d_640",
+      "t": "GW x OLIPOP | Hero Spot",
+      "c": "Goodwipes",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1212789057",
+      "th": "https://i.vimeocdn.com/video/2205708969-c5a9ea7335ea13691f0218047f9b1c381922c1fc2c46efa08f2178e2b76b3b4a-d_640",
+      "t": "BigCommerce Payments [30s Animated Spot]",
+      "c": "BigCommerce",
+      "y": 2026,
+      "pl": "vimeo"
+     },
+     {
+      "em": "https://player.vimeo.com/video/1156253623",
+      "th": "https://i.vimeocdn.com/video/2109337332-a4962aaf82090231a8bb33d541ee63038dcd343c4fe54e8afb6521cc586789ef-d_640",
+      "t": "Let's Freddy's - Afterschool Teens",
+      "c": "Freddy's Frozen Custard & Steakburgers",
+      "y": 2026,
+      "pl": "vimeo"
+     }
+    ]
+   }
+  ]
+ }
+}
