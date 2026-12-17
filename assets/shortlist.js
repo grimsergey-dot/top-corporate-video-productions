@@ -22,7 +22,7 @@
   var pill,fab;
   function mk(){
     var nav=document.querySelector('.nav');
-    if(nav&&!pill){pill=document.createElement('a');pill.href='/my-brief/';pill.className='sl-pill';pill.innerHTML='<span class="sl-ic" aria-hidden="true">♡</span> My brief <b>0</b>';var m=nav.querySelector('.btn');nav.insertBefore(pill,m||null);}
+    if(nav&&!pill){pill=document.createElement('a');pill.href='/my-brief/';pill.className='sl-pill';pill.innerHTML='<span class="sl-ic" aria-hidden="true">♡</span> My brief <b>0</b>';var m=nav.querySelector(':scope > .btn');nav.insertBefore(pill,m||null);}
     if(!fab){fab=document.createElement('a');fab.href='/my-brief/';fab.className='sl-fab';fab.innerHTML='<span aria-hidden="true">♡</span> My brief <b>0</b>';document.body.appendChild(fab);}
   }
   function render(){mk();var n=load().items.length,onPage=location.pathname.indexOf('/my-brief/')===0||!!window.TCVP_INPAGE_BRIEF;
