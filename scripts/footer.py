@@ -16,7 +16,7 @@ G=[
 ]
 WIDE=[
  ('City rankings','/city-rankings/','All city rankings',[
-   ('Cities',[('/city-rankings/new-york/','New York City'),('/city-rankings/chicago/','Chicago'),('/city-rankings/washington-dc/','Washington, DC'),('/city-rankings/san-francisco/','San Francisco'),('/city-rankings/boston/','Boston'),('/city-rankings/atlanta/','Atlanta'),('/city-rankings/dallas/','Dallas')]),('Method',[('/city-rankings/methodology/','How we rank cities')])]),
+   ('Cities',[('/city-rankings/new-york/','New York City'),('/city-rankings/chicago/','Chicago'),('/city-rankings/washington-dc/','Washington, DC'),('/city-rankings/san-francisco/','San Francisco'),('/city-rankings/boston/','Boston'),('/city-rankings/atlanta/','Atlanta'),('/city-rankings/dallas/','Dallas'),('/city-rankings/san-diego/','San Diego')]),('Method',[('/city-rankings/methodology/','How we rank cities')])]),
  ('Video examples','/corporate-video-examples/','All corporate video examples',[
    ('By format',[('/corporate-video-examples/explainer-video-examples/','Explainer video examples'),('/corporate-video-examples/motion-graphics-3d-animation-examples/','Motion graphics & 3D animation'),('/corporate-video-examples/ai-video-examples/','AI video examples'),('/corporate-video-examples/testimonial-video-examples/','Testimonial video examples'),('/corporate-video-examples/about-us-video-examples/','About us video examples'),('/corporate-video-examples/company-culture-video-examples/','Company culture video examples'),('/corporate-video-examples/fundraising-video-examples/','Fundraising video examples')]),
    ('By technique',[('/corporate-video-examples/talking-head-video-examples/','Talking head video examples'),('/corporate-video-examples/b-roll-examples/','B-roll examples'),('/corporate-video-examples/color-grading-examples/','Color grading examples'),('/corporate-video-examples/practical-lighting-film/','Practical lighting examples'),('/corporate-video-examples/kinetic-typography-examples/','Kinetic typography examples'),('/corporate-video-examples/infographic-video-examples/','Infographic video examples')])]),
@@ -25,7 +25,7 @@ WIDE=[
  ('B2B video research',series.HUB,'All brand reports',[
    ('Brand reports',series.footer_links()),('Brand commercials',[('/commercials/aws/','AWS commercials'),('/commercials/salesforce/','Salesforce commercials'),('/commercials/ibm/','IBM commercials'),('/commercials/adp/','ADP commercials'),('/commercials/ups/','UPS commercials'),('/commercials/john-deere/','John Deere commercials'),('/commercials/comcast-business/','Comcast Business commercials')])]),
  ('Video producers','/video-producers/','Video producers near you',[
-   ('Producers by city',[('/video-producers/new-york/','New York City'),('/video-producers/chicago/','Chicago'),('/video-producers/washington-dc/','Washington, DC'),('/video-producers/san-francisco/','San Francisco'),('/video-producers/boston/','Boston'),('/video-producers/atlanta/','Atlanta'),('/video-producers/dallas/','Dallas')])]),
+   ('Producers by city',[('/video-producers/new-york/','New York City'),('/video-producers/chicago/','Chicago'),('/video-producers/washington-dc/','Washington, DC'),('/video-producers/san-francisco/','San Francisco'),('/video-producers/boston/','Boston'),('/video-producers/atlanta/','Atlanta'),('/video-producers/dallas/','Dallas'),('/video-producers/san-diego/','San Diego')])]),
 ]
 NOT_IN_FOOTER={'/brief/','/my-brief/','/b/','/feedback/'}  # utility pages; /feedback/ is linked via About anchors
 
@@ -52,7 +52,7 @@ def MENU():
        ('National ranking',[('/#shortlist','Top 20 studios of 2026'),('/#also','All qualified studios'),('/scores/','Full scores'),('/methodology/','How we rank')],None),
        ('By industry',[('/industries/healthcare-pharma/','Healthcare & Medical'),('/industries/technology-saas/','B2B Tech & SaaS'),('/industries/manufacturing-industrial/','Manufacturing & Industrial'),('/government-video-production-companies/','Government')],('/industries/','All industries')),
        ('By city',CITIES(),('/city-rankings/','All city rankings')),
-       ('Video producers',[('/video-producers/new-york/','NYC producers'),('/video-producers/chicago/','Chicago producers'),('/video-producers/washington-dc/','DC producers'),('/video-producers/san-francisco/','San Francisco producers'),('/video-producers/boston/','Boston producers'),('/video-producers/atlanta/','Atlanta producers'),('/video-producers/dallas/','Dallas producers')],('/video-producers/','Producers near you')),
+       ('Video producers',[('/video-producers/new-york/','NYC producers'),('/video-producers/chicago/','Chicago producers'),('/video-producers/washington-dc/','DC producers'),('/video-producers/san-francisco/','San Francisco producers'),('/video-producers/boston/','Boston producers'),('/video-producers/atlanta/','Atlanta producers'),('/video-producers/dallas/','Dallas producers'),('/video-producers/san-diego/','San Diego producers')],('/video-producers/','Producers near you')),
        ('By video type',[('/video-types/explainer-videos/','Explainer videos'),('/video-types/brand-films-commercials/','Brand films & commercials'),('/video-types/animation-3d/','Animation & 3D'),('/video-types/ai-video/','AI video production')],('/video-types/','All video types')),
      ],None),
      ('Examples','/corporate-video-examples/',[

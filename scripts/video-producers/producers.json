@@ -1,722 +1,766 @@
 {
- "_checked": "December 18, 2026",
- "digitalbrew.com": {
-  "team": "https://www.digitalbrew.com/who-we-are/",
-  "people": [
-   {
-    "n": "Kathleen Uridel",
-    "t": "Producer"
-   }
-  ]
- },
- "lavamedia.us": {
-  "team": "https://www.lavamedia.us/aboutlava",
-  "people": [
-   {
-    "n": "Sergey Rodin",
-    "t": "General Producer",
-    "li": "https://www.linkedin.com/in/rodin-sergey/",
-    "soc": {
-     "youtube": "https://www.youtube.com/@RodinSergey",
-     "threads": "https://www.threads.com/@iamrodinsergey"
-    }
-   },
-   {
-    "n": "Kseniia Golub",
-    "t": "Senior Video Producer & Project Manager"
-   },
-   {
-    "n": "Scott Thompson",
-    "t": "Lead Scriptwriter & Video Producer"
-   }
-  ]
- },
- "bottlerocketmedia.net": {
-  "team": "https://bottlerocketmedia.net/our-team/",
-  "people": [
-   {
-    "n": "Dan Fisher",
-    "t": "Principal, Executive Producer, Director"
-   },
-   {
-    "n": "Brett Singer",
-    "t": "Principal, Executive Producer"
-   },
-   {
-    "n": "Kerry Ware",
-    "t": "Executive Producer"
-   },
-   {
-    "n": "Michelle Niemiec",
-    "t": "Post Producer"
-   }
-  ]
- },
- "openlightfilms.com": {
-  "team": "https://www.openlightfilms.com/about/",
-  "people": [
-   {
-    "n": "Kyle Henry",
-    "t": "Founder / CEO / Executive Producer"
-   },
-   {
-    "n": "Margot Moore",
-    "t": "Senior Producer"
-   },
-   {
-    "n": "Josh Zup",
-    "t": "Post Production Producer"
-   }
-  ]
- },
- "brandefy.com": {
-  "team": "https://brandefy.com/about/",
-  "people": [
-   {
-    "n": "Marton Varo",
-    "t": "Founder, CEO & Executive Producer"
-   }
-  ]
- },
- "storyfarm.com": {
-  "team": "https://storyfarm.com/about-us/our-team/",
-  "people": [
-   {
-    "n": "Dan Gerlach",
-    "t": "Partner, Producer"
-   },
-   {
-    "n": "Melissa LaMartina",
-    "t": "Senior Producer, Director"
-   }
-  ]
- },
- "sandwich.co": {
-  "team": "https://sandwich.co/about/",
-  "people": [
-   {
-    "n": "Nichole Luna",
-    "t": "Producer / Production Manager"
-   }
-  ]
- },
- "alchemycreative.tv": {
-  "team": "https://www.alchemycreative.tv/about",
-  "people": [
-   {
-    "n": "Dan Mansfield",
-    "t": "Senior Producer"
-   }
-  ]
- },
- "greyskyfilms.com": {
-  "team": "https://greyskyfilms.com/about/team/",
-  "people": [
-   {
-    "n": "Mark Serao",
-    "t": "Founder · Director · Producer"
-   },
-   {
-    "n": "Dana Serao",
-    "t": "Creative Director · Producer"
-   },
-   {
-    "n": "JP Allas",
-    "t": "Executive Producer · Director"
-   },
-   {
-    "n": "Mario Primiano",
-    "t": "Director · Producer"
-   }
-  ]
- },
- "thejvstudio.com": {
-  "team": "https://thejvstudio.com/our-story/",
-  "people": [
-   {
-    "n": "John V. Pinto",
-    "t": "Co-Founder & Executive Producer"
-   },
-   {
-    "n": "Taylor Joachim",
-    "t": "Creative Producer"
-   }
-  ]
- },
- "cuttocreate.com": {
-  "team": "https://cuttocreate.com/team/",
-  "people": [
-   {
-    "n": "Jennifer Costner",
-    "t": "Producer"
-   },
-   {
-    "n": "Danny Beaser",
-    "t": "Producer"
-   },
-   {
-    "n": "Angela Lee",
-    "t": "Producer and Brand Strategist"
-   }
-  ]
- },
- "atlanticpictures.com": {
-  "team": "https://atlanticpictures.com/team/",
-  "people": [
-   {
-    "n": "Sarah Wharton",
-    "t": "Producer"
-   },
-   {
-    "n": "Mary Ann Voskamp",
-    "t": "Senior Producer",
-    "li": "https://www.linkedin.com/in/mary-ann-voskamp-a5479722/"
-   },
-   {
-    "n": "Jerry Liu",
-    "t": "Creative Producer & Graphic Designer",
-    "li": "https://www.linkedin.com/in/jerryzeruiliu/"
-   },
-   {
-    "n": "Roie Karni",
-    "t": "Content Producer",
-    "li": "https://www.linkedin.com/in/roiekarni/"
-   }
-  ]
- },
- "luminoustudios.com": {
-  "team": "https://luminoustudios.com/about/",
-  "people": [
-   {
-    "n": "Sari Arambulo",
-    "t": "Associate Producer"
-   }
-  ]
- },
- "johnnypuetz.com": {
-  "team": "https://www.johnnypuetz.com/team",
-  "people": [
-   {
-    "n": "JP",
-    "t": "Founder and Executive Producer"
-   },
-   {
-    "n": "Mat",
-    "t": "Senior Creative Producer"
-   }
-  ]
- },
- "brazilerostudio.com": {
-  "team": "https://brazilerostudio.com/about/",
-  "people": [
-   {
-    "n": "Val Prijilevsky",
-    "t": "Executive Producer, Founder"
-   },
-   {
-    "n": "Carolina Gurduz Delgado",
-    "t": "Producer"
-   },
-   {
-    "n": "Anna Rojelovscaia",
-    "t": "Producer"
-   }
-  ]
- },
- "transcendententerprise.com": {
-  "team": "https://transcendententerprise.com/team",
-  "people": [
-   {
-    "n": "Corinthia Paul",
-    "t": "Executive Producer"
-   }
-  ]
- },
- "boundlesscreative.com": {
-  "team": "https://boundlesscreative.com/about",
-  "people": [
-   {
-    "n": "Cora Snow",
-    "t": "Producer & Editor"
-   }
-  ]
- },
- "surreel.com": {
-  "team": "https://www.surreel.com/about",
-  "people": [
-   {
-    "n": "Rocky Ziegler",
-    "t": "Producer/Production Designer"
-   },
-   {
-    "n": "Torrey Liddell",
-    "t": "Producer/Director"
-   }
-  ]
- },
- "markcampbellproductions.com": {
-  "team": "https://www.markcampbellproductions.com/about-us",
-  "people": [
-   {
-    "n": "Mark Campbell",
-    "t": "Owner/Producer"
-   }
-  ]
- },
- "skalawag.com": {
-  "team": "https://skalawag.com/about",
-  "people": [
-   {
-    "n": "Monica Lee",
-    "t": "Sr. Creative Producer & Director"
-   },
-   {
-    "n": "Grace Andrews",
-    "t": "Associate Producer & Project Manager"
-   },
-   {
-    "n": "Meghan Shannon",
-    "t": "Producer & Project Manager"
-   }
-  ]
- },
- "video1pro.com": {
-  "team": "https://video1pro.com/about-us/",
-  "people": [
-   {
-    "n": "Irwin Myers",
-    "t": "President/Producer"
-   },
-   {
-    "n": "Michael O’Connell",
-    "t": "Producer/Videographer/Editor"
-   },
-   {
-    "n": "Elvin Yolchiev",
-    "t": "Producer/Videographer/Editor"
-   },
-   {
-    "n": "Jason Herrick",
-    "t": "Producer/Videographer/Editor"
-   },
-   {
-    "n": "Ryan Bedore",
-    "t": "Producer/Videographer/Editor"
-   }
-  ]
- },
- "picturenorth.com": {
-  "team": "https://picturenorth.com/team/",
-  "people": [
-   {
-    "n": "Martin Rodahl",
-    "t": "Founder & Executive Producer"
-   },
-   {
-    "n": "Mac Hedges",
-    "t": "Executive Producer"
-   },
-   {
-    "n": "Neha Datt Schultz",
-    "t": "Executive Producer & Head of Development"
-   },
-   {
-    "n": "Ryan Patrick",
-    "t": "Creative Executive Producer"
-   }
-  ]
- },
- "dailyplanetltd.com": {
-  "team": "https://www.dailyplanetltd.com/meet-the-team-1",
-  "people": [
-   {
-    "n": "Julie Hoffman",
-    "t": "Producer"
-   },
-   {
-    "n": "Amy Stewart",
-    "t": "Producer"
-   }
-  ]
- },
- "forfront.media": {
-  "team": "https://forfront.media/video-production-experts/",
-  "people": [
-   {
-    "n": "Mike Alongi",
-    "t": "Founder / Executive Producer / Director",
-    "li": "https://www.linkedin.com/in/michaelalongi/",
-    "soc": {
-     "instagram": "https://www.instagram.com/forfrontmike/"
-    }
-   },
-   {
-    "n": "Randy Ford",
-    "t": "Producer / Writer",
-    "li": "https://www.linkedin.com/in/randallford1/"
-   }
-  ]
- },
- "realvideo.co": {
-  "team": "https://realvideo.co/real-video-production-company-about/",
-  "people": [
-   {
-    "n": "Ben Wiersma",
-    "t": "Producer"
-   }
-  ]
- },
- "demoduck.com": {
-  "team": "https://demoduck.com/who-we-are/",
-  "people": [
-   {
-    "n": "Tinbit Asfaw",
-    "t": "Producer"
-   },
-   {
-    "n": "Brett Pere",
-    "t": "Producer"
-   },
-   {
-    "n": "Theresa Brooks",
-    "t": "Executive Producer"
-   },
-   {
-    "n": "Marissa Davis",
-    "t": "Producer"
-   }
-  ]
- },
- "raffertyweiss.com": {
-  "team": "https://www.raffertyweiss.com/company/team",
-  "people": [
-   {
-    "n": "Patrick Rafferty",
-    "t": "Owner & Executive Producer",
-    "li": "https://www.linkedin.com/in/raffertyweiss/"
-   },
-   {
-    "n": "Brie Bickmore",
-    "t": "Producer/Editor",
-    "li": "https://www.linkedin.com/in/bikmr/"
-   },
-   {
-    "n": "Jonathan Stein",
-    "t": "Producer/Project Manager",
-    "li": "https://www.linkedin.com/in/jonathanastein/"
-   },
-   {
-    "n": "Nancy Swenton",
-    "t": "Producer & Production Manager"
-   }
-  ]
- },
- "522productions.com": {
-  "team": "https://www.522productions.com/about-us/",
-  "people": [
-   {
-    "n": "Shannon Glassner",
-    "t": "Producer"
-   },
-   {
-    "n": "Cara Harbinger",
-    "t": "Producer"
-   }
-  ]
- },
- "metamer.io": {
-  "team": "https://metamer.io/about",
-  "people": [
-   {
-    "n": "Benjamin Ross",
-    "t": "Founder & Executive Producer"
-   }
-  ]
- },
- "pixeldust.tv": {
-  "team": "https://pixeldust.tv/about/",
-  "people": [
-   {
-    "n": "Elizabeth Andrade",
-    "t": "EVP & Executive Producer"
-   },
-   {
-    "n": "Emily Vitek",
-    "t": "Senior Producer"
-   },
-   {
-    "n": "Diana Moss",
-    "t": "Producer"
-   },
-   {
-    "n": "Whitney Beer-Kerr",
-    "t": "Science Producer"
-   }
-  ]
- },
- "nonagonproductions.com": {
-  "team": "https://www.nonagonproductions.com/aboutus",
-  "people": [
-   {
-    "n": "Mattin Peikari",
-    "t": "Founder & Executive Producer"
-   },
-   {
-    "n": "Adam Roth",
-    "t": "Video Producer"
-   }
-  ]
- },
- "romanmediaworks.com": {
-  "team": "https://romanmediaworks.com/leadership/",
-  "people": [
-   {
-    "n": "Roman A. Holton",
-    "t": "CEO and Executive Producer"
-   },
-   {
-    "n": "Warren Baise",
-    "t": "Producer"
-   }
-  ]
- },
- "newrevmedia.com": {
-  "team": "https://www.newrevmedia.com/about",
-  "people": [
-   {
-    "n": "Felicia Mogavero",
-    "t": "Senior Producer"
-   }
-  ]
- },
- "kaseybrucemedia.com": {
-  "team": "https://kaseybrucemedia.com/our-team",
-  "people": [
-   {
-    "n": "Anna DaMommio",
-    "t": "Lead producer & senior photographer"
-   }
-  ]
- },
- "gorillacreative.com": {
-  "team": "https://www.gorillacreative.com/about",
-  "people": [
-   {
-    "n": "Matt Townley",
-    "t": "Co-Founder & Executive Producer",
-    "li": "https://www.linkedin.com/in/matt-townley/"
-   }
-  ]
- },
- "avocadosandcoconuts.com": {
-  "team": "https://www.avocadosandcoconuts.com/team",
-  "people": [
-   {
-    "n": "Dalia Burde",
-    "t": "Founder + Executive Producer"
-   },
-   {
-    "n": "Jessica Kenney",
-    "t": "Post Producer"
-   }
-  ]
- },
- "thinkfoundry.com": {
-  "team": "https://www.thinkfoundry.com/about",
-  "people": [
-   {
-    "n": "Matt Cross",
-    "t": "Co-Founder, Executive Producer",
-    "li": "https://www.linkedin.com/in/themattcross/",
-    "soc": {
-     "instagram": "https://www.instagram.com/lastnamecross/"
-    }
-   },
-   {
-    "n": "Lex Healy",
-    "t": "Producer & Director"
-   },
-   {
-    "n": "Jove Mandzik",
-    "t": "Producer & DoP"
-   },
-   {
-    "n": "Michael Siegel",
-    "t": "Producer"
-   }
-  ]
- },
- "transparenthouse.com": {
-  "team": "https://www.transparenthouse.com/about",
-  "people": [
-   {
-    "n": "Pavel Burdin",
-    "t": "Senior Producer"
-   },
-   {
-    "n": "Michael Shatilov",
-    "t": "Senior Producer"
-   }
-  ]
- },
- "capitolamedia.com": {
-  "team": "https://www.capitolamedia.com/about",
-  "people": [
-   {
-    "n": "Chris Bunney",
-    "t": "President and Executive Producer"
-   },
-   {
-    "n": "Ben Ellis",
-    "t": "Director, Producer and Editor"
-   },
-   {
-    "n": "Anna Halberg",
-    "t": "Producer and Director"
-   },
-   {
-    "n": "Robin Kincade",
-    "t": "Producer/Director"
-   },
-   {
-    "n": "Darren Dyk",
-    "t": "Director, Producer and Creative Director"
-   }
-  ]
- },
- "stmntstudios.com": {
-  "team": "https://www.stmntstudios.com/about-us",
-  "people": [
-   {
-    "n": "Kimberly Defors",
-    "t": "Producer"
-   },
-   {
-    "n": "Kealani Kitaura",
-    "t": "Line Producer"
-   }
-  ]
- },
- "309productions.com": {
-  "team": "https://www.309productions.com/about",
-  "people": [
-   {
-    "n": "Brooks Thomson",
-    "t": "Producer | Videographer | Photographer"
-   },
-   {
-    "n": "Elli Bock",
-    "t": "Marketing Manager | Producer | Photographer"
-   }
-  ]
- },
- "soundandvisionmedia.com": {
-  "team": "https://www.soundandvisionmedia.com/video-production-team/",
-  "people": [
-   {
-    "n": "Mark Helms",
-    "t": "Owner, Producer, Creative Director"
-   },
-   {
-    "n": "Kevin Bowers",
-    "t": "Producer / Post-Production / Videographer"
-   }
-  ]
- },
- "abovesummit.com": {
-  "team": "https://www.abovesummit.com/about",
-  "people": [
-   {
-    "n": "Annalee Durland-Jones",
-    "t": "Senior Producer + Photographer"
-   }
-  ]
- },
- "newview.media": {
-  "team": "https://www.newview.media/",
-  "people": [
-   {
-    "n": "John Logan",
-    "t": "Executive Producer"
-   },
-   {
-    "n": "Tommy Lam",
-    "t": "Associate Video Producer"
-   }
-  ]
- },
- "skillmanvideogroup.com": {
-  "team": "https://www.skillmanvideogroup.com/about/meet-the-team/",
-  "people": [
-   {
-    "n": "Mike",
-    "t": "Producer, Editor"
-   }
-  ]
- },
- "spotsfilms.com": {
-  "team": "https://www.spotsfilms.com/about",
-  "people": [
-   {
-    "n": "Scott Knollenberg",
-    "t": "Executive Producer"
-   }
-  ]
- },
- "theideastudio.co": {
-  "team": "https://www.theideastudio.co/who-we-are",
-  "people": [
-   {
-    "n": "Todd Pringle",
-    "t": "Founder, CCO · Director/Producer"
-   },
-   {
-    "n": "Tim Suggs",
-    "t": "Co-Founder, CSO · Executive Producer"
-   },
-   {
-    "n": "Kevin Greene",
-    "t": "Producer & Writer"
-   }
-  ]
- },
- "juicefactorymedia.com": {
-  "team": "https://www.juicefactorymedia.com/about",
-  "people": [
-   {
-    "n": "Ben Martin",
-    "t": "Director // Producer"
-   },
-   {
-    "n": "John Roche",
-    "t": "Director // Producer"
-   }
-  ]
- },
- "dhdfilms.com": {
-  "team": "https://dhdfilms.com/about/",
-  "people": [
-   {
-    "n": "Kelli Ann Pistokache",
-    "t": "Senior Producer"
-   }
-  ]
- },
- "pfmedia.net": {
-  "team": "https://www.pfmedia.net/contact",
-  "people": [
-   {
-    "n": "Juan Garcia",
-    "t": "Creative Producer"
-   },
-   {
-    "n": "Alyx Soard",
-    "t": "Creative Producer"
-   },
-   {
-    "n": "Shreyans Shah",
-    "t": "Executive Producer"
-   }
-  ]
- }
+  "_checked": "December 18, 2026",
+  "digitalbrew.com": {
+    "team": "https://www.digitalbrew.com/who-we-are/",
+    "people": [
+      {
+        "n": "Kathleen Uridel",
+        "t": "Producer"
+      }
+    ]
+  },
+  "lavamedia.us": {
+    "team": "https://www.lavamedia.us/aboutlava",
+    "people": [
+      {
+        "n": "Sergey Rodin",
+        "t": "General Producer",
+        "li": "https://www.linkedin.com/in/rodin-sergey/",
+        "soc": {
+          "youtube": "https://www.youtube.com/@RodinSergey",
+          "threads": "https://www.threads.com/@iamrodinsergey"
+        }
+      },
+      {
+        "n": "Kseniia Golub",
+        "t": "Senior Video Producer & Project Manager"
+      },
+      {
+        "n": "Scott Thompson",
+        "t": "Lead Scriptwriter & Video Producer"
+      }
+    ]
+  },
+  "bottlerocketmedia.net": {
+    "team": "https://bottlerocketmedia.net/our-team/",
+    "people": [
+      {
+        "n": "Dan Fisher",
+        "t": "Principal, Executive Producer, Director"
+      },
+      {
+        "n": "Brett Singer",
+        "t": "Principal, Executive Producer"
+      },
+      {
+        "n": "Kerry Ware",
+        "t": "Executive Producer"
+      },
+      {
+        "n": "Michelle Niemiec",
+        "t": "Post Producer"
+      }
+    ]
+  },
+  "openlightfilms.com": {
+    "team": "https://www.openlightfilms.com/about/",
+    "people": [
+      {
+        "n": "Kyle Henry",
+        "t": "Founder / CEO / Executive Producer"
+      },
+      {
+        "n": "Margot Moore",
+        "t": "Senior Producer"
+      },
+      {
+        "n": "Josh Zup",
+        "t": "Post Production Producer"
+      }
+    ]
+  },
+  "brandefy.com": {
+    "team": "https://brandefy.com/about/",
+    "people": [
+      {
+        "n": "Marton Varo",
+        "t": "Founder, CEO & Executive Producer"
+      }
+    ]
+  },
+  "storyfarm.com": {
+    "team": "https://storyfarm.com/about-us/our-team/",
+    "people": [
+      {
+        "n": "Dan Gerlach",
+        "t": "Partner, Producer"
+      },
+      {
+        "n": "Melissa LaMartina",
+        "t": "Senior Producer, Director"
+      }
+    ]
+  },
+  "sandwich.co": {
+    "team": "https://sandwich.co/about/",
+    "people": [
+      {
+        "n": "Nichole Luna",
+        "t": "Producer / Production Manager"
+      }
+    ]
+  },
+  "alchemycreative.tv": {
+    "team": "https://www.alchemycreative.tv/about",
+    "people": [
+      {
+        "n": "Dan Mansfield",
+        "t": "Senior Producer"
+      }
+    ]
+  },
+  "greyskyfilms.com": {
+    "team": "https://greyskyfilms.com/about/team/",
+    "people": [
+      {
+        "n": "Mark Serao",
+        "t": "Founder · Director · Producer"
+      },
+      {
+        "n": "Dana Serao",
+        "t": "Creative Director · Producer"
+      },
+      {
+        "n": "JP Allas",
+        "t": "Executive Producer · Director"
+      },
+      {
+        "n": "Mario Primiano",
+        "t": "Director · Producer"
+      }
+    ]
+  },
+  "thejvstudio.com": {
+    "team": "https://thejvstudio.com/our-story/",
+    "people": [
+      {
+        "n": "John V. Pinto",
+        "t": "Co-Founder & Executive Producer"
+      },
+      {
+        "n": "Taylor Joachim",
+        "t": "Creative Producer"
+      }
+    ]
+  },
+  "cuttocreate.com": {
+    "team": "https://cuttocreate.com/team/",
+    "people": [
+      {
+        "n": "Jennifer Costner",
+        "t": "Producer"
+      },
+      {
+        "n": "Danny Beaser",
+        "t": "Producer"
+      },
+      {
+        "n": "Angela Lee",
+        "t": "Producer and Brand Strategist"
+      }
+    ]
+  },
+  "atlanticpictures.com": {
+    "team": "https://atlanticpictures.com/team/",
+    "people": [
+      {
+        "n": "Sarah Wharton",
+        "t": "Producer"
+      },
+      {
+        "n": "Mary Ann Voskamp",
+        "t": "Senior Producer",
+        "li": "https://www.linkedin.com/in/mary-ann-voskamp-a5479722/"
+      },
+      {
+        "n": "Jerry Liu",
+        "t": "Creative Producer & Graphic Designer",
+        "li": "https://www.linkedin.com/in/jerryzeruiliu/"
+      },
+      {
+        "n": "Roie Karni",
+        "t": "Content Producer",
+        "li": "https://www.linkedin.com/in/roiekarni/"
+      }
+    ]
+  },
+  "luminoustudios.com": {
+    "team": "https://luminoustudios.com/about/",
+    "people": [
+      {
+        "n": "Sari Arambulo",
+        "t": "Associate Producer"
+      }
+    ]
+  },
+  "johnnypuetz.com": {
+    "team": "https://www.johnnypuetz.com/team",
+    "people": [
+      {
+        "n": "JP",
+        "t": "Founder and Executive Producer"
+      },
+      {
+        "n": "Mat",
+        "t": "Senior Creative Producer"
+      }
+    ]
+  },
+  "brazilerostudio.com": {
+    "team": "https://brazilerostudio.com/about/",
+    "people": [
+      {
+        "n": "Val Prijilevsky",
+        "t": "Executive Producer, Founder"
+      },
+      {
+        "n": "Carolina Gurduz Delgado",
+        "t": "Producer"
+      },
+      {
+        "n": "Anna Rojelovscaia",
+        "t": "Producer"
+      }
+    ]
+  },
+  "transcendententerprise.com": {
+    "team": "https://transcendententerprise.com/team",
+    "people": [
+      {
+        "n": "Corinthia Paul",
+        "t": "Executive Producer"
+      }
+    ]
+  },
+  "boundlesscreative.com": {
+    "team": "https://boundlesscreative.com/about",
+    "people": [
+      {
+        "n": "Cora Snow",
+        "t": "Producer & Editor"
+      }
+    ]
+  },
+  "surreel.com": {
+    "team": "https://www.surreel.com/about",
+    "people": [
+      {
+        "n": "Rocky Ziegler",
+        "t": "Producer/Production Designer"
+      },
+      {
+        "n": "Torrey Liddell",
+        "t": "Producer/Director"
+      }
+    ]
+  },
+  "markcampbellproductions.com": {
+    "team": "https://www.markcampbellproductions.com/about-us",
+    "people": [
+      {
+        "n": "Mark Campbell",
+        "t": "Owner/Producer"
+      }
+    ]
+  },
+  "skalawag.com": {
+    "team": "https://skalawag.com/about",
+    "people": [
+      {
+        "n": "Monica Lee",
+        "t": "Sr. Creative Producer & Director"
+      },
+      {
+        "n": "Grace Andrews",
+        "t": "Associate Producer & Project Manager"
+      },
+      {
+        "n": "Meghan Shannon",
+        "t": "Producer & Project Manager"
+      }
+    ]
+  },
+  "video1pro.com": {
+    "team": "https://video1pro.com/about-us/",
+    "people": [
+      {
+        "n": "Irwin Myers",
+        "t": "President/Producer"
+      },
+      {
+        "n": "Michael O’Connell",
+        "t": "Producer/Videographer/Editor"
+      },
+      {
+        "n": "Elvin Yolchiev",
+        "t": "Producer/Videographer/Editor"
+      },
+      {
+        "n": "Jason Herrick",
+        "t": "Producer/Videographer/Editor"
+      },
+      {
+        "n": "Ryan Bedore",
+        "t": "Producer/Videographer/Editor"
+      }
+    ]
+  },
+  "picturenorth.com": {
+    "team": "https://picturenorth.com/team/",
+    "people": [
+      {
+        "n": "Martin Rodahl",
+        "t": "Founder & Executive Producer"
+      },
+      {
+        "n": "Mac Hedges",
+        "t": "Executive Producer"
+      },
+      {
+        "n": "Neha Datt Schultz",
+        "t": "Executive Producer & Head of Development"
+      },
+      {
+        "n": "Ryan Patrick",
+        "t": "Creative Executive Producer"
+      }
+    ]
+  },
+  "dailyplanetltd.com": {
+    "team": "https://www.dailyplanetltd.com/meet-the-team-1",
+    "people": [
+      {
+        "n": "Julie Hoffman",
+        "t": "Producer"
+      },
+      {
+        "n": "Amy Stewart",
+        "t": "Producer"
+      }
+    ]
+  },
+  "forfront.media": {
+    "team": "https://forfront.media/video-production-experts/",
+    "people": [
+      {
+        "n": "Mike Alongi",
+        "t": "Founder / Executive Producer / Director",
+        "li": "https://www.linkedin.com/in/michaelalongi/",
+        "soc": {
+          "instagram": "https://www.instagram.com/forfrontmike/"
+        }
+      },
+      {
+        "n": "Randy Ford",
+        "t": "Producer / Writer",
+        "li": "https://www.linkedin.com/in/randallford1/"
+      }
+    ]
+  },
+  "realvideo.co": {
+    "team": "https://realvideo.co/real-video-production-company-about/",
+    "people": [
+      {
+        "n": "Ben Wiersma",
+        "t": "Producer"
+      }
+    ]
+  },
+  "demoduck.com": {
+    "team": "https://demoduck.com/who-we-are/",
+    "people": [
+      {
+        "n": "Tinbit Asfaw",
+        "t": "Producer"
+      },
+      {
+        "n": "Brett Pere",
+        "t": "Producer"
+      },
+      {
+        "n": "Theresa Brooks",
+        "t": "Executive Producer"
+      },
+      {
+        "n": "Marissa Davis",
+        "t": "Producer"
+      }
+    ]
+  },
+  "raffertyweiss.com": {
+    "team": "https://www.raffertyweiss.com/company/team",
+    "people": [
+      {
+        "n": "Patrick Rafferty",
+        "t": "Owner & Executive Producer",
+        "li": "https://www.linkedin.com/in/raffertyweiss/"
+      },
+      {
+        "n": "Brie Bickmore",
+        "t": "Producer/Editor",
+        "li": "https://www.linkedin.com/in/bikmr/"
+      },
+      {
+        "n": "Jonathan Stein",
+        "t": "Producer/Project Manager",
+        "li": "https://www.linkedin.com/in/jonathanastein/"
+      },
+      {
+        "n": "Nancy Swenton",
+        "t": "Producer & Production Manager"
+      }
+    ]
+  },
+  "522productions.com": {
+    "team": "https://www.522productions.com/about-us/",
+    "people": [
+      {
+        "n": "Shannon Glassner",
+        "t": "Producer"
+      },
+      {
+        "n": "Cara Harbinger",
+        "t": "Producer"
+      }
+    ]
+  },
+  "metamer.io": {
+    "team": "https://metamer.io/about",
+    "people": [
+      {
+        "n": "Benjamin Ross",
+        "t": "Founder & Executive Producer"
+      }
+    ]
+  },
+  "pixeldust.tv": {
+    "team": "https://pixeldust.tv/about/",
+    "people": [
+      {
+        "n": "Elizabeth Andrade",
+        "t": "EVP & Executive Producer"
+      },
+      {
+        "n": "Emily Vitek",
+        "t": "Senior Producer"
+      },
+      {
+        "n": "Diana Moss",
+        "t": "Producer"
+      },
+      {
+        "n": "Whitney Beer-Kerr",
+        "t": "Science Producer"
+      }
+    ]
+  },
+  "nonagonproductions.com": {
+    "team": "https://www.nonagonproductions.com/aboutus",
+    "people": [
+      {
+        "n": "Mattin Peikari",
+        "t": "Founder & Executive Producer"
+      },
+      {
+        "n": "Adam Roth",
+        "t": "Video Producer"
+      }
+    ]
+  },
+  "romanmediaworks.com": {
+    "team": "https://romanmediaworks.com/leadership/",
+    "people": [
+      {
+        "n": "Roman A. Holton",
+        "t": "CEO and Executive Producer"
+      },
+      {
+        "n": "Warren Baise",
+        "t": "Producer"
+      }
+    ]
+  },
+  "newrevmedia.com": {
+    "team": "https://www.newrevmedia.com/about",
+    "people": [
+      {
+        "n": "Felicia Mogavero",
+        "t": "Senior Producer"
+      }
+    ]
+  },
+  "kaseybrucemedia.com": {
+    "team": "https://kaseybrucemedia.com/our-team",
+    "people": [
+      {
+        "n": "Anna DaMommio",
+        "t": "Lead producer & senior photographer"
+      }
+    ]
+  },
+  "gorillacreative.com": {
+    "team": "https://www.gorillacreative.com/about",
+    "people": [
+      {
+        "n": "Matt Townley",
+        "t": "Co-Founder & Executive Producer",
+        "li": "https://www.linkedin.com/in/matt-townley/"
+      }
+    ]
+  },
+  "avocadosandcoconuts.com": {
+    "team": "https://www.avocadosandcoconuts.com/team",
+    "people": [
+      {
+        "n": "Dalia Burde",
+        "t": "Founder + Executive Producer"
+      },
+      {
+        "n": "Jessica Kenney",
+        "t": "Post Producer"
+      }
+    ]
+  },
+  "thinkfoundry.com": {
+    "team": "https://www.thinkfoundry.com/about",
+    "people": [
+      {
+        "n": "Matt Cross",
+        "t": "Co-Founder, Executive Producer",
+        "li": "https://www.linkedin.com/in/themattcross/",
+        "soc": {
+          "instagram": "https://www.instagram.com/lastnamecross/"
+        }
+      },
+      {
+        "n": "Lex Healy",
+        "t": "Producer & Director"
+      },
+      {
+        "n": "Jove Mandzik",
+        "t": "Producer & DoP"
+      },
+      {
+        "n": "Michael Siegel",
+        "t": "Producer"
+      }
+    ]
+  },
+  "transparenthouse.com": {
+    "team": "https://www.transparenthouse.com/about",
+    "people": [
+      {
+        "n": "Pavel Burdin",
+        "t": "Senior Producer"
+      },
+      {
+        "n": "Michael Shatilov",
+        "t": "Senior Producer"
+      }
+    ]
+  },
+  "capitolamedia.com": {
+    "team": "https://www.capitolamedia.com/about",
+    "people": [
+      {
+        "n": "Chris Bunney",
+        "t": "President and Executive Producer"
+      },
+      {
+        "n": "Ben Ellis",
+        "t": "Director, Producer and Editor"
+      },
+      {
+        "n": "Anna Halberg",
+        "t": "Producer and Director"
+      },
+      {
+        "n": "Robin Kincade",
+        "t": "Producer/Director"
+      },
+      {
+        "n": "Darren Dyk",
+        "t": "Director, Producer and Creative Director"
+      }
+    ]
+  },
+  "stmntstudios.com": {
+    "team": "https://www.stmntstudios.com/about-us",
+    "people": [
+      {
+        "n": "Kimberly Defors",
+        "t": "Producer"
+      },
+      {
+        "n": "Kealani Kitaura",
+        "t": "Line Producer"
+      }
+    ]
+  },
+  "309productions.com": {
+    "team": "https://www.309productions.com/about",
+    "people": [
+      {
+        "n": "Brooks Thomson",
+        "t": "Producer | Videographer | Photographer"
+      },
+      {
+        "n": "Elli Bock",
+        "t": "Marketing Manager | Producer | Photographer"
+      }
+    ]
+  },
+  "soundandvisionmedia.com": {
+    "team": "https://www.soundandvisionmedia.com/video-production-team/",
+    "people": [
+      {
+        "n": "Mark Helms",
+        "t": "Owner, Producer, Creative Director"
+      },
+      {
+        "n": "Kevin Bowers",
+        "t": "Producer / Post-Production / Videographer"
+      }
+    ]
+  },
+  "abovesummit.com": {
+    "team": "https://www.abovesummit.com/about",
+    "people": [
+      {
+        "n": "Annalee Durland-Jones",
+        "t": "Senior Producer + Photographer"
+      }
+    ]
+  },
+  "newview.media": {
+    "team": "https://www.newview.media/",
+    "people": [
+      {
+        "n": "John Logan",
+        "t": "Executive Producer"
+      },
+      {
+        "n": "Tommy Lam",
+        "t": "Associate Video Producer"
+      }
+    ]
+  },
+  "skillmanvideogroup.com": {
+    "team": "https://www.skillmanvideogroup.com/about/meet-the-team/",
+    "people": [
+      {
+        "n": "Mike",
+        "t": "Producer, Editor"
+      }
+    ]
+  },
+  "spotsfilms.com": {
+    "team": "https://www.spotsfilms.com/about",
+    "people": [
+      {
+        "n": "Scott Knollenberg",
+        "t": "Executive Producer"
+      }
+    ]
+  },
+  "theideastudio.co": {
+    "team": "https://www.theideastudio.co/who-we-are",
+    "people": [
+      {
+        "n": "Todd Pringle",
+        "t": "Founder, CCO · Director/Producer"
+      },
+      {
+        "n": "Tim Suggs",
+        "t": "Co-Founder, CSO · Executive Producer"
+      },
+      {
+        "n": "Kevin Greene",
+        "t": "Producer & Writer"
+      }
+    ]
+  },
+  "juicefactorymedia.com": {
+    "team": "https://www.juicefactorymedia.com/about",
+    "people": [
+      {
+        "n": "Ben Martin",
+        "t": "Director // Producer"
+      },
+      {
+        "n": "John Roche",
+        "t": "Director // Producer"
+      }
+    ]
+  },
+  "dhdfilms.com": {
+    "team": "https://dhdfilms.com/about/",
+    "people": [
+      {
+        "n": "Kelli Ann Pistokache",
+        "t": "Senior Producer"
+      }
+    ]
+  },
+  "pfmedia.net": {
+    "team": "https://www.pfmedia.net/contact",
+    "people": [
+      {
+        "n": "Juan Garcia",
+        "t": "Creative Producer"
+      },
+      {
+        "n": "Alyx Soard",
+        "t": "Creative Producer"
+      },
+      {
+        "n": "Shreyans Shah",
+        "t": "Executive Producer"
+      }
+    ]
+  },
+  "newevolutionvideoproduction.com": {
+    "team": "https://newevolutionvideoproduction.com/about/",
+    "people": [
+      {
+        "n": "Richard Tiland",
+        "t": "Creative Director & Executive Producer"
+      },
+      {
+        "n": "Enrique Unzueta",
+        "t": "Producer / Director"
+      }
+    ]
+  },
+  "bluebarncreative.com": {
+    "team": "https://bluebarncreative.com/team",
+    "people": [
+      {
+        "n": "Stephen Alberts",
+        "t": "Co-Founder, Director of Photography & Producer"
+      },
+      {
+        "n": "Carlos Foster",
+        "t": "Co-Founder, Creative Manager & Producer"
+      }
+    ]
+  },
+  "minivanproductions.com": {
+    "team": "https://www.minivanproductions.com/the-van",
+    "people": [
+      {
+        "n": "Jaime Loeza",
+        "t": "Producer"
+      }
+    ]
+  },
+  "aorafilms.io": {
+    "team": "https://aorafilms.io/our-team/",
+    "people": [
+      {
+        "n": "Camila Badaro",
+        "t": "Photographer & Producer"
+      }
+    ]
+  }
 }

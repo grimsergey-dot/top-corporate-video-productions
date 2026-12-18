@@ -6253,5 +6253,523 @@
     "best": []
    }
   ]
+ },
+ "san-diego": {
+  "name": "San Diego",
+  "n": 7,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "New Evolution Video",
+    "u": "https://newevolutionvideoproduction.com/",
+    "d": "newevolutionvideoproduction.com",
+    "r": 1,
+    "s": "81.4",
+    "e": true,
+    "city": "Sorrento Valley",
+    "kind": "Corporate + brand video",
+    "tag": "Corporate, product and testimonial video for San Diego tech, healthcare and professional-services firms",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1049043074",
+     "th": "https://i.vimeocdn.com/video/1973300016-bb8f41ea4b4617733ab6ce5d21b9837cf5011b2d8f2a3d15d57d312013c85cb8-d_640",
+     "t": "New Evolution Video - Showreel 2025",
+     "u": "https://vimeo.com/1049043074",
+     "pl": "vimeo",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1175251831",
+      "th": "https://i.vimeocdn.com/video/2136034289-e7dc04c858b1bf19ac63d1d5814ba57feede8da4d972150e089cd7efc2c81d05-d_640",
+      "t": "Hologic - Science of Sure - Women's Health",
+      "u": "https://vimeo.com/1175251831",
+      "pl": "vimeo",
+      "c": "Hologic",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1230174114",
+      "th": "https://i.vimeocdn.com/video/2205014622-12218042f3f4fb9e4067e84d054b61ed099c4c2bd8d8486e3e1d3ceb9ae969f7-d_640",
+      "t": "Lewis Brisbois - Masterclass Series Overview",
+      "u": "https://vimeo.com/1230174114",
+      "pl": "vimeo",
+      "c": "Lewis Brisbois",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/931190628",
+      "th": "https://i.vimeocdn.com/video/1828265566-4fa4de582828ad974c534c1d794957b3b214b0410396357275a87baafa2a6046-d_640",
+      "t": "Qcells - 2024 Promo",
+      "u": "https://vimeo.com/931190628",
+      "pl": "vimeo",
+      "c": "Qcells",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1126023831",
+      "th": "https://i.vimeocdn.com/video/2068337867-86a8c8b270074590453f8e42ed508661d668bf4e1e416919c9e359bbf6e999a8-d_640",
+      "t": "Netradyne - Tom R1",
+      "u": "https://vimeo.com/1126023831",
+      "pl": "vimeo",
+      "c": "Netradyne",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1236366420",
+      "th": "https://i.vimeocdn.com/video/2212852667-23e1e22a2a309864e4e5558394e1eb20c7ffc2bee186968fb5f008a308f41309-d_640",
+      "t": "Cloudbeds - Case Study",
+      "u": "https://vimeo.com/1236366420",
+      "pl": "vimeo",
+      "c": "Cloudbeds",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Blue Barn Creative",
+    "u": "https://bluebarncreative.com/",
+    "d": "bluebarncreative.com",
+    "r": 2,
+    "s": "77.5",
+    "e": true,
+    "city": "Mission Hills",
+    "kind": "Brand films + events",
+    "tag": "Brand films, customer stories and event highlight films, plus crews for hire",
+    "band": "Strong group",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1007105826",
+      "th": "https://i.vimeocdn.com/video/1923928501-9da197208269cdcba35135fc7c6fcb9c6baaf052a0fadd7f647360a0795128b4-d_640",
+      "t": "San Diego Symphony Part 1: Rafael Payare",
+      "u": "https://vimeo.com/1007105826",
+      "pl": "vimeo",
+      "c": "San Diego Symphony",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1163733208",
+      "th": "https://i.vimeocdn.com/video/2120066403-382c6f37064acb3d78f629154896541ee37701722ece7e0027abfdd1d1d09dde-d_640",
+      "t": "Manscaped Beard Hedger Tutorial",
+      "u": "https://vimeo.com/1163733208",
+      "pl": "vimeo",
+      "c": "Manscaped",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1223808205",
+      "th": "https://i.vimeocdn.com/video/2197123884-bf58c284ce0fa011e6187933a03a11a212872237cd2a97159f23aa017683b2e9-d_640",
+      "t": "AACSB Framework",
+      "u": "https://vimeo.com/1223808205",
+      "pl": "vimeo",
+      "c": "AACSB",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1138766625",
+      "th": "https://i.vimeocdn.com/video/2085205154-5038940375bfb4b6af74b99652a2c35eb030038a0fbc13cbce68fe51ff9c4b75-d_640",
+      "t": "SmartSimple ELEVATE Event Highlight Film",
+      "u": "https://vimeo.com/1138766625",
+      "pl": "vimeo",
+      "c": "SmartSimple",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/952119613",
+      "th": "https://i.vimeocdn.com/video/1861631879-f230c7a3e9e2ea57b356336bbb52ba682b8d939c16ac67a98d2e75c4048506bb-d_640",
+      "t": "Affirmed Housing - ShoreLINE",
+      "u": "https://vimeo.com/952119613",
+      "pl": "vimeo",
+      "c": "Affirmed Housing",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "Minivan Productions",
+    "u": "https://www.minivanproductions.com/",
+    "d": "minivanproductions.com",
+    "r": 3,
+    "s": "75.8",
+    "e": true,
+    "city": "Old Town",
+    "kind": "Brand + commercial content",
+    "tag": "Brand anthems, product commercials and testimony films from a boutique crew based in Old Town",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1145744318",
+     "th": "https://i.vimeocdn.com/video/2094854933-f64c953a80bdcae26b00aabaeef9bef41c9610419ea47d1c3ab6948a309f7804-d_640",
+     "t": "Show Reel 2026",
+     "u": "https://vimeo.com/1145744318",
+     "pl": "vimeo",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1146093246",
+      "th": "https://i.vimeocdn.com/video/2095740170-853a0f3ec1317a3cd8d2df329b8835eb2ee805c084b3ae9237156f8467d73a97-d_640",
+      "t": "Thermos",
+      "u": "https://vimeo.com/1146093246",
+      "pl": "vimeo",
+      "c": "Thermos",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1124274541",
+      "th": "https://i.vimeocdn.com/video/2066089138-55e98c06eeb1e7736da5f8c58a253f31db6fb693e5beea0e2d771325a2cd2773-d_640",
+      "t": "Movado Probe Ad",
+      "u": "https://vimeo.com/1124274541",
+      "pl": "vimeo",
+      "c": "Movado",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1145777417",
+      "th": "https://i.vimeocdn.com/video/2094887760-89b5fc55eb3a9e282b809913fe34e7eecbada8e3ea42c74a833042ca585bef98-d_640",
+      "t": "Zeta Demo Walkthrough",
+      "u": "https://vimeo.com/1145777417",
+      "pl": "vimeo",
+      "c": "Zeta Global",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1227880069",
+      "th": "https://i.vimeocdn.com/video/2202211181-3c40733ee343d404c29f7be5883221ec77ff8c5b508a485d43f69a4d832931a2-d_640",
+      "t": "Irvine Company Demo",
+      "u": "https://vimeo.com/1227880069",
+      "pl": "vimeo",
+      "c": "Irvine Company",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1066751759",
+      "th": "https://i.vimeocdn.com/video/1994537310-8f8fc84eddf30055a302919006e5c31e9f2adc7f5f12d9dd9ec7229059cc26a3-d_640",
+      "t": "For People, Not for Profit | Mission Fed",
+      "u": "https://vimeo.com/1066751759",
+      "pl": "vimeo",
+      "c": "Mission Fed",
+      "y": 2025
+     }
+    ]
+   },
+   {
+    "n": "Pure Cinema",
+    "u": "https://www.purecinema.tv/",
+    "d": "purecinema.tv",
+    "r": 4,
+    "s": "66.9",
+    "e": true,
+    "city": "East Village",
+    "kind": "Commercials + brand films",
+    "tag": "Commercials, brand films and corporate content for agencies and national brands",
+    "band": "Also qualified",
+    "reel": null,
+    "best": []
+   },
+   {
+    "n": "Aora Films",
+    "u": "https://aorafilms.io/",
+    "d": "aorafilms.io",
+    "r": 5,
+    "s": "64.4",
+    "e": true,
+    "city": "Downtown",
+    "kind": "Brand films + event films",
+    "tag": "Brand, product and trade-show films for travel, food and industrial brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/xNLStsMAgSQ",
+     "th": "https://i.ytimg.com/vi/xNLStsMAgSQ/hqdefault.jpg",
+     "t": "Aora Films Reel",
+     "u": "https://www.youtube.com/watch?v=xNLStsMAgSQ",
+     "pl": "youtube",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/QbUj3c9EtHo",
+      "th": "https://i.ytimg.com/vi/QbUj3c9EtHo/hqdefault.jpg",
+      "t": "Clear Sky Resorts, Grand Canyon",
+      "u": "https://www.youtube.com/watch?v=QbUj3c9EtHo",
+      "pl": "youtube",
+      "c": "Clear Sky Resorts",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/daMpGW5wIgk",
+      "th": "https://i.ytimg.com/vi/daMpGW5wIgk/hqdefault.jpg",
+      "t": "SCANIA - Germany (IAA Transportation)",
+      "u": "https://www.youtube.com/watch?v=daMpGW5wIgk",
+      "pl": "youtube",
+      "c": "ASSOBRASC / Scania",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/w5JQb2BJrfk",
+      "th": "https://i.ytimg.com/vi/w5JQb2BJrfk/hqdefault.jpg",
+      "t": "MORIN New Facility - by Kingspan",
+      "u": "https://www.youtube.com/watch?v=w5JQb2BJrfk",
+      "pl": "youtube",
+      "c": "Kingspan",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/H6Hq6bqm124",
+      "th": "https://i.ytimg.com/vi/H6Hq6bqm124/hqdefault.jpg",
+      "t": "Brex Summer Release",
+      "u": "https://www.youtube.com/watch?v=H6Hq6bqm124",
+      "pl": "youtube",
+      "c": "Brex",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/reFiZGxTuyo",
+      "th": "https://i.ytimg.com/vi/reFiZGxTuyo/hqdefault.jpg",
+      "t": "Design Institute of San Diego - Hero Brand Film",
+      "u": "https://www.youtube.com/watch?v=reFiZGxTuyo",
+      "pl": "youtube",
+      "c": "Design Institute of San Diego",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Outtake Media",
+    "u": "https://outtakemedia.com/",
+    "d": "outtakemedia.com",
+    "r": 6,
+    "s": "64.2",
+    "e": true,
+    "city": "Barrio Logan",
+    "kind": "Documentary + commercial",
+    "tag": "Short documentaries, commercials and event films for brands, hospitals and nonprofits",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1229436227",
+     "th": "https://i.vimeocdn.com/video/2204094430-8683c1b5f98c9dcfab6bf13a314ce027c2931260b9ecb9a3941656bcd76790be-d_640",
+     "t": "Outtake Media Reel 2026",
+     "u": "https://vimeo.com/1229436227",
+     "pl": "vimeo",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1108746602",
+      "th": "https://i.vimeocdn.com/video/2179812495-1228b5cc9581a779f90966171ec7aec01c89b382eb0b96ae086e73b54cde1249-d_640",
+      "t": "Qualcomm | Podcast Trailer",
+      "u": "https://vimeo.com/1108746602",
+      "pl": "vimeo",
+      "c": "Qualcomm",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1143318825",
+      "th": "https://i.vimeocdn.com/video/2091465429-6ca30a2478b641d781443f786645a666e94ae7cb1db0e60863b345ead0f88556-d_640",
+      "t": "Rady Children's Health | Population Health",
+      "u": "https://vimeo.com/1143318825",
+      "pl": "vimeo",
+      "c": "Rady Children's Health",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1142497594",
+      "th": "https://i.vimeocdn.com/video/2090275848-ed5bab5713a939e0921112b9fe0f7b2413a322edf0d067882dde4b9c75e9ba2b-d_640",
+      "t": "Glossier | Commercial",
+      "u": "https://vimeo.com/1142497594",
+      "pl": "vimeo",
+      "c": "Glossier",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1108745986",
+      "th": "https://i.vimeocdn.com/video/2046081172-7aec04371456c4b22d9db84daa5a27fdf5afef438de5572f04199e348f12affa-d_640",
+      "t": "Univision | Poison Control",
+      "u": "https://vimeo.com/1108745986",
+      "pl": "vimeo",
+      "c": "Univision",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1210036430",
+      "th": "https://i.vimeocdn.com/video/2187967089-d2c5f74e675412f7076a3ffa201380d12934fc956cb24e49ba0fb27cc729723c-d_640",
+      "t": "Chicano Federation | Short Doc",
+      "u": "https://vimeo.com/1210036430",
+      "pl": "vimeo",
+      "c": "Chicano Federation",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Artista Ent",
+    "u": "https://www.artistaent.com/",
+    "d": "artistaent.com",
+    "r": 7,
+    "s": "40.4",
+    "e": false,
+    "city": "Miramar",
+    "kind": "Performance + social ads",
+    "tag": "Paid-social, UGC and launch commercials for consumer and wellness brands",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1189513043",
+     "th": "https://i.vimeocdn.com/video/2154045754-e8670ead280ee77055aeacb5363d1bece06b7fcf23baf5c421997fd22ce2b89f-d_640",
+     "t": "Video Reel Highlight 2026 Artista Ent",
+     "u": "https://vimeo.com/1189513043",
+     "pl": "vimeo",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1096411561",
+      "th": "https://i.vimeocdn.com/video/2030470992-c86bcf2d34fd4e9efb829d7e387ea9dfd1e28ad453531b5802678a5eaabb41e7-d_640",
+      "t": "Fathers Day Ad Campaign DryWater",
+      "u": "https://vimeo.com/1096411561",
+      "pl": "vimeo",
+      "c": "DryWater",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1187148842",
+      "th": "https://i.vimeocdn.com/video/2187232188-3b7e23066f5e0bda96ab7276ddf902e31d0b3f5a903288f968aea7bdd3ec816a-d_640",
+      "t": "Walgreens DryWater Launch Tennis Video",
+      "u": "https://vimeo.com/1187148842",
+      "pl": "vimeo",
+      "c": "DryWater",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1255680384",
+      "th": "https://i.vimeocdn.com/video/2238039905-e8348ac54f1dc539a7e436f09d592bf25ced71912e1cbc2ef27521b592d9ac30-d_640",
+      "t": "Mornings with AvoKind Commercial",
+      "u": "https://vimeo.com/1255680384",
+      "pl": "vimeo",
+      "c": "AvoKind",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1244485233",
+      "th": "https://i.vimeocdn.com/video/2223271976-72ba06e56319aa6fe2f64f5ec3c7b951175088cc84ee020f9755cab75b650180-d_640",
+      "t": "Social Gathering Skinny Straws Commercial",
+      "u": "https://vimeo.com/1244485233",
+      "pl": "vimeo",
+      "c": "Skinny Straws",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1096414896",
+      "th": "https://i.vimeocdn.com/video/2030475181-50d97097de11cdeeeecef84b09ba592874f10ceb11d28bdcce4d2f9fe0454428-d_640",
+      "t": "Cellev8 Commercial with Andre Reed",
+      "u": "https://vimeo.com/1096414896",
+      "pl": "vimeo",
+      "c": "Cellev8",
+      "y": 2025
+     }
+    ]
+   }
+  ]
  }
 }

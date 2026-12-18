@@ -12,7 +12,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 OUT = os.path.join(os.path.dirname(__file__), 'studios.json')
 TOP20 = os.path.join(os.path.dirname(__file__), 'top20_kv.json')  # domain -> in brief KV
 CITIES = [('new-york', 'New York City'), ('chicago', 'Chicago'), ('washington-dc', 'Washington, DC'),
-          ('san-francisco', 'San Francisco'), ('boston', 'Boston'), ('atlanta', 'Atlanta'), ('dallas', 'Dallas')]
+          ('san-francisco', 'San Francisco'), ('boston', 'Boston'), ('atlanta', 'Atlanta'), ('dallas', 'Dallas'), ('san-diego', 'San Diego')]
 
 
 def U(s):

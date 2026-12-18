@@ -288,7 +288,42 @@ def dallas():
     b.append(path(f'M0,{G+16} C 300,{G+4} 640,{G+24} 960,{G+12} S 1320,{G+6} {W},{G+18} L{W},{H} L0,{H} Z',C['ink']))
     return wrap(''.join(b),(1060,70,40))
 
+def sandiego():
+    import math as m
+    b=[]; G=292
+    b.append(generic(71,G,C['far'],60,150,26,60,x0=300,x1=1100))
+    b.append(generic(72,G,C['mid'],40,120,24,54,x0=300,x1=1100,win=C['win'],skip=((520,600),(700,780),(860,940))))
+    # One America Plaza: slender tower with pyramidal crown
+    ox=740; b.append(rect(ox-26,G-220,52,220,C['front'])); b.append(windows(ox-22,G-212,44,206,C['win'],cols=5,rows=24,op=.38,seed=73))
+    b.append(poly([(ox-26,G-220),(ox,G-262),(ox+26,G-220)],C['front'])); b.append(rect(ox-1.2,G-286,2.4,24,C['deep']))
+    # stepped tower and twin towers
+    sx=560; b.append(rect(sx-30,G-176,60,176,C['mid2'])); b.append(rect(sx-20,G-200,40,24,C['mid2'])); b.append(windows(sx-26,G-170,52,164,C['win'],cols=6,rows=18,op=.35,seed=74))
+    for dx in (880,930):
+        b.append(rect(dx-20,G-168,40,168,C['front'])); b.append(windows(dx-16,G-162,32,156,C['win'],cols=4,rows=18,op=.35,seed=dx))
+        b.append(poly([(dx-20,G-168),(dx,G-186),(dx+20,G-168)],C['front']))
+    # palms along the waterfront
+    for i,x in enumerate(range(330,1100,96)):
+        h=70+(i*37)%40
+        b.append(path(f'M{x},{G} Q{x+6},{G-h/2} {x+2},{G-h}',"none",f' stroke="{C["ink"]}" stroke-width="4"'))
+        for a in range(6):
+            ang=m.pi*(1.05+a*0.18); b.append(path(f'M{x+2},{G-h} q{14*m.cos(ang):.1f},{-10+6*a%3:.1f} {30*m.cos(ang):.1f},{22*m.sin(ang)+8:.1f}',"none",f' stroke="{C["ink"]}" stroke-width="3"'))
+    # bay
+    b.append(rect(0,G,W,H-G,'#3F2A9A')); b.append(waves(G+22,C['mid2']))
+    # USS Midway-style carrier silhouette at the pier
+    cx=1200; b.append(poly([(cx-150,G+2),(cx+170,G+2),(cx+150,G+26),(cx-130,G+26)],C['front'])); b.append(rect(cx-150,G-4,330,8,C['mid2']))
+    b.append(rect(cx+60,G-46,26,42,C['front'])); b.append(rect(cx+66,G-62,14,16,C['front'])); b.append(rect(cx+72,G-82,2,20,C['deep']))
+    # Coronado Bridge: long curving deck on tall piers
+    def deck(x): return G+64-118*m.sin(m.pi*min(1,max(0,(x-0)/360)))
+    pts=[(x,deck(x)) for x in range(0,380,10)]
+    b.append(path('M'+' L'.join(f'{x},{y:.1f}' for x,y in pts)+' L370,'+f'{deck(370)+9:.1f} '+' '.join(f'L{x},{y+9:.1f}' for x,y in reversed(pts))+' Z',C['front']))
+    b.append(''.join(rect(x-4,deck(x)+9,8,H-deck(x)-9,C['mid2']) for x in range(30,360,48)))
+    # sailboat
+    for bx,sc in ((960,1.0),(1060,0.7)):
+        b.append(poly([(bx,G+40),(bx,G+40-70*sc),(bx+34*sc,G+40)],C['win'])); b.append(poly([(bx-20*sc,G+42),(bx+44*sc,G+42),(bx+36*sc,G+52),(bx-12*sc,G+52)],C['front']))
+    b.append(path(f'M0,{H-16} C 280,{H-30} 560,{H-8} 860,{H-20} S 1240,{H-28} {W},{H-12} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1180,96,44))
+
 os.makedirs('../../assets/city',exist_ok=True)
-for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas)]:
+for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego)]:
     open(f'../../assets/city/{n}.svg','w').write(f())
 print('ok')
