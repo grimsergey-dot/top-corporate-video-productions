@@ -1,5 +1,5 @@
 {
- "_checked": "December 17, 2026",
+ "_checked": "December 18, 2026",
  "digitalbrew.com": {
   "team": "https://www.digitalbrew.com/who-we-are/",
   "people": [
@@ -690,6 +690,32 @@
    {
     "n": "John Roche",
     "t": "Director // Producer"
+   }
+  ]
+ },
+ "dhdfilms.com": {
+  "team": "https://dhdfilms.com/about/",
+  "people": [
+   {
+    "n": "Kelli Ann Pistokache",
+    "t": "Senior Producer"
+   }
+  ]
+ },
+ "pfmedia.net": {
+  "team": "https://www.pfmedia.net/contact",
+  "people": [
+   {
+    "n": "Juan Garcia",
+    "t": "Creative Producer"
+   },
+   {
+    "n": "Alyx Soard",
+    "t": "Creative Producer"
+   },
+   {
+    "n": "Shreyans Shah",
+    "t": "Executive Producer"
    }
   ]
  }

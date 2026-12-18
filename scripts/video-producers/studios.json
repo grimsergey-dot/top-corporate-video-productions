@@ -5795,5 +5795,463 @@
     ]
    }
   ]
+ },
+ "dallas": {
+  "name": "Dallas",
+  "n": 6,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "DHD Films",
+    "u": "https://dhdfilms.com/",
+    "d": "dhdfilms.com",
+    "r": 1,
+    "s": "83.2",
+    "e": false,
+    "city": "Design District",
+    "kind": "Brand films + docuseries",
+    "tag": "Brand films, docuseries and event films for Dallas companies and institutions",
+    "band": "Leader",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1068233640",
+     "th": "https://i.vimeocdn.com/video/2007238636-6dacad0106dc8e1d3c10414d1a9bb02f52867bd2d86ba8c498927f3a4113f2fb-d_640",
+     "t": "DHD Films | Energy Reel",
+     "u": "https://vimeo.com/1068233640",
+     "pl": "vimeo",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1079434054",
+      "th": "https://i.vimeocdn.com/video/2009862303-b867dc8b263aa6c317bbf45a92e62b7402d2f20af9288957f7d33d3beaae10fe-d_640",
+      "t": "Copart | Agent Copilot – Member Assist",
+      "u": "https://vimeo.com/1079434054",
+      "pl": "vimeo",
+      "c": "Copart",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1158994215",
+      "th": "https://i.vimeocdn.com/video/2113211852-f1677cc29cdcc223fe67981179bbb2880757e2ea242dbc99243cd05a262f6fb1-d_640",
+      "t": "Hillwood Chamber Film",
+      "u": "https://vimeo.com/1158994215",
+      "pl": "vimeo",
+      "c": "Hillwood",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1153699149",
+      "th": "https://i.vimeocdn.com/video/2105752480-9996346496f3a1bbb5917f6860c5ceac67e46333558b02ab10901e558fbda76f-d_640",
+      "t": "HKS | Meet the Team",
+      "u": "https://vimeo.com/1153699149",
+      "pl": "vimeo",
+      "c": "HKS",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/932979457",
+      "th": "https://i.vimeocdn.com/video/1843461762-15a1c84411435798587f1644e23c4d4990236824ada2f5b3b361656599b7da71-d_640",
+      "t": "Children's Health | CCF Gala Film",
+      "u": "https://vimeo.com/932979457",
+      "pl": "vimeo",
+      "c": "Children's Health",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1080671383",
+      "th": "https://i.vimeocdn.com/video/2021601499-13dc9cce2a6e89beabd4d76aea1d6e72ba47173c3f4ce6c5ce1dea51cd6dd20f-d_640",
+      "t": "Valor and Victory – Episode 01",
+      "u": "https://vimeo.com/1080671383",
+      "pl": "vimeo",
+      "c": "National Medal of Honor Museum",
+      "y": 2025
+     }
+    ]
+   },
+   {
+    "n": "DevRight Media",
+    "u": "https://devrightmedia.com/",
+    "d": "devrightmedia.com",
+    "r": 2,
+    "s": "81.8",
+    "e": false,
+    "city": "Preston Center",
+    "kind": "Corporate + event video",
+    "tag": "Event highlights, testimonials and product video for corporate and medical clients",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1127551008",
+     "th": "https://i.vimeocdn.com/video/2200687274-6030b6dec97530e3393da625594d0af5fdc4c82d031fe31bbfe0974da0bf1c7d-d_640",
+     "t": "A/V Reel | DevRight Media",
+     "u": "https://vimeo.com/1127551008",
+     "pl": "vimeo",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1088834109",
+      "th": "https://i.vimeocdn.com/video/2154391415-7cb955ab345672db0b9810a396c7d644bf4ed4b54083bafdfa3e951f3f22e440-d_640",
+      "t": "Stryker iBuild Conference | Event Highlight",
+      "u": "https://vimeo.com/1088834109",
+      "pl": "vimeo",
+      "c": "Stryker",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/953691718",
+      "th": "https://i.vimeocdn.com/video/1864161706-36fdc26b3cd340581d5b59e2b55ea5a86bb5eedfb8e0142b4e9a6c740549a6ac-d_640",
+      "t": "McKesson PSaS | Event Highlight",
+      "u": "https://vimeo.com/953691718",
+      "pl": "vimeo",
+      "c": "McKesson",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1016247635",
+      "th": "https://i.vimeocdn.com/video/1934349575-9f42691e0724bd20d997f549a0ebb05e3a844fbedd1df213ebd475e88dd970ed-d_640",
+      "t": "Straumann | DRE&M Event Highlight",
+      "u": "https://vimeo.com/1016247635",
+      "pl": "vimeo",
+      "c": "Straumann",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1074052224",
+      "th": "https://i.vimeocdn.com/video/2003325136-cebfdbd0c139e6fabb2d250c43c89733eafa52f7c73d579f16c8e12a22a1c336-d_640",
+      "t": "Clinisys Customer Summit 2025 Trailer",
+      "u": "https://vimeo.com/1074052224",
+      "pl": "vimeo",
+      "c": "Clinisys",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1197777300",
+      "th": "https://i.vimeocdn.com/video/2181667561-2b443c12cdd1c933cf21c1b41948eb86726e8ba11d0c717e1b2ccc98576db9c9-d_640",
+      "t": "Dr. Johnson – Patient Testimonial",
+      "u": "https://vimeo.com/1197777300",
+      "pl": "vimeo",
+      "c": "Dr. Johnson Oral Facial Surgery",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Think Branded Media",
+    "u": "https://thinkbrandedmedia.com/",
+    "d": "thinkbrandedmedia.com",
+    "r": 3,
+    "s": "79.6",
+    "e": true,
+    "city": "Deep Ellum",
+    "kind": "Brand films + campaigns",
+    "tag": "Brand films and campaign spots for national brands and industrial companies",
+    "band": "Strong group",
+    "reel": {
+     "em": "https://player.vimeo.com/video/1184866702",
+     "th": "https://i.vimeocdn.com/video/2148117876-afcb4661635358e12c6baea046874cd6e343dd96c056d2cfb839b02a14d34c8e-d_640",
+     "t": "Think Branded Media reel",
+     "u": "https://vimeo.com/1184866702",
+     "pl": "vimeo",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1153703333",
+      "th": "https://i.vimeocdn.com/video/2105765135-2761ff5614e86a653d6536d169bad407a32f11fd3bbd3cd5ebe9d3667eebb6b5-d_640",
+      "t": "Caterpillar – Florida",
+      "u": "https://vimeo.com/1153703333",
+      "pl": "vimeo",
+      "c": "Caterpillar",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1082644510",
+      "th": "https://i.vimeocdn.com/video/2013673171-0f455bb32644b9f5afef42644047dc13b863a811005857882963b237e53a3772-d_640",
+      "t": "Rice University Brand Film",
+      "u": "https://vimeo.com/1082644510",
+      "pl": "vimeo",
+      "c": "Rice University",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1048636613",
+      "th": "https://i.vimeocdn.com/video/1981742938-44e5243482347d355812a41d5068ca48abc9b32562ef1ea837ab1a771526c76c-d_640",
+      "t": "U-Pack: New Memories",
+      "u": "https://vimeo.com/1048636613",
+      "pl": "vimeo",
+      "c": "U-Pack",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/904231150",
+      "th": "https://i.vimeocdn.com/video/1784721085-e0fcde215a11e4d9138cc0f91d7bb907dbafe9f33a59b415a611b06e29e452f4-d_640",
+      "t": "Patagonia Dallas Opening",
+      "u": "https://vimeo.com/904231150",
+      "pl": "vimeo",
+      "c": "Patagonia",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/901996288",
+      "th": "https://i.vimeocdn.com/video/1834679079-50de7c7f3599397cc5cd56c2a429c9f9d59c0f9e650e5eefde8d14d3341b59d8-d_640",
+      "t": "Texas Workforce Commission x Bombardier",
+      "u": "https://vimeo.com/901996288",
+      "pl": "vimeo",
+      "c": "Texas Workforce Commission",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "PF Media",
+    "u": "https://www.pfmedia.net/",
+    "d": "pfmedia.net",
+    "r": 4,
+    "s": "59.8",
+    "e": true,
+    "city": "Carrollton",
+    "kind": "Commercials + social",
+    "tag": "Commercials, nonprofit stories and social content for North Texas organizations",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/3FXlswTLHhY",
+     "th": "https://i.ytimg.com/vi/3FXlswTLHhY/hqdefault.jpg",
+     "t": "PF Media Testimonial Reel",
+     "u": "https://www.youtube.com/watch?v=3FXlswTLHhY",
+     "pl": "youtube",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/WHWRb_LusS4",
+      "th": "https://i.ytimg.com/vi/WHWRb_LusS4/hqdefault.jpg",
+      "t": "UT Dallas Professional MBA Program",
+      "u": "https://www.youtube.com/watch?v=WHWRb_LusS4",
+      "pl": "youtube",
+      "c": "UT Dallas",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/MvFMGqypskY",
+      "th": "https://i.ytimg.com/vi/MvFMGqypskY/hqdefault.jpg",
+      "t": "Children's Hunger Fund Frisco",
+      "u": "https://www.youtube.com/watch?v=MvFMGqypskY",
+      "pl": "youtube",
+      "c": "Children's Hunger Fund",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/SSxNDywNg-4",
+      "th": "https://i.ytimg.com/vi/SSxNDywNg-4/hqdefault.jpg",
+      "t": "Dr. Hooper's Story – Silver Genetics",
+      "u": "https://www.youtube.com/watch?v=SSxNDywNg-4",
+      "pl": "youtube",
+      "c": "Silver Genetics",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/cOOVEQ2obm4",
+      "th": "https://i.ytimg.com/vi/cOOVEQ2obm4/hqdefault.jpg",
+      "t": "Amberton University",
+      "u": "https://www.youtube.com/watch?v=cOOVEQ2obm4",
+      "pl": "youtube",
+      "c": "Amberton University",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/XfI-EVnypgk",
+      "th": "https://i.ytimg.com/vi/XfI-EVnypgk/hqdefault.jpg",
+      "t": "Red Conference – Frisco Chamber",
+      "u": "https://www.youtube.com/watch?v=XfI-EVnypgk",
+      "pl": "youtube",
+      "c": "Frisco Chamber of Commerce",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Paradox Film Productions",
+    "u": "https://www.paradoxfilmproductions.com/",
+    "d": "paradoxfilmproductions.com",
+    "r": 5,
+    "s": "42.2",
+    "e": false,
+    "city": "Farmers Branch",
+    "kind": "Documentary-style brand films",
+    "tag": "Documentary-style brand films and sports stories for local businesses and teams",
+    "band": "Also qualified",
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/54E8Bu5j9Qc",
+     "th": "https://i.ytimg.com/vi/54E8Bu5j9Qc/hqdefault.jpg",
+     "t": "Dallas Brand Video Production Reel",
+     "u": "https://www.youtube.com/watch?v=54E8Bu5j9Qc",
+     "pl": "youtube",
+     "isreel": true
+    },
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/bnNAS8iCDgk",
+      "th": "https://i.ytimg.com/vi/bnNAS8iCDgk/hqdefault.jpg",
+      "t": "PPA World Tour Championship 2024",
+      "u": "https://www.youtube.com/watch?v=bnNAS8iCDgk",
+      "pl": "youtube",
+      "c": "PPA Tour",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/LMM4AivD5VQ",
+      "th": "https://i.ytimg.com/vi/LMM4AivD5VQ/hqdefault.jpg",
+      "t": "Soccer Innovations Story Film",
+      "u": "https://www.youtube.com/watch?v=LMM4AivD5VQ",
+      "pl": "youtube",
+      "c": "Soccer Innovations",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/_G0JfdEq9cY",
+      "th": "https://i.ytimg.com/vi/_G0JfdEq9cY/hqdefault.jpg",
+      "t": "Simple Safe Insurance Brand Video",
+      "u": "https://www.youtube.com/watch?v=_G0JfdEq9cY",
+      "pl": "youtube",
+      "c": "Simple Safe Insurance",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/ovV4Y8lzTEQ",
+      "th": "https://i.ytimg.com/vi/ovV4Y8lzTEQ/hqdefault.jpg",
+      "t": "Kraken Padel Club Promo Film",
+      "u": "https://www.youtube.com/watch?v=ovV4Y8lzTEQ",
+      "pl": "youtube",
+      "c": "Kraken Padel Club",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/7lPHy_hmmuw",
+      "th": "https://i.ytimg.com/vi/7lPHy_hmmuw/hqdefault.jpg",
+      "t": "The Legacy of the Lees | Mini Documentary",
+      "u": "https://www.youtube.com/watch?v=7lPHy_hmmuw",
+      "pl": "youtube",
+      "c": "Texas Estate Taekwondo",
+      "y": 2025
+     }
+    ]
+   },
+   {
+    "n": "Eyecon Video Productions",
+    "u": "https://eyeconvideo.com/",
+    "d": "eyeconvideo.com",
+    "r": 6,
+    "s": "41.2",
+    "e": true,
+    "city": "Plano",
+    "kind": "Corporate + training video",
+    "tag": "Corporate, training and event video for North Texas organizations",
+    "band": "Also qualified",
+    "reel": null,
+    "best": []
+   }
+  ]
  }
 }

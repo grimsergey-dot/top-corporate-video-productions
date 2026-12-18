@@ -25,6 +25,7 @@ LOCS = [
     dict(key='san-francisco', slug='san-francisco', tab='San Francisco', name='San Francisco', short='San Francisco', lat=37.7749, lon=-122.4194),
     dict(key='boston', slug='boston', tab='Boston', name='Boston', short='Boston', lat=42.3601, lon=-71.0589),
     dict(key='atlanta', slug='atlanta', tab='Atlanta', name='Atlanta', short='Atlanta', lat=33.749, lon=-84.388),
+    dict(key='dallas', slug='dallas', tab='Dallas', name='Dallas', short='Dallas', lat=32.7767, lon=-96.797),
 ]
 SEO = json.load(open(os.path.join(HERE, 'seo.json'))) if os.path.exists(os.path.join(HERE, 'seo.json')) else {}
 
@@ -236,7 +237,7 @@ def card(i, S, loc_name):
 def faq_items(L):
     city = L['name'] if L['slug'] else 'the US'
     near = (('Pick your city in the bar above, or press “Producers near me” to jump to the closest city we cover. ' if not L['slug'] else
-             'Every studio on this page has a real office in %s, checked on Google Maps. ' % L['name']) +
+             'Every studio on this page has a real office in %s, checked on Google Maps. ' % ('Dallas or a nearby suburb' if L['key'] == 'dallas' else L['name'])) +
             'Each studio passed the same checks: a real office, commissioned work for organizations, a team and at least 11 finished client videos in the last three years.')
     return [
         ('What does a video producer do?',
@@ -267,13 +268,13 @@ def page(L, all_counts):
         intro = seo.get('intro', 'Find a corporate video producer from the 20 US studios at the top of our national ranking. Every studio was checked on the same public criteria, and the producers listed are the people each studio names on its own website. Pick your city or stay with the national list, then send one brief to the studios you choose.')
         h2 = 'National Top 20 studios and their producers'
         crumbs = '<a href="/">Ranking</a> / <span>Video producers</span>'
-        facts = [(n_people, 'producers named by these studios'), (len(st), 'Top 20 studios that name their producers'), (len(LOCS), 'locations: USA + 6 cities'), (0, 'paid placements')]
+        facts = [(n_people, 'producers named by these studios'), (len(st), 'Top 20 studios that name their producers'), (len(LOCS), 'locations: USA + %d cities' % (len(LOCS)-1)), (0, 'paid placements')]
         how = ('/methodology/', 'How we rank →')
     else:
         h1 = seo.get('h1', 'Corporate Video Producers in %s' % L['name'])
         title = seo.get('title', 'Corporate Video Producers in %s (2026)' % L['short'])
         desc = seo.get('desc', 'Find a video producer in %s: %d producers named by %d ranked local corporate video studios. Real offices, recent client work, one brief.' % (L['name'], n_people, len(st)))
-        intro = seo.get('intro', 'Find a corporate video producer in %s: %d producers at %d of the %d local production companies in our city ranking — the studios that name their producers on their own websites. Every studio passed the same checks: a real office in the city, commissioned work for organizations and at least 11 client videos in three years.' % (L['name'], n_people, len(st), TOTAL[key]))
+        intro = seo.get('intro', ('Find a corporate video producer in %s: %d producers at %d of the %d local production companies in our city ranking — the studios that name their producers on their own websites. Every studio passed the same checks: a real office in ' + ('the Dallas area' if key == 'dallas' else 'the city') + ', commissioned work for organizations and at least 11 client videos in three years.') % (L['name'], n_people, len(st), TOTAL[key]))
         h2 = '%s studios and their producers' % L['name']
         crumbs = '<a href="/">Ranking</a> / <a href="/video-producers/">Video producers</a> / <span>%s</span>' % E(L['name'])
         facts = [(n_people, 'producers named by these studios'), (len(st), 'ranked %s studios that name producers' % L['short']), (TOTAL[key], 'studios in our %s ranking' % L['short']), (0, 'paid placements')]

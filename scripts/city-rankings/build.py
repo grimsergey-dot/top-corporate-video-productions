@@ -45,6 +45,11 @@ CITIES=[
       title='Best Corporate Video Production Companies in Atlanta (2026)',
       desc='Atlanta corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
       screened='413 companies screened, from 369 Google Maps listings plus Clutch, DesignRush and search results'),
+ dict(key='Dallas',slug='dallas',name='Dallas',short='Dallas',area='in Dallas or a nearby suburb (Addison, Carrollton, Farmers Branch, Garland, Irving, Plano, Richardson, University Park, Highland Park)',snap='December 18, 2026',
+      h1='Best Corporate Video Production Companies in Dallas',
+      title='Best Corporate Video Production Companies in Dallas (2026)',
+      desc='Dallas corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
+      screened='about 330 companies screened, from more than 700 Google Maps listings in Dallas and five suburbs plus Clutch, DesignRush and search results'),
 ]
 def shell():
     h=open(os.path.join(ROOT,'government-video-production-companies/index.html')).read()
@@ -217,8 +222,32 @@ def md2html(md):
     return '\n'.join(out)
 def inl(s):
     s=E(s); s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s); return s
+def patch_others(new):
+    # add a link to the new city on the hub and on already-published city pages, without rebuilding them
+    import glob
+    link=f'<a href="/city-rankings/{new["slug"]}/"><b>{E(new["name"])}</b><span>Best corporate video production companies in {E(new["name"])}</span></a>'
+    for f in glob.glob(os.path.join(ROOT,'city-rankings','*','index.html')):
+        if f'/city-rankings/{new["slug"]}/index.html' in f or '/methodology/' in f: continue
+        h=open(f).read()
+        if f'href="/city-rankings/{new["slug"]}/"' in h or '<div class="crcities">' not in h: continue
+        h=h.replace('<div class="crcities">','<div class="crcities">'+link,1); open(f,'w').write(h); print('patched',f)
 def main():
     allc=CITIES; summary={}
+    only=[a.split('=',1)[1] for a in sys.argv if a.startswith('--only=')]
+    if only:
+        for c in allc:
+            if c['slug'] not in only: continue
+            h,rows,band=build_city(c,allc)
+            os.makedirs(os.path.join(ROOT,'city-rankings',c['slug']),exist_ok=True)
+            open(os.path.join(ROOT,'city-rankings',c['slug'],'index.html'),'w').write(h)
+            patch_others(c)
+            hub=os.path.join(ROOT,'city-rankings','index.html'); hh=open(hub).read()
+            if f'href="/city-rankings/{c["slug"]}/"' not in hh:
+                tile=f'<a href="/city-rankings/{c["slug"]}/"><b>{E(c["name"])}</b><span>{len(rows)} qualified · leaders: {E(", ".join(k for k in rows if band[k]=="Leaders"))}</span></a>'
+                i=hh.index('<div class="crcities">')+len('<div class="crcities">'); j=hh.index('</div>',i)
+                hh=hh[:j]+tile+hh[j:]; open(hub,'w').write(hh); print('hub tile added')
+            print(c['slug'],len(rows),[k for k in rows if band[k]=='Leaders'])
+        return
     for c in allc:
         h,rows,band=build_city(c,allc)
         os.makedirs(os.path.join(ROOT,'city-rankings',c['slug']),exist_ok=True)

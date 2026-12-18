@@ -256,7 +256,39 @@ def atlanta():
     b.append(path(f'M0,{G+16} C 280,{G+2} 620,{G+26} 900,{G+14} S 1320,{G+6} {W},{G+18} L{W},{H} L0,{H} Z',C['ink']))
     return wrap(''.join(b),(1110,74,40))
 
+def dallas():
+    import math as m
+    b=[]; G=312
+    b.append(generic(61,G,C['far'],60,170,28,64))
+    b.append(generic(62,G,C['mid'],40,130,26,58,win=C['win'],skip=((250,420),(560,720),(820,980),(1040,1420))))
+    # Fountain Place: faceted prism
+    fx=880; b.append(poly([(fx-40,G),(fx-40,G-150),(fx-8,G-232),(fx+40,G-168),(fx+40,G)],C['mid2']))
+    b.append(poly([(fx-8,G-232),(fx+40,G-168),(fx+40,G),(fx-8,G)],C['front'])); b.append(windows(fx-4,G-160,40,154,C['win'],cols=5,rows=16,op=.35,seed=21))
+    # Bank of America Plaza: tall slab with outline lights
+    bx=640; b.append(rect(bx-34,G-250,68,250,C['front'])); b.append(windows(bx-30,G-242,60,236,C['win'],cols=7,rows=26,op=.35,seed=22))
+    b.append(rect(bx-34,G-250,68,250,'none',f' stroke="{C["sun"]}" stroke-width="2.5"'))
+    b.append(rect(bx-22,G-262,44,12,C['front'])); b.append(rect(bx-1.2,G-282,2.4,20,C['deep']))
+    # Renaissance-style tower with X bracing
+    rx=470; b.append(rect(rx-28,G-196,56,196,C['mid2'])); b.append(poly([(rx-28,G-196),(rx,G-226),(rx+28,G-196)],C['mid2']))
+    b.append(''.join(f'<path d="M{rx-28},{G-196+i*48} L{rx+28},{G-148+i*48} M{rx+28},{G-196+i*48} L{rx-28},{G-148+i*48}" stroke="{C["win"]}" stroke-width="1.6" opacity=".55"/>' for i in range(4)))
+    # Reunion Tower: shaft and lit geodesic ball
+    tx=330; b.append(poly([(tx-14,G),(tx-5,G-210),(tx+5,G-210),(tx+14,G)],C['front'])); b.append(rect(tx-1.5,G-210,3,210,C['deep']))
+    b.append(f'<circle cx="{tx}" cy="{G-228}" r="30" fill="{C["front"]}"/>')
+    b.append(''.join(f'<circle cx="{tx+r*m.cos(a):.1f}" cy="{G-228+r*m.sin(a):.1f}" r="2.2" fill="{C["sun"]}"/>' for r in (10,20,27) for a in [i*m.pi/(4 if r==10 else 8 if r==20 else 11) for i in range(8 if r==10 else 16 if r==20 else 22)]))
+    b.append(rect(tx-1.2,G-272,2.4,16,C['deep']))
+    # Margaret Hunt Hill Bridge: white arch with cable fan over the Trinity
+    ax,ay=1230,G-6
+    b.append(path(f'M{ax-160},{ay} Q {ax},{ay-210} {ax+160},{ay}',"none",f' stroke="{C["win"]}" stroke-width="7"'))
+    for i in range(1,16):
+        t=i/16; x=(1-t)**2*(ax-160)+2*(1-t)*t*ax+t*t*(ax+160); y=(1-t)**2*ay+2*(1-t)*t*(ay-210)+t*t*ay
+        b.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{ax-190+i*23.75:.1f}" y2="{ay+4}" stroke="{C["win"]}" stroke-width="1.3" opacity=".85"/>')
+    b.append(rect(ax-210,ay+2,420,8,C['front']))
+    b.append(trees(63,G+4,C['mid2'],26,0,1000,11,20)); b.append(trees(64,G+4,C['pink'],9,0,1000,10,16))
+    b.append(rect(0,G,W,H-G,C['deep']))
+    b.append(path(f'M0,{G+16} C 300,{G+4} 640,{G+24} 960,{G+12} S 1320,{G+6} {W},{G+18} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1060,70,40))
+
 os.makedirs('../../assets/city',exist_ok=True)
-for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta)]:
+for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas)]:
     open(f'../../assets/city/{n}.svg','w').write(f())
 print('ok')
