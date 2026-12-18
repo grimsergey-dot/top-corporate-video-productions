@@ -5980,7 +5980,7 @@
     "city": "Preston Center",
     "kind": "Corporate + event video",
     "tag": "Event highlights, testimonials and product video for corporate and medical clients",
-    "band": "Strong group",
+    "band": "Leader",
     "reel": {
      "em": "https://player.vimeo.com/video/1127551008",
      "th": "https://i.vimeocdn.com/video/2200687274-6030b6dec97530e3393da625594d0af5fdc4c82d031fe31bbfe0974da0bf1c7d-d_640",
@@ -6042,7 +6042,7 @@
     "u": "https://thinkbrandedmedia.com/",
     "d": "thinkbrandedmedia.com",
     "r": 3,
-    "s": "79.6",
+    "s": "67.8",
     "e": true,
     "city": "Deep Ellum",
     "kind": "Brand films + campaigns",
@@ -6085,22 +6085,22 @@
       "y": 2025
      },
      {
-      "em": "https://player.vimeo.com/video/904231150",
-      "th": "https://i.vimeocdn.com/video/1784721085-e0fcde215a11e4d9138cc0f91d7bb907dbafe9f33a59b415a611b06e29e452f4-d_640",
-      "t": "Patagonia Dallas Opening",
-      "u": "https://vimeo.com/904231150",
+      "em": "https://player.vimeo.com/video/1064461468",
+      "th": "https://i.vimeocdn.com/video/1991779484-d9ca696c9c9591ad9c1a059c56017c8e18fc02ae413d7108b7d096253b5ec36d-d_640",
+      "t": "Caterpillar – VisionLink",
+      "u": "https://vimeo.com/1064461468",
       "pl": "vimeo",
-      "c": "Patagonia",
-      "y": 2024
+      "c": "Caterpillar",
+      "y": 2025
      },
      {
-      "em": "https://player.vimeo.com/video/901996288",
-      "th": "https://i.vimeocdn.com/video/1834679079-50de7c7f3599397cc5cd56c2a429c9f9d59c0f9e650e5eefde8d14d3341b59d8-d_640",
-      "t": "Texas Workforce Commission x Bombardier",
-      "u": "https://vimeo.com/901996288",
+      "em": "https://player.vimeo.com/video/1096067948",
+      "th": "https://i.vimeocdn.com/video/2030024089-7366c4dd9cd9aa0ef1f8bc0ee749a9a16db5d16c95161c3fd62f09fbc42d8a8e-d_640",
+      "t": "Wiliot",
+      "u": "https://vimeo.com/1096067948",
       "pl": "vimeo",
-      "c": "Texas Workforce Commission",
-      "y": 2024
+      "c": "Wiliot",
+      "y": 2025
      }
     ]
    },
@@ -6109,7 +6109,7 @@
     "u": "https://www.pfmedia.net/",
     "d": "pfmedia.net",
     "r": 4,
-    "s": "59.8",
+    "s": "56.0",
     "e": true,
     "city": "Carrollton",
     "kind": "Commercials + social",
@@ -6176,7 +6176,7 @@
     "u": "https://www.paradoxfilmproductions.com/",
     "d": "paradoxfilmproductions.com",
     "r": 5,
-    "s": "42.2",
+    "s": "44.8",
     "e": false,
     "city": "Farmers Branch",
     "kind": "Documentary-style brand films",

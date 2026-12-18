@@ -45,11 +45,11 @@ CITIES=[
       title='Best Corporate Video Production Companies in Atlanta (2026)',
       desc='Atlanta corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
       screened='413 companies screened, from 369 Google Maps listings plus Clutch, DesignRush and search results'),
- dict(key='Dallas',slug='dallas',name='Dallas',short='Dallas',area='in Dallas or a nearby suburb (Addison, Carrollton, Farmers Branch, Garland, Irving, Plano, Richardson, University Park, Highland Park)',snap='December 18, 2026',
+ dict(key='Dallas',slug='dallas',name='Dallas',short='Dallas',area='in Dallas or a city that borders it (Addison, Carrollton, Farmers Branch, Garland, Grand Prairie, Irving, Mesquite, Plano, Richardson and others)',snap='December 18, 2026',
       h1='Best Corporate Video Production Companies in Dallas',
       title='Best Corporate Video Production Companies in Dallas (2026)',
       desc='Dallas corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
-      screened='about 330 companies screened, from more than 700 Google Maps listings in Dallas and five suburbs plus Clutch, DesignRush and search results'),
+      screened='about 380 companies screened, from more than 1,300 Google Maps listings in Dallas and the cities around it plus Clutch, DesignRush and search results'),
 ]
 def shell():
     h=open(os.path.join(ROOT,'government-video-production-companies/index.html')).read()
@@ -258,7 +258,7 @@ def main():
     hub=(f'<section class="crh" style="padding-bottom:40px"><div class="chip eyebrow">City rankings · 2026</div><h1 class="disp">Best Corporate Video Production Companies by City</h1>'
          f'<p class="intro">Local rankings of corporate video production companies, built on the same rules in every city: a verified office, commissioned work for organizations, a team, and 11+ finished client videos in the last three years.</p></section>'
          f'<div class="crcities">{tiles}</div><section class="crsec"><div class="crnote"><a href="/city-rankings/methodology/">How we rank cities →</a></div></section>')
-    open(os.path.join(ROOT,'city-rankings','index.html'),'w').write(page('Best Corporate Video Production Companies by City (2026)','Local rankings of corporate video production companies in New York, Chicago, Washington DC, San Francisco, Boston and Atlanta, built on the same verified rules.',SITE+'/city-rankings/','<a href="/">Ranking</a> / City rankings',hub))
+    open(os.path.join(ROOT,'city-rankings','index.html'),'w').write(page('Best Corporate Video Production Companies by City (2026)','Local rankings of corporate video production companies in New York, Chicago, Washington DC, San Francisco, Boston, Atlanta and Dallas, built on the same verified rules.',SITE+'/city-rankings/','<a href="/">Ranking</a> / City rankings',hub))
     md=open(RS+'/methodology_en.md').read()
     body='<section class="crh" style="padding-bottom:40px"><div class="chip eyebrow">City rankings</div><h1 class="disp">How We Rank Corporate Video Production Companies by City</h1></section><div class="prose" style="max-width:860px;font-size:17px;line-height:1.7">'+md2html(md)+'</div>'
     os.makedirs(os.path.join(ROOT,'city-rankings','methodology'),exist_ok=True)
