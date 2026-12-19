@@ -323,7 +323,77 @@ def sandiego():
     b.append(path(f'M0,{H-16} C 280,{H-30} 560,{H-8} 860,{H-20} S 1240,{H-28} {W},{H-12} L{W},{H} L0,{H} Z',C['ink']))
     return wrap(''.join(b),(1180,96,44))
 
+def lasvegas():
+    import math as m
+    b=[]; G=300
+    # desert mountains behind the Strip
+    b.append(path(f'M0,{G-40} L120,{G-120} L230,{G-70} L360,{G-150} L520,{G-60} L640,{G-110} L760,{G-50} L900,{G-130} L1040,{G-70} L1180,{G-140} L1320,{G-80} L{W},{G-120} L{W},{G} L0,{G} Z',C['far']))
+    b.append(generic(81,G,C['mid'],50,140,30,66,x0=380,x1=1060,win=C['win'],skip=((560,640),(700,800),(880,960))))
+    # Strat tower: tall shaft with pod and needle
+    sx=230; b.append(poly([(sx-18,G),(sx-7,G-220),(sx+7,G-220),(sx+18,G)],C['front']))
+    b.append(poly([(sx-30,G-222),(sx+30,G-222),(sx+22,G-246),(sx-22,G-246)],C['front'])); b.append(rect(sx-26,G-238,52,4,C['sun']))
+    b.append(rect(sx-1.6,G-290,3.2,44,C['deep']))
+    # pyramid with beam
+    px=600; b.append(poly([(px-80,G),(px,G-110),(px+80,G)],C['deep'])); b.append(poly([(px,G-110),(px+80,G),(px+20,G)],C['front']))
+    b.append(f'<polygon points="{px-3},{G-112} {px+3},{G-112} {px+10},0 {px-10},0" fill="{C["win"]}" opacity=".45"/>')
+    # Eiffel-style tower
+    ex=760; b.append(poly([(ex-46,G),(ex-6,G-190),(ex+6,G-190),(ex+46,G),(ex+30,G),(ex,G-70),(ex-30,G)],C['front']))
+    b.append(rect(ex-30,G-80,60,6,C['front'])); b.append(rect(ex-16,G-140,32,5,C['front'])); b.append(rect(ex-1.2,G-214,2.4,24,C['deep']))
+    # curved resort towers
+    for dx,h in ((900,200),(960,176)):
+        b.append(path(f'M{dx-26},{G} L{dx-26},{G-h} Q{dx},{G-h-22} {dx+26},{G-h} L{dx+26},{G} Z',C['mid2'])); b.append(windows(dx-22,G-h+6,44,h-10,C['win'],cols=5,rows=20,op=.35,seed=dx))
+    # observation wheel
+    wx,wy,r=1210,G-120,104
+    b.append(f'<circle cx="{wx}" cy="{wy}" r="{r}" fill="none" stroke="{C["front"]}" stroke-width="6"/>')
+    b.append(''.join(f'<line x1="{wx}" y1="{wy}" x2="{wx+r*m.cos(i*m.pi/14):.1f}" y2="{wy+r*m.sin(i*m.pi/14):.1f}" stroke="{C["front"]}" stroke-width="1.4" opacity=".7"/>' for i in range(28)))
+    b.append(''.join(f'<circle cx="{wx+r*m.cos(i*m.pi/14):.1f}" cy="{wy+r*m.sin(i*m.pi/14):.1f}" r="7" fill="{C["pink"] if i%3 else C["sun"]}"/>' for i in range(28)))
+    b.append(poly([(wx-50,G),(wx-4,wy),(wx+4,wy),(wx+50,G)],C['deep']))
+    # palms on the boulevard
+    for i,x in enumerate(range(330,1100,110)):
+        h=56+(i*29)%30
+        b.append(path(f'M{x},{G} Q{x+5},{G-h/2} {x+2},{G-h}',"none",f' stroke="{C["ink"]}" stroke-width="4"'))
+        for a in range(6):
+            ang=m.pi*(1.05+a*0.18); b.append(path(f'M{x+2},{G-h} q{14*m.cos(ang):.1f},{-10+6*a%3:.1f} {28*m.cos(ang):.1f},{20*m.sin(ang)+8:.1f}',"none",f' stroke="{C["ink"]}" stroke-width="3"'))
+    b.append(rect(0,G,W,H-G,C['deep']))
+    b.append(''.join(rect(x,G+18,40,4,C['sun'],' opacity=".6"') for x in range(20,W,90)))
+    b.append(path(f'M0,{G+30} C 300,{G+20} 640,{G+40} 960,{G+28} S 1320,{G+22} {W},{G+34} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1060,70,40))
+
+def tampa():
+    import math as m
+    b=[]; G=286
+    b.append(generic(91,G,C['far'],60,160,28,62,x0=420,x1=1180))
+    b.append(generic(92,G,C['mid'],40,120,26,56,x0=420,x1=1180,win=C['win'],skip=((560,640),(700,780),(900,990))))
+    # cylindrical tower
+    cx=600; b.append(rect(cx-30,G-200,60,200,C['front'])); b.append(path(f'M{cx-30},{G-200} Q{cx},{G-216} {cx+30},{G-200} Z',C['front']))
+    b.append(''.join(rect(cx-30,G-190+i*12,60,3,C['win'],' opacity=".35"') for i in range(16)))
+    # tall tower with pyramid crown
+    tx=740; b.append(rect(tx-28,G-232,56,232,C['mid2'])); b.append(poly([(tx-28,G-232),(tx,G-270),(tx+28,G-232)],C['mid2']))
+    b.append(windows(tx-24,G-226,48,220,C['win'],cols=5,rows=24,op=.35,seed=93)); b.append(rect(tx-1.2,G-292,2.4,22,C['deep']))
+    # slab tower
+    ax=940; b.append(rect(ax-34,G-190,68,190,C['front'])); b.append(windows(ax-30,G-182,60,176,C['win'],cols=7,rows=20,op=.35,seed=94))
+    # minarets with onion domes (historic hotel on the river)
+    hx=250; b.append(rect(hx-120,G-70,240,70,C['mid2'])); b.append(windows(hx-114,G-62,228,52,C['win'],cols=18,rows=3,op=.4,seed=95))
+    for dx,h in ((-100,120),(-40,150),(40,135),(100,110)):
+        x=hx+dx; b.append(rect(x-7,G-h,14,h-70,C['mid2']))
+        b.append(path(f'M{x-14},{G-h} Q{x-16},{G-h-22} {x},{G-h-34} Q{x+16},{G-h-22} {x+14},{G-h} Z',C['front']))
+        b.append(f'<path d="M{x-2},{G-h-34} L{x},{G-h-44} L{x+2},{G-h-34} Z" fill="{C["sun"]}"/>')
+    # palms
+    for i,x in enumerate(list(range(40,420,74))+list(range(1200,1420,70))):
+        h=62+(i*31)%36
+        b.append(path(f'M{x},{G} Q{x+6},{G-h/2} {x+2},{G-h}',"none",f' stroke="{C["ink"]}" stroke-width="4"'))
+        for a in range(6):
+            ang=m.pi*(1.05+a*0.18); b.append(path(f'M{x+2},{G-h} q{14*m.cos(ang):.1f},{-10+6*a%3:.1f} {30*m.cos(ang):.1f},{22*m.sin(ang)+8:.1f}',"none",f' stroke="{C["ink"]}" stroke-width="3"'))
+    # river and bay
+    b.append(rect(0,G,W,H-G,'#3F2A9A')); b.append(waves(G+20,C['mid2']))
+    # pirate-ship silhouette
+    sx=1060; b.append(path(f'M{sx-90},{G+30} L{sx+90},{G+30} L{sx+70},{G+52} L{sx-74},{G+52} Z',C['front']))
+    for mx,mh in ((sx-40,90),(sx+10,110),(sx+56,80)):
+        b.append(rect(mx-1.5,G+30-mh,3,mh,C['deep'])); b.append(poly([(mx-2,G+30-mh+10),(mx-2,G+30-mh/3),(mx+30,G+30-mh/3-6)],C['win']))
+    b.append(path(f'M0,{H-14} C 280,{H-28} 560,{H-8} 860,{H-20} S 1240,{H-26} {W},{H-10} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1200,90,44))
+
 os.makedirs('../../assets/city',exist_ok=True)
-for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego)]:
+for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego),('las-vegas',lasvegas),('tampa',tampa)]:
     open(f'../../assets/city/{n}.svg','w').write(f())
 print('ok')

@@ -55,6 +55,16 @@ CITIES=[
       title='Best Corporate Video Production Companies in San Diego (2026)',
       desc='San Diego corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
       screened='about 500 companies screened, from more than 740 Google Maps listings in San Diego and the cities that border it plus Clutch, DesignRush and search results'),
+ dict(key='Las Vegas',slug='las-vegas',name='Las Vegas',short='Las Vegas',area='in Las Vegas, North Las Vegas or Henderson',snap='December 19, 2026',
+      h1='Best Corporate Video Production Companies in Las Vegas',
+      title='Best Corporate Video Production Companies in Las Vegas (2026)',
+      desc='Las Vegas corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
+      screened='about 400 companies screened, from more than 450 Google Maps listings in Las Vegas, North Las Vegas and Henderson plus Clutch, DesignRush and search results'),
+ dict(key='Tampa',slug='tampa',name='Tampa',short='Tampa',area='in Hillsborough County (Tampa, Temple Terrace, Plant City and unincorporated areas such as Lutz)',snap='December 19, 2026',
+      h1='Best Corporate Video Production Companies in Tampa',
+      title='Best Corporate Video Production Companies in Tampa (2026)',
+      desc='Tampa corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
+      screened='about 390 companies screened, from more than 360 Google Maps listings in Hillsborough County plus Clutch, DesignRush and search results'),
 ]
 def shell():
     h=open(os.path.join(ROOT,'government-video-production-companies/index.html')).read()
@@ -263,7 +273,7 @@ def main():
     hub=(f'<section class="crh" style="padding-bottom:40px"><div class="chip eyebrow">City rankings · 2026</div><h1 class="disp">Best Corporate Video Production Companies by City</h1>'
          f'<p class="intro">Local rankings of corporate video production companies, built on the same rules in every city: a verified office, commissioned work for organizations, a team, and 11+ finished client videos in the last three years.</p></section>'
          f'<div class="crcities">{tiles}</div><section class="crsec"><div class="crnote"><a href="/city-rankings/methodology/">How we rank cities →</a></div></section>')
-    open(os.path.join(ROOT,'city-rankings','index.html'),'w').write(page('Best Corporate Video Production Companies by City (2026)','Local rankings of corporate video production companies in New York, Chicago, Washington DC, San Francisco, Boston, Atlanta, Dallas and San Diego, built on the same verified rules.',SITE+'/city-rankings/','<a href="/">Ranking</a> / City rankings',hub))
+    open(os.path.join(ROOT,'city-rankings','index.html'),'w').write(page('Best Corporate Video Production Companies by City (2026)','Local rankings of corporate video production companies in New York, Chicago, Washington DC, San Francisco, Boston, Atlanta, Dallas, San Diego, Las Vegas and Tampa, built on the same verified rules.',SITE+'/city-rankings/','<a href="/">Ranking</a> / City rankings',hub))
     md=open(RS+'/methodology_en.md').read()
     body='<section class="crh" style="padding-bottom:40px"><div class="chip eyebrow">City rankings</div><h1 class="disp">How We Rank Corporate Video Production Companies by City</h1></section><div class="prose" style="max-width:860px;font-size:17px;line-height:1.7">'+md2html(md)+'</div>'
     os.makedirs(os.path.join(ROOT,'city-rankings','methodology'),exist_ok=True)

@@ -6771,5 +6771,718 @@
     ]
    }
   ]
+ },
+ "las-vegas": {
+  "name": "Las Vegas",
+  "n": 4,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "Cerious Productions",
+    "u": "https://cerious.com/",
+    "d": "cerious.com",
+    "r": 1,
+    "s": "81.9",
+    "e": true,
+    "city": "Arts District",
+    "kind": "Event + brand activation video",
+    "tag": "Same-day edits, trade-show and activation films for global brands at Las Vegas events",
+    "band": "Strong group",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1163357177",
+      "th": "https://i.vimeocdn.com/video/2136577464-2a3bc279a82d110d8e4469140d5dba75b695a945204a199653f42fe4bc9ce675-d_640",
+      "t": "L'Oréal / CES 2026 Same Day Edit",
+      "u": "https://vimeo.com/1163357177",
+      "pl": "vimeo",
+      "c": "L'Oréal",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1082644988",
+      "th": "https://i.vimeocdn.com/video/2013673637-798b509aea9c3a04e6e4c5e911671c2016f2814343edcdfa45b839dbc8ec1020-d_640",
+      "t": "Microsoft / ServiceNow Knowledge25 - Celebration Dinner",
+      "u": "https://vimeo.com/1082644988",
+      "pl": "vimeo",
+      "c": "Microsoft",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/906890805",
+      "th": "https://i.vimeocdn.com/video/1788922074-609b1eae8a9076b18644978051c68a0d453d32a3b600ec54fa57df22ebac658f-d_640",
+      "t": "Heineken / F1 Activation",
+      "u": "https://vimeo.com/906890805",
+      "pl": "vimeo",
+      "c": "Heineken",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/919293957",
+      "th": "https://i.vimeocdn.com/video/1808713636-982bed393b07df6fe5310a8d9a1fd5bd187a809ad4db26d4c8646daf36342e97-d_640",
+      "t": "Prudential / WPO Event",
+      "u": "https://vimeo.com/919293957",
+      "pl": "vimeo",
+      "c": "Prudential",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/935673776",
+      "th": "https://i.vimeocdn.com/video/1834987749-95ef0ed0164af13bf839fb69fc93c60b03dc112a8c3b2d26973da1c12bda6a8e-d_640",
+      "t": "Hyundai ISRI - SDE",
+      "u": "https://vimeo.com/935673776",
+      "pl": "vimeo",
+      "c": "Hyundai",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "In Color Studios",
+    "u": "https://incolorstudios.com/",
+    "d": "incolorstudios.com",
+    "r": 2,
+    "s": "79.2",
+    "e": true,
+    "city": "Paradise",
+    "kind": "Commercials + studio production",
+    "tag": "Commercials, brand content and conference shoots, with its own cyclorama and green-screen stages",
+    "band": "Strong group",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/996557582",
+      "th": "https://i.vimeocdn.com/video/1994989795-1724d428b4204f393184734074d0a1f8d0eb2f4f1ab811fe2aaf6970eef43656-d_640",
+      "t": "Transforming Industries with AI: Dell and NVIDIA",
+      "u": "https://vimeo.com/996557582",
+      "pl": "vimeo",
+      "c": "Dell Technologies x NVIDIA",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1194865361",
+      "th": "https://i.vimeocdn.com/video/2160637038-5d47d15044b1c4bc6504e581e56026a4c048b00ca010d96edc647a1c40d6983c-d_640",
+      "t": "WEX Benefits Commercial",
+      "u": "https://vimeo.com/1194865361",
+      "pl": "vimeo",
+      "c": "WEX",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/973502286",
+      "th": "https://i.vimeocdn.com/video/1887662652-fb48db8140588cdcab4894d7a7c4ca76de96d8f5e56c18f154effd279ad29436-d_640",
+      "t": "Bellagio Casino Host - Architecture Showcase",
+      "u": "https://vimeo.com/973502286",
+      "pl": "vimeo",
+      "c": "Bellagio (MGM Resorts)",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1168600411",
+      "th": "https://i.vimeocdn.com/video/2127121996-79cb7613edf618b0011a5015fb0e6873dff8d82b4e46c7fb32055c94d29e49f0-d_640",
+      "t": "Why Agents Use Zillow Showcase",
+      "u": "https://vimeo.com/1168600411",
+      "pl": "vimeo",
+      "c": "Zillow",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1131825808",
+      "th": "https://i.vimeocdn.com/video/2075879307-15915291314d18f063c6ad5637d72a39311f272fb01d092a7c0df7864d8208d9-d_640",
+      "t": "Palms Commercial",
+      "u": "https://vimeo.com/1131825808",
+      "pl": "vimeo",
+      "c": "Palms Casino Resort",
+      "y": 2025
+     }
+    ]
+   },
+   {
+    "n": "Levy Production Group",
+    "u": "https://www.levyproductiongroup.com/",
+    "d": "levyproductiongroup.com",
+    "r": 3,
+    "s": "62.8",
+    "e": true,
+    "city": "Southwest",
+    "kind": "TV + marketing video",
+    "tag": "Marketing videos, commercials and trade-show coverage for resorts, brands and unions",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/HEv_wUm4Cns",
+      "th": "https://i.ytimg.com/vi/HEv_wUm4Cns/hqdefault.jpg",
+      "t": "Moen Product Demos at KBIS",
+      "u": "https://www.youtube.com/watch?v=HEv_wUm4Cns",
+      "pl": "youtube",
+      "c": "Moen",
+      "y": 2023
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/C1340PtSZII",
+      "th": "https://i.ytimg.com/vi/C1340PtSZII/hqdefault.jpg",
+      "t": "Frankie Moreno Live (Westgate)",
+      "u": "https://www.youtube.com/watch?v=C1340PtSZII",
+      "pl": "youtube",
+      "c": "Westgate Las Vegas",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/BuvlheAlWD8",
+      "th": "https://i.ytimg.com/vi/BuvlheAlWD8/hqdefault.jpg",
+      "t": "Rio Las Vegas Convention Center Marketing Video",
+      "u": "https://www.youtube.com/watch?v=BuvlheAlWD8",
+      "pl": "youtube",
+      "c": "Rio Las Vegas",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/qvGZxa8Nhvc",
+      "th": "https://i.ytimg.com/vi/qvGZxa8Nhvc/hqdefault.jpg",
+      "t": "Alliance for Automotive Innovation",
+      "u": "https://www.youtube.com/watch?v=qvGZxa8Nhvc",
+      "pl": "youtube",
+      "c": "Alliance for Automotive Innovation",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/cPVpvb_Iw1o",
+      "th": "https://i.ytimg.com/vi/cPVpvb_Iw1o/hqdefault.jpg",
+      "t": "SECLOCK: Expanded West Coast Operations",
+      "u": "https://www.youtube.com/watch?v=cPVpvb_Iw1o",
+      "pl": "youtube",
+      "c": "SECLOCK",
+      "y": 2025
+     }
+    ]
+   },
+   {
+    "n": "Boom Video Productions",
+    "u": "https://www.boomvidpro.com/",
+    "d": "boomvidpro.com",
+    "r": 4,
+    "s": "43.2",
+    "e": true,
+    "city": "Downtown Henderson",
+    "kind": "Explainers + nonprofit stories",
+    "tag": "Explainer videos, brand films and gala tributes for small businesses and nonprofits",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/v9Fu7ht8_cM",
+      "th": "https://i.ytimg.com/vi/v9Fu7ht8_cM/hqdefault.jpg",
+      "t": "Junior Achievement Brand Film",
+      "u": "https://www.youtube.com/watch?v=v9Fu7ht8_cM",
+      "pl": "youtube",
+      "c": "Junior Achievement of Southern Nevada",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/w9SuElNGGIM",
+      "th": "https://i.ytimg.com/vi/w9SuElNGGIM/hqdefault.jpg",
+      "t": "The Face of GRN Vision / Brand Video",
+      "u": "https://www.youtube.com/watch?v=w9SuElNGGIM",
+      "pl": "youtube",
+      "c": "GRN Vision",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/sCFegZ2teXw",
+      "th": "https://i.ytimg.com/vi/sCFegZ2teXw/hqdefault.jpg",
+      "t": "2024 GiGi's Playhouse Gala Recap",
+      "u": "https://www.youtube.com/watch?v=sCFegZ2teXw",
+      "pl": "youtube",
+      "c": "GiGi's Playhouse Las Vegas",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/IHXF85Lh744",
+      "th": "https://i.ytimg.com/vi/IHXF85Lh744/hqdefault.jpg",
+      "t": "HCC Leadership Henderson Celebration Video",
+      "u": "https://www.youtube.com/watch?v=IHXF85Lh744",
+      "pl": "youtube",
+      "c": "Henderson Chamber of Commerce",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/qMj9u9Ap2us",
+      "th": "https://i.ytimg.com/vi/qMj9u9Ap2us/hqdefault.jpg",
+      "t": "Rapport Leadership Explainer Video",
+      "u": "https://www.youtube.com/watch?v=qMj9u9Ap2us",
+      "pl": "youtube",
+      "c": "Rapport Leadership",
+      "y": 2026
+     }
+    ]
+   }
+  ]
+ },
+ "tampa": {
+  "name": "Tampa",
+  "n": 5,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "Farmore",
+    "u": "https://farmore.io/",
+    "d": "farmore.io",
+    "r": 1,
+    "s": "85.2",
+    "e": true,
+    "city": "Town 'n' Country",
+    "kind": "Commercials + case studies",
+    "tag": "Spots, social campaigns and customer case studies for national consumer brands and Tampa companies",
+    "band": "Leader",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/914899749",
+      "th": "https://i.vimeocdn.com/video/1801684727-f2867f23c115cf6cb713c788470bc4d1a68abc8393de2323ba3759080f980545-d_640",
+      "t": "Walmart / Sensory Friendly Hours",
+      "u": "https://vimeo.com/914899749",
+      "pl": "vimeo",
+      "c": "Walmart",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1178565464",
+      "th": "https://i.vimeocdn.com/video/2164241302-54c5f515958e4a691f07085acc18f00caccba39e51056fa8bb695bf0e0b02868-d_640",
+      "t": "Goodnites Bedwetting Breakthroughs ft. Dr. Beachgem",
+      "u": "https://vimeo.com/1178565464",
+      "pl": "vimeo",
+      "c": "Kimberly-Clark (Goodnites)",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1206268298",
+      "th": "https://i.vimeocdn.com/video/2175070639-52899da2c7c155c5ea076cc955c2306b28951e0647fcab149bf5a58c750099a5-d_640",
+      "t": "Peoples Gas Case Study / Saddlecreek Logistics",
+      "u": "https://vimeo.com/1206268298",
+      "pl": "vimeo",
+      "c": "TECO Peoples Gas",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1255485706",
+      "th": "https://i.vimeocdn.com/video/2237861313-0d1288f01bd426b482f400d1915f29a5dbfcfa082ae6a24967a093530e3cc13d-d_640",
+      "t": "Jai Alai / The Christmas Batch",
+      "u": "https://vimeo.com/1255485706",
+      "pl": "vimeo",
+      "c": "Cigar City Brewing",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1155038834",
+      "th": "https://i.vimeocdn.com/video/2107575690-f5830fce37345a7b240c9e112c1da4ef165894785fbad646f42e3c5510946969-d_640",
+      "t": "Bagels Deserve Pepsi (feat. Brandon Hagel)",
+      "u": "https://vimeo.com/1155038834",
+      "pl": "vimeo",
+      "c": "Pepsi x Tampa Bay Lightning",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Diamond View",
+    "u": "https://diamondview.io/",
+    "d": "diamondview.io",
+    "r": 2,
+    "s": "82.9",
+    "e": true,
+    "city": "North Tampa",
+    "kind": "Sports + brand content",
+    "tag": "Show opens for pro teams plus brand films for national consumer and travel brands",
+    "band": "Strong group",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1014374300",
+      "th": "https://i.vimeocdn.com/video/1932457097-da332d58185680f5b9e5a901918de38ecac65b08779d915e175b54078704b1ce-d_640",
+      "t": "Publix - Back to School",
+      "u": "https://vimeo.com/1014374300",
+      "pl": "vimeo",
+      "c": "Publix",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "Company Man Studios",
+    "u": "https://companymanstudios.com/",
+    "d": "companymanstudios.com",
+    "r": 3,
+    "s": "76.6",
+    "e": true,
+    "city": "Seminole Heights",
+    "kind": "Brand films + animation",
+    "tag": "Brand films, product videos and explainer animation for fintech, software and consumer brands",
+    "band": "Strong group",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/HAYyUETedco",
+      "th": "https://i.ytimg.com/vi/HAYyUETedco/hqdefault.jpg",
+      "t": "Origence - Hype Video",
+      "u": "https://www.youtube.com/watch?v=HAYyUETedco",
+      "pl": "youtube",
+      "c": "Origence",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/NnIBSM4hBrs",
+      "th": "https://i.ytimg.com/vi/NnIBSM4hBrs/hqdefault.jpg",
+      "t": "PSCU - Product Video",
+      "u": "https://www.youtube.com/watch?v=NnIBSM4hBrs",
+      "pl": "youtube",
+      "c": "PSCU (Velera)",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/CjuY8CgNI3o",
+      "th": "https://i.ytimg.com/vi/CjuY8CgNI3o/hqdefault.jpg",
+      "t": "University of Tampa - College of Business",
+      "u": "https://www.youtube.com/watch?v=CjuY8CgNI3o",
+      "pl": "youtube",
+      "c": "University of Tampa",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/ncysuDFD59Y",
+      "th": "https://i.ytimg.com/vi/ncysuDFD59Y/hqdefault.jpg",
+      "t": "ConnectWise - Cybersecurity Video",
+      "u": "https://www.youtube.com/watch?v=ncysuDFD59Y",
+      "pl": "youtube",
+      "c": "ConnectWise",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "3Figs Media",
+    "u": "https://3figsmedia.com/",
+    "d": "3figsmedia.com",
+    "r": 4,
+    "s": "43.8",
+    "e": false,
+    "city": "Town 'n' Country",
+    "kind": "Event + community video",
+    "tag": "Gala films, award tributes and event highlights for chambers, parishes and nonprofits",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/P4mb-CMiNag",
+      "th": "https://i.ytimg.com/vi/P4mb-CMiNag/hqdefault.jpg",
+      "t": "West Tampa Chamber of Commerce Gala Video",
+      "u": "https://www.youtube.com/watch?v=P4mb-CMiNag",
+      "pl": "youtube",
+      "c": "West Tampa Chamber of Commerce",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/CgpBwstNzxs",
+      "th": "https://i.ytimg.com/vi/CgpBwstNzxs/hqdefault.jpg",
+      "t": "Latino Unido's Luncheon 2026 Highlights",
+      "u": "https://www.youtube.com/watch?v=CgpBwstNzxs",
+      "pl": "youtube",
+      "c": "City of Tampa Mayor's Hispanic Advisory Council",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/4EORLNb6zgA",
+      "th": "https://i.ytimg.com/vi/4EORLNb6zgA/hqdefault.jpg",
+      "t": "GTE BBBS Presentation Video",
+      "u": "https://www.youtube.com/watch?v=4EORLNb6zgA",
+      "pl": "youtube",
+      "c": "GTE Financial / BBBS Tampa Bay",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/mwKnrmoPI2o",
+      "th": "https://i.ytimg.com/vi/mwKnrmoPI2o/hqdefault.jpg",
+      "t": "Skyway Marina District Sabor Salsa 2025",
+      "u": "https://www.youtube.com/watch?v=mwKnrmoPI2o",
+      "pl": "youtube",
+      "c": "Skyway Marina District",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/3AD-9FRAcHE",
+      "th": "https://i.ytimg.com/vi/3AD-9FRAcHE/hqdefault.jpg",
+      "t": "DOSP - Catholic Youth Rally 2024",
+      "u": "https://www.youtube.com/watch?v=3AD-9FRAcHE",
+      "pl": "youtube",
+      "c": "Diocese of St. Petersburg",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "Premium Media",
+    "u": "https://premiummediafl.com/",
+    "d": "premiummediafl.com",
+    "r": 5,
+    "s": "40.0",
+    "e": true,
+    "city": "Plant City",
+    "kind": "Local commercials",
+    "tag": "TV and web commercials for attractions, trades and local businesses east of Tampa",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/6Lg3gunFcI4",
+      "th": "https://i.ytimg.com/vi/6Lg3gunFcI4/hqdefault.jpg",
+      "t": "Dinosaur World Summer Nostalgia Commercial",
+      "u": "https://www.youtube.com/watch?v=6Lg3gunFcI4",
+      "pl": "youtube",
+      "c": "Dinosaur World Florida",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/YmFowRblcG8",
+      "th": "https://i.ytimg.com/vi/YmFowRblcG8/hqdefault.jpg",
+      "t": "Choo Choo Lawn Equipment Commercial",
+      "u": "https://www.youtube.com/watch?v=YmFowRblcG8",
+      "pl": "youtube",
+      "c": "Choo Choo Lawn Equipment",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/whJGKrBMVQ0",
+      "th": "https://i.ytimg.com/vi/whJGKrBMVQ0/hqdefault.jpg",
+      "t": "BCH Mechanical Sprinkler Training",
+      "u": "https://www.youtube.com/watch?v=whJGKrBMVQ0",
+      "pl": "youtube",
+      "c": "BCH Mechanical",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/UV15sXZVRF4",
+      "th": "https://i.ytimg.com/vi/UV15sXZVRF4/hqdefault.jpg",
+      "t": "Air Commanders HVAC Commercial",
+      "u": "https://www.youtube.com/watch?v=UV15sXZVRF4",
+      "pl": "youtube",
+      "c": "Air Commanders HVAC",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/ok2dtsd4FMs",
+      "th": "https://i.ytimg.com/vi/ok2dtsd4FMs/hqdefault.jpg",
+      "t": "Navigator Academy Summer 2025 Commercial",
+      "u": "https://www.youtube.com/watch?v=ok2dtsd4FMs",
+      "pl": "youtube",
+      "c": "Navigator Academy",
+      "y": 2025
+     }
+    ]
+   }
+  ]
  }
 }
