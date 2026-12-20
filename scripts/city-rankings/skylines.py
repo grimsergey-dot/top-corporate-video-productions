@@ -393,7 +393,71 @@ def tampa():
     b.append(path(f'M0,{H-14} C 280,{H-28} 560,{H-8} 860,{H-20} S 1240,{H-26} {W},{H-10} L{W},{H} L0,{H} Z',C['ink']))
     return wrap(''.join(b),(1200,90,44))
 
+def cincinnati():
+    import math as m
+    b=[]; G=280
+    b.append(generic(101,G,C['far'],50,150,28,62,x0=520,x1=1260))
+    b.append(generic(102,G,C['mid'],40,120,26,56,x0=520,x1=1260,win=C['win'],skip=((640,720),(820,920),(1000,1080))))
+    # Carew-style art-deco tower: stepped setbacks
+    cx=680; b.append(rect(cx-40,G-150,80,150,C['mid2'])); b.append(rect(cx-30,G-190,60,40,C['mid2'])); b.append(rect(cx-20,G-215,40,25,C['mid2'])); b.append(rect(cx-10,G-232,20,17,C['mid2']))
+    b.append(windows(cx-36,G-144,72,138,C['win'],cols=8,rows=14,op=.35,seed=103))
+    # tall tower with an open "tiara" crown
+    tx=870; b.append(rect(tx-30,G-236,60,236,C['front'])); b.append(windows(tx-26,G-228,52,222,C['win'],cols=6,rows=24,op=.35,seed=104))
+    b.append(path(f'M{tx-34},{G-236} Q{tx-22},{G-300} {tx},{G-276} Q{tx+22},{G-300} {tx+34},{G-236}',"none",f' stroke="{C["front"]}" stroke-width="5"'))
+    b.append(path(f'M{tx-20},{G-236} Q{tx-10},{G-280} {tx},{G-262} Q{tx+10},{G-280} {tx+20},{G-236}',"none",f' stroke="{C["front"]}" stroke-width="3"'))
+    # slab tower
+    sx=1040; b.append(rect(sx-34,G-178,68,178,C['front'])); b.append(windows(sx-30,G-170,60,164,C['win'],cols=7,rows=18,op=.35,seed=105))
+    # hills of Kentucky on the left
+    b.append(path(f'M0,{G} L0,{G-70} C 120,{G-120} 260,{G-60} 380,{G-96} S 520,{G-40} 560,{G-30} L560,{G} Z',C['far']))
+    b.append(trees(106,G+2,C['mid2'],22,0,520,10,18))
+    # river
+    b.append(rect(0,G,W,H-G,'#3F2A9A')); b.append(waves(G+22,C['mid2']))
+    # Roebling-style suspension bridge: two stone towers, cables, deck
+    L,R,top,dk=150,560,G-150,G-8
+    for x in (L,R):
+        b.append(rect(x-18,top,36,dk-top+60,C['mid2'])); b.append(rect(x-24,top-10,48,12,C['mid2']))
+        b.append(path(f'M{x-8},{top+30} L{x-8},{top+70} Q{x},{top+56} {x+8},{top+70} L{x+8},{top+30} Z',C['deep']))
+    b.append(path(f'M{L},{top} Q{(L+R)/2},{dk-10} {R},{top}',"none",f' stroke="{C["ink"]}" stroke-width="3"'))
+    b.append(path(f'M-60,{dk-6} Q{(L-60)/2},{top+40} {L},{top}',"none",f' stroke="{C["ink"]}" stroke-width="3"'))
+    b.append(path(f'M{R},{top} Q{R+120},{top+50} {R+190},{dk-6}',"none",f' stroke="{C["ink"]}" stroke-width="3"'))
+    for i in range(1,20):
+        t=i/20; x=L+(R-L)*t; y=(1-t)**2*top+2*(1-t)*t*(dk-10)+t*t*top
+        b.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{x:.1f}" y2="{dk}" stroke="{C["ink"]}" stroke-width="1" opacity=".6"/>')
+    b.append(rect(-20,dk,R+230,8,C['front']))
+    b.append(path(f'M0,{H-14} C 280,{H-28} 560,{H-8} 860,{H-20} S 1240,{H-26} {W},{H-10} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1240,86,42))
+
+def houston():
+    import math as m
+    b=[]; G=300
+    b.append(generic(111,G,C['far'],60,170,28,64,x0=260,x1=1200))
+    b.append(generic(112,G,C['mid'],40,130,26,58,x0=260,x1=1200,win=C['win'],skip=((420,520),(600,700),(780,900),(980,1080))))
+    # gothic stepped-gable tower
+    gx=470; b.append(rect(gx-40,G-190,80,190,C['mid2']))
+    for k,(w,h) in enumerate(((80,190),(60,226),(40,256))):
+        b.append(poly([(gx-w/2,G-h),(gx-w/2+w/6,G-h-20),(gx-w/2+w/3,G-h),(gx,G-h-24),(gx+w/2-w/3,G-h),(gx+w/2-w/6,G-h-20),(gx+w/2,G-h)],C['mid2']))
+        if k<2: b.append(rect(gx-w/2+10,G-h-(36 if k==0 else 30),w-20,36 if k==0 else 30,C['mid2']))
+    b.append(windows(gx-36,G-184,72,178,C['win'],cols=8,rows=18,op=.35,seed=113))
+    # twin trapezoid towers with a gap
+    for dx,flip in ((640,1),(700,-1)):
+        b.append(poly([(dx-26,G),(dx-26,G-200 if flip>0 else G-176),(dx+26,G-176 if flip>0 else G-200),(dx+26,G)],C['front']))
+    b.append(windows(614,G-168,46,160,C['win'],cols=5,rows=16,op=.3,seed=114)); b.append(windows(678,G-168,46,160,C['win'],cols=5,rows=16,op=.3,seed=115))
+    # tallest tower: five-sided, flat top
+    jx=840; b.append(poly([(jx-36,G),(jx-36,G-262),(jx-8,G-276),(jx+36,G-262),(jx+36,G)],C['front']))
+    b.append(windows(jx-32,G-254,64,248,C['win'],cols=7,rows=26,op=.35,seed=116))
+    # slender spire tower off to the west with a beacon
+    wx=1240; b.append(poly([(wx-22,G),(wx-22,G-210),(wx,G-246),(wx+22,G-210),(wx+22,G)],C['mid2'])); b.append(windows(wx-18,G-204,36,198,C['win'],cols=4,rows=22,op=.35,seed=117))
+    b.append(f'<circle cx="{wx}" cy="{G-252}" r="5" fill="{C["sun"]}"/>')
+    # oaks along the bayou
+    b.append(trees(118,G+4,C['mid2'],30,0,1440,10,20)); b.append(trees(119,G+4,C['pink'],8,0,1440,9,14))
+    b.append(rect(0,G,W,H-G,C['deep']))
+    # freeway ribbons
+    b.append(path(f'M0,{G+22} C 360,{G+8} 720,{G+34} 1080,{G+16} S 1360,{G+10} {W},{G+20}',"none",f' stroke="{C["mid2"]}" stroke-width="6" opacity=".7"'))
+    b.append(''.join(rect(x,G+30,30,3,C['sun'],' opacity=".55"') for x in range(30,W,80)))
+    b.append(path(f'M0,{G+40} C 300,{G+30} 640,{G+50} 960,{G+38} S 1320,{G+32} {W},{G+44} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1080,76,42))
+
 os.makedirs('../../assets/city',exist_ok=True)
-for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego),('las-vegas',lasvegas),('tampa',tampa)]:
+for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego),('las-vegas',lasvegas),('tampa',tampa),('cincinnati',cincinnati),('houston',houston)]:
     open(f'../../assets/city/{n}.svg','w').write(f())
 print('ok')

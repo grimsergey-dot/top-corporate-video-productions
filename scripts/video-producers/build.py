@@ -29,6 +29,7 @@ LOCS = [
     dict(key='san-diego', slug='san-diego', tab='San Diego', name='San Diego', short='San Diego', lat=32.7157, lon=-117.1611),
     dict(key='las-vegas', slug='las-vegas', tab='Las Vegas', name='Las Vegas', short='Las Vegas', lat=36.1699, lon=-115.1398),
     dict(key='tampa', slug='tampa', tab='Tampa', name='Tampa', short='Tampa', lat=27.9506, lon=-82.4572),
+    dict(key='cincinnati', slug='cincinnati', tab='Cincinnati', name='Cincinnati', short='Cincinnati', lat=39.1031, lon=-84.512),
 ]
 SEO = json.load(open(os.path.join(HERE, 'seo.json'))) if os.path.exists(os.path.join(HERE, 'seo.json')) else {}
 
@@ -277,7 +278,7 @@ def page(L, all_counts):
         h1 = seo.get('h1', 'Corporate Video Producers in %s' % L['name'])
         title = seo.get('title', 'Corporate Video Producers in %s (2026)' % L['short'])
         desc = seo.get('desc', 'Find a video producer in %s: %d producers named by %d ranked local corporate video studios. Real offices, recent client work, one brief.' % (L['name'], n_people, len(st)))
-        intro = seo.get('intro', ('Find a corporate video producer in %s: %d producers at %d of the %d local production companies in our city ranking — the studios that name their producers on their own websites. Every studio passed the same checks: a real office in ' + ('the Dallas area' if key == 'dallas' else 'the San Diego area' if key == 'san-diego' else 'the Las Vegas area' if key == 'las-vegas' else 'Hillsborough County' if key == 'tampa' else 'the city') + ', commissioned work for organizations and at least 11 client videos in three years.') % (L['name'], n_people, len(st), TOTAL[key]))
+        intro = seo.get('intro', ('Find a corporate video producer in %s: %d producers at %d of the %d local production companies in our city ranking — the studios that name their producers on their own websites. Every studio passed the same checks: a real office in ' + ('the Dallas area' if key == 'dallas' else 'the San Diego area' if key == 'san-diego' else 'the Las Vegas area' if key == 'las-vegas' else 'Hillsborough County' if key == 'tampa' else 'Hamilton County or Northern Kentucky' if key == 'cincinnati' else 'the city') + ', commissioned work for organizations and at least 11 client videos in three years.') % (L['name'], n_people, len(st), TOTAL[key]))
         h2 = '%s studios and their producers' % L['name']
         crumbs = '<a href="/">Ranking</a> / <a href="/video-producers/">Video producers</a> / <span>%s</span>' % E(L['name'])
         facts = [(n_people, 'producers named by these studios'), (len(st), 'ranked %s studios that name producers' % L['short']), (TOTAL[key], 'studios in our %s ranking' % L['short']), (0, 'paid placements')]

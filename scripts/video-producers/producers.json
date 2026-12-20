@@ -1,5 +1,5 @@
 {
- "_checked": "December 19, 2026",
+ "_checked": "December 20, 2026",
  "digitalbrew.com": {
   "team": "https://www.digitalbrew.com/who-we-are/",
   "people": [
@@ -787,6 +787,28 @@
    {
     "n": "Susan Mulvey",
     "t": "Executive Producer"
+   }
+  ]
+ },
+ "yellow-haus.com": {
+  "team": "https://yellow-haus.com/about/",
+  "people": [
+   {
+    "n": "Jeff Bucalo",
+    "t": "Founding Partner, Producer/Organizer"
+   }
+  ]
+ },
+ "oddbeast.tv": {
+  "team": "https://oddbeast.tv/about/",
+  "people": [
+   {
+    "n": "Michael Brookbank",
+    "t": "Executive Producer"
+   },
+   {
+    "n": "Gracie Markus",
+    "t": "Producer"
    }
   ]
  }

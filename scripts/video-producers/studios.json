@@ -7484,5 +7484,549 @@
     ]
    }
   ]
+ },
+ "cincinnati": {
+  "name": "Cincinnati",
+  "n": 8,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "RESLV",
+    "u": "https://reslv.com/",
+    "d": "reslv.com",
+    "r": 1,
+    "s": "70.9",
+    "e": false,
+    "city": "Evanston",
+    "kind": "Brand + TV spots",
+    "tag": "Brand films, TV spots and animation for utilities, universities and Cincinnati institutions",
+    "band": "Leader",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1073283774",
+      "th": "https://i.vimeocdn.com/video/2002387539-a9f2c9acd46e078804e105bf7f6f27cd5be626fdf2b6e37264ac73865ce59995-d_640",
+      "t": "Duke Energy - Ohio Energy Choice Animation",
+      "u": "https://vimeo.com/1073283774",
+      "pl": "vimeo",
+      "c": "Duke Energy",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1176692775",
+      "th": "https://i.vimeocdn.com/video/2172574769-441ff7ad10ebc804277102ea66813318cb0917b9441ff2853119548efd1fc489-d_640",
+      "t": "UCIDD - Red and Black Blast 2026",
+      "u": "https://vimeo.com/1176692775",
+      "pl": "vimeo",
+      "c": "University of Cincinnati",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/998325561",
+      "th": "https://i.vimeocdn.com/video/1919197752-742989aa0bd9d5b5eaf9765b93cadc81417a022da18383bf90631cc07700c823-d_640",
+      "t": "Miami University / Pride Points",
+      "u": "https://vimeo.com/998325561",
+      "pl": "vimeo",
+      "c": "Miami University",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/973078127",
+      "th": "https://i.vimeocdn.com/video/1933330611-882b9696f14e001f0959e9396a9b92bb9fb240a75e3326122a795bda51cee079-d_640",
+      "t": "CCHMC / Patient Story TVC Atticus (30)",
+      "u": "https://vimeo.com/973078127",
+      "pl": "vimeo",
+      "c": "Cincinnati Children's Hospital Medical Center",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/915175423",
+      "th": "https://i.vimeocdn.com/video/1802123256-18770d71cca6a5039dd874446e0dea59ec7bee86e7d9e2d92cc9c7307c0375e1-d_640",
+      "t": "Enavate / Overall Brand Video",
+      "u": "https://vimeo.com/915175423",
+      "pl": "vimeo",
+      "c": "Enavate",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "Iron House Studios",
+    "u": "https://ironhousestudios.com/",
+    "d": "ironhousestudios.com",
+    "r": 2,
+    "s": "63.9",
+    "e": true,
+    "city": "Harrison",
+    "kind": "Brand stories",
+    "tag": "Brand, recruiting and patient-story videos for Cincinnati companies, nonprofits and the University of Cincinnati",
+    "band": "Strong group",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/927560210",
+      "th": "https://i.vimeocdn.com/video/1822505345-6be444b1430a9c73fcbaa376426bb5be07ad37cc4bc1366eaf2079e3307111a7-d_640",
+      "t": "Sodexo: Future Chefs Challenge",
+      "u": "https://vimeo.com/927560210",
+      "pl": "vimeo",
+      "c": "Sodexo",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/914538851",
+      "th": "https://i.vimeocdn.com/video/1801114365-312980af961127efbcc7e76b6eed91603f23bb03f4a165e530d7cc42dcfc1d9a-d_640",
+      "t": "UCO: RN2BSN",
+      "u": "https://vimeo.com/914538851",
+      "pl": "vimeo",
+      "c": "University of Cincinnati",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1182685175",
+      "th": "https://i.vimeocdn.com/video/2145361199-9f7e68149d26475f8a1c2fd7f7ffe781cc65af2c32eaa6a2817ebe8a406b5a43-d_640",
+      "t": "InfoTrust // Data Strategy Social",
+      "u": "https://vimeo.com/1182685175",
+      "pl": "vimeo",
+      "c": "InfoTrust",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1174933238",
+      "th": "https://i.vimeocdn.com/video/2135639521-3c9f9d19ea91c865e52afe0dba3c764f61c9b2f6b85246d29822d1b6786c7e45-d_640",
+      "t": "Easterseals Redwood: Mia's Story",
+      "u": "https://vimeo.com/1174933238",
+      "pl": "vimeo",
+      "c": "Easterseals Redwood",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Moonbuggy",
+    "u": "https://www.gomoonbuggy.com/",
+    "d": "gomoonbuggy.com",
+    "r": 3,
+    "s": "61.8",
+    "e": false,
+    "city": "Over-the-Rhine",
+    "kind": "Animation + tech explainers",
+    "tag": "Animated and live-action product videos for technology companies and university athletics",
+    "band": "Strong group",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://www.youtube-nocookie.com/embed/PEqzuluzPhI",
+      "th": "https://i.ytimg.com/vi/PEqzuluzPhI/hqdefault.jpg",
+      "t": "Dell Technologies - Lou Forest - Linear",
+      "u": "https://www.youtube.com/watch?v=PEqzuluzPhI",
+      "pl": "youtube",
+      "c": "Dell Technologies",
+      "y": 2024
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/zTdlH9c4GXA",
+      "th": "https://i.ytimg.com/vi/zTdlH9c4GXA/hqdefault.jpg",
+      "t": "Royal Caribbean Ice Skating Rink Safety / Live Action Instructional",
+      "u": "https://www.youtube.com/watch?v=zTdlH9c4GXA",
+      "pl": "youtube",
+      "c": "Royal Caribbean",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/gryk4hFz0ug",
+      "th": "https://i.ytimg.com/vi/gryk4hFz0ug/hqdefault.jpg",
+      "t": "Baystate Health - conference video for healthcare event",
+      "u": "https://www.youtube.com/watch?v=gryk4hFz0ug",
+      "pl": "youtube",
+      "c": "Baystate Health",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube-nocookie.com/embed/6fHA70DGPj0",
+      "th": "https://i.ytimg.com/vi/6fHA70DGPj0/hqdefault.jpg",
+      "t": "Times Square billboard - 2025 Heisman Winner - Fernando Mendoza",
+      "u": "https://www.youtube.com/watch?v=6fHA70DGPj0",
+      "pl": "youtube",
+      "c": "Indiana University Athletics",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Spotted Yeti Media",
+    "u": "https://www.spottedyeti.com/",
+    "d": "spottedyeti.com",
+    "r": 4,
+    "s": "60.0",
+    "e": true,
+    "city": "Covington, KY",
+    "kind": "Nonprofit + civic",
+    "tag": "Story-driven videos for Northern Kentucky institutions, nonprofits and the regional airport",
+    "band": "Strong group",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1050914243",
+      "th": "https://i.vimeocdn.com/video/1975618404-dfb57bfa2dd66cd29d1abf6302598c384b3c62885c90215313c81feca0793b65-d_640",
+      "t": "UC Online: BS in Medical Laboratory Science",
+      "u": "https://vimeo.com/1050914243",
+      "pl": "vimeo",
+      "c": "University of Cincinnati Online",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/954015190",
+      "th": "https://i.vimeocdn.com/video/1864653875-707708eead8651cb97b491f3b55851193c475cb60653d32a2efe99548604f664-d_640",
+      "t": "Cincinnati Opera: Single Tickets On Sale",
+      "u": "https://vimeo.com/954015190",
+      "pl": "vimeo",
+      "c": "Cincinnati Opera",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1091820900",
+      "th": "https://i.vimeocdn.com/video/2024756454-5965755ff0be1787b99f2941f23469e66680bb2ab03888c017a6ff410bc3c9fc-d_640",
+      "t": "CVG: Candace McGraw's Legacy as CEO",
+      "u": "https://vimeo.com/1091820900",
+      "pl": "vimeo",
+      "c": "CVG Airport",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/924719524",
+      "th": "https://i.vimeocdn.com/video/2062206107-9c51e3f380e5052affc6174a7402b4c631a265dae88eaebe37961ba1631b45f0-d_640",
+      "t": "PWC ToolBelt Ball: Alexis' Story",
+      "u": "https://vimeo.com/924719524",
+      "pl": "vimeo",
+      "c": "People Working Cooperatively",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/923349368",
+      "th": "https://i.vimeocdn.com/video/1815346472-9455ce6fd18b8f76985435bc13edf0defddbee95bd687e012de5f3b8d004e9c2-d_640",
+      "t": "Meet Me in NKY: Episode 6 Florence",
+      "u": "https://vimeo.com/923349368",
+      "pl": "vimeo",
+      "c": "meetNKY",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "OddBeast",
+    "u": "https://oddbeast.tv/",
+    "d": "oddbeast.tv",
+    "r": 5,
+    "s": "56.5",
+    "e": true,
+    "city": "Newport, KY",
+    "kind": "Commercials + motion",
+    "tag": "Live-action and motion-design spots for consumer brands and Cincinnati cultural institutions",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1086183245",
+      "th": "https://i.vimeocdn.com/video/2025634692-8c1902e7a1c344141ad023b678a3c242399f76625901d0ac8891b47237ec4285-d_640",
+      "t": "iRobot 705C",
+      "u": "https://vimeo.com/1086183245",
+      "pl": "vimeo",
+      "c": "iRobot",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1145978588",
+      "th": "https://i.vimeocdn.com/video/2095185392-cc06bfe3d70545e8ea0927b9d3bfddb89655fad90df691ac294ff22eeeca2a12-d_640",
+      "t": "CSO - Life is Good with Music",
+      "u": "https://vimeo.com/1145978588",
+      "pl": "vimeo",
+      "c": "Cincinnati Symphony Orchestra",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/901902709",
+      "th": "https://i.vimeocdn.com/video/1781059963-b44188b6861f046b3a35e10d95add712120644b66b503d5413bddaa3fc4fbba3-d_640",
+      "t": "Seagram's VO Whisky",
+      "u": "https://vimeo.com/901902709",
+      "pl": "vimeo",
+      "c": "Seagram's VO",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1141849857",
+      "th": "https://i.vimeocdn.com/video/2089397931-30ad493cc17ed1a58dd301485f31f73b431b861695a46e5f15d3bf7c87c1871b-d_640",
+      "t": "Graeter's Re-Brand Launch",
+      "u": "https://vimeo.com/1141849857",
+      "pl": "vimeo",
+      "c": "Graeter's",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1118153428",
+      "th": "https://i.vimeocdn.com/video/2058764737-3debf3ebd382eead88e2a0e5e995385e32f2c0907f6391736fa08e47afc5ade0-d_640",
+      "t": "Half Rez 2025 Opening Film",
+      "u": "https://vimeo.com/1118153428",
+      "pl": "vimeo",
+      "c": "Half Rez",
+      "y": 2025
+     }
+    ]
+   },
+   {
+    "n": "Drive Media House",
+    "u": "https://drivemediahouse.com/",
+    "d": "drivemediahouse.com",
+    "r": 6,
+    "s": "48.5",
+    "e": true,
+    "city": "Newport, KY",
+    "kind": "Commercials",
+    "tag": "Agency-partnered commercials for national consumer brands and regional health and utility clients",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1047216365",
+      "th": "https://i.vimeocdn.com/video/1973742929-363ad69c27a3d3845d795cde0fea225f2970ca7ba297f7a93c445c2935e0214a-d_640",
+      "t": "UC Health Anthem",
+      "u": "https://vimeo.com/1047216365",
+      "pl": "vimeo",
+      "c": "UC Health",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/927134085",
+      "th": "https://i.vimeocdn.com/video/1830571554-18a1b432a4d4689265cb282b25c3b3c51db0772169ea418988f5ed3f96b13479-d_640",
+      "t": "DUDE Wipes \"Hazelbutt\"",
+      "u": "https://vimeo.com/927134085",
+      "pl": "vimeo",
+      "c": "DUDE Wipes",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/996275232",
+      "th": "https://i.vimeocdn.com/video/1912431818-66b0b4bf1c23d1a672c686d6259b788158f4860efb419c83a50e58b8a0d12b2f-d_640",
+      "t": "Garden Veggie Snacks \"Yumbelievably Delicious\"",
+      "u": "https://vimeo.com/996275232",
+      "pl": "vimeo",
+      "c": "Garden Veggie Snacks",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1066670426",
+      "th": "https://i.vimeocdn.com/video/2011192312-21d29c57520717ae38193f9024a470fc5f86ee37888531de763c84f9f7eacc5d-d_640",
+      "t": "Great Parks \"Come grow with us\"",
+      "u": "https://vimeo.com/1066670426",
+      "pl": "vimeo",
+      "c": "Great Parks of Hamilton County",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1088134533",
+      "th": "https://i.vimeocdn.com/video/2020299339-00e0cfc386eff0c24b4f8df474bc93f1a62d34ff50af6cbb82a16259d017b009-d_640",
+      "t": "Wasted Food Stops With Us - Stick To Your Morels!",
+      "u": "https://vimeo.com/1088134533",
+      "pl": "vimeo",
+      "c": "Hamilton County R3Source",
+      "y": 2025
+     }
+    ]
+   },
+   {
+    "n": "Yellowhaus Studio",
+    "u": "https://yellow-haus.com/",
+    "d": "yellow-haus.com",
+    "r": 7,
+    "s": "45.9",
+    "e": true,
+    "city": "Walnut Hills",
+    "kind": "Branded series",
+    "tag": "Documentary-style series and brand films for public agencies, park districts and outdoor brands",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1217095598",
+      "th": "https://i.vimeocdn.com/video/2188697839-483c1f61248a30ef18ce4babad7f14b9944ef9c6580efb6168aaa464a74a69a8-d_640",
+      "t": "LA DCR - Day in the Life Series / Nova Grow Labs",
+      "u": "https://vimeo.com/1217095598",
+      "pl": "vimeo",
+      "c": "Los Angeles Department of Cannabis Regulation",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1085701221",
+      "th": "https://i.vimeocdn.com/video/2017319014-3f51c57da62c318b3d61a4ce121508edebb185ff4470a822279a18a3b4a4ef74-d_640",
+      "t": "metroparks 70th edit ( )",
+      "u": "https://vimeo.com/1085701221",
+      "pl": "vimeo",
+      "c": "MetroParks of Butler County",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1094754396",
+      "th": "https://i.vimeocdn.com/video/2028390120-903d381d39a02dc8c04bbdc262f23cf8692ff6e1b71fc32673c6cfa66ece0486-d_640",
+      "t": "GCI Outdoor - Rock You",
+      "u": "https://vimeo.com/1094754396",
+      "pl": "vimeo",
+      "c": "GCI Outdoor",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1217081671",
+      "th": "https://i.vimeocdn.com/video/2188677773-a66e2c1f286eea9fb4d2690914eb244a480141df826f83d33f96473d12da83d8-d_640",
+      "t": "Mike Albert / Cam Taylor-Britt - Home To Stadium",
+      "u": "https://vimeo.com/1217081671",
+      "pl": "vimeo",
+      "c": "Mike Albert Fleet Solutions",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "EarlyBird Films",
+    "u": "https://earlybirdfilms.co/",
+    "d": "earlybirdfilms.co",
+    "r": 8,
+    "s": "42.5",
+    "e": true,
+    "city": "Lower Price Hill",
+    "kind": "Narrative brand films",
+    "tag": "Narrative-style recruitment and brand films for universities and Midwest manufacturers",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1010811471",
+      "th": "https://i.vimeocdn.com/video/1928870378-2f21ea502a9555889c4669d0170fb422160c09b722ffa7f435ba2c98a3d1cea8-d_640",
+      "t": "BGSU Thompson Working Families Scholarship",
+      "u": "https://vimeo.com/1010811471",
+      "pl": "vimeo",
+      "c": "Bowling Green State University",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1056466347",
+      "th": "https://i.vimeocdn.com/video/1982222062-990325b65e9723967c47204d5e1d1a4c21b46418d65bd6686836f4af258ec8c7-d_640",
+      "t": "United Performance Metals \"Additive\"",
+      "u": "https://vimeo.com/1056466347",
+      "pl": "vimeo",
+      "c": "United Performance Metals",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1077699471",
+      "th": "https://i.vimeocdn.com/video/2007777167-f890a90895a943ecb05250c4eda8d3d953e7335b82f02ef0e8f1bc9ca0dd55ea-d_640",
+      "t": "Palmer Donavin Step 6 - Re-Assembly, QC, Packaging",
+      "u": "https://vimeo.com/1077699471",
+      "pl": "vimeo",
+      "c": "Palmer Donavin",
+      "y": 2025
+     }
+    ]
+   }
+  ]
  }
 }
