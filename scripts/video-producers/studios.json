@@ -7603,7 +7603,13 @@
     "kind": "Brand + TV spots",
     "tag": "Brand films, TV spots and animation for utilities, universities and Cincinnati institutions",
     "band": "Leader",
-    "reel": null,
+    "reel": {
+     "em": "https://player.vimeo.com/video/1073283774",
+     "th": "https://i.vimeocdn.com/video/2002387539-a9f2c9acd46e078804e105bf7f6f27cd5be626fdf2b6e37264ac73865ce59995-d_640",
+     "t": "Duke Energy - Ohio Energy Choice Animation",
+     "u": "https://vimeo.com/1073283774",
+     "isreel": false
+    },
     "best": [
      {
       "em": "https://player.vimeo.com/video/1073283774",
@@ -7663,7 +7669,13 @@
     "kind": "Brand stories",
     "tag": "Brand, recruiting and patient-story videos for Cincinnati companies, nonprofits and the University of Cincinnati",
     "band": "Strong group",
-    "reel": null,
+    "reel": {
+     "em": "https://player.vimeo.com/video/927560210",
+     "th": "https://i.vimeocdn.com/video/1822505345-6be444b1430a9c73fcbaa376426bb5be07ad37cc4bc1366eaf2079e3307111a7-d_640",
+     "t": "Sodexo: Future Chefs Challenge",
+     "u": "https://vimeo.com/927560210",
+     "isreel": false
+    },
     "best": [
      {
       "em": "https://player.vimeo.com/video/927560210",
@@ -7714,7 +7726,13 @@
     "kind": "Animation + tech explainers",
     "tag": "Animated and live-action product videos for technology companies and university athletics",
     "band": "Strong group",
-    "reel": null,
+    "reel": {
+     "em": "https://www.youtube-nocookie.com/embed/PEqzuluzPhI",
+     "th": "https://i.ytimg.com/vi/PEqzuluzPhI/hqdefault.jpg",
+     "t": "Dell Technologies - Lou Forest - Linear",
+     "u": "https://www.youtube.com/watch?v=PEqzuluzPhI",
+     "isreel": false
+    },
     "best": [
      {
       "em": "https://www.youtube-nocookie.com/embed/PEqzuluzPhI",
@@ -7765,7 +7783,13 @@
     "kind": "Nonprofit + civic",
     "tag": "Story-driven videos for Northern Kentucky institutions, nonprofits and the regional airport",
     "band": "Strong group",
-    "reel": null,
+    "reel": {
+     "em": "https://player.vimeo.com/video/1050914243",
+     "th": "https://i.vimeocdn.com/video/1975618404-dfb57bfa2dd66cd29d1abf6302598c384b3c62885c90215313c81feca0793b65-d_640",
+     "t": "UC Online: BS in Medical Laboratory Science",
+     "u": "https://vimeo.com/1050914243",
+     "isreel": false
+    },
     "best": [
      {
       "em": "https://player.vimeo.com/video/1050914243",
@@ -7825,7 +7849,13 @@
     "kind": "Commercials + motion",
     "tag": "Live-action and motion-design spots for consumer brands and Cincinnati cultural institutions",
     "band": "Also qualified",
-    "reel": null,
+    "reel": {
+     "em": "https://player.vimeo.com/video/1086183245",
+     "th": "https://i.vimeocdn.com/video/2025634692-8c1902e7a1c344141ad023b678a3c242399f76625901d0ac8891b47237ec4285-d_640",
+     "t": "iRobot 705C",
+     "u": "https://vimeo.com/1086183245",
+     "isreel": false
+    },
     "best": [
      {
       "em": "https://player.vimeo.com/video/1086183245",
@@ -7885,7 +7915,13 @@
     "kind": "Commercials",
     "tag": "Agency-partnered commercials for national consumer brands and regional health and utility clients",
     "band": "Also qualified",
-    "reel": null,
+    "reel": {
+     "em": "https://player.vimeo.com/video/1047216365",
+     "th": "https://i.vimeocdn.com/video/1973742929-363ad69c27a3d3845d795cde0fea225f2970ca7ba297f7a93c445c2935e0214a-d_640",
+     "t": "UC Health Anthem",
+     "u": "https://vimeo.com/1047216365",
+     "isreel": false
+    },
     "best": [
      {
       "em": "https://player.vimeo.com/video/1047216365",
@@ -7945,7 +7981,13 @@
     "kind": "Branded series",
     "tag": "Documentary-style series and brand films for public agencies, park districts and outdoor brands",
     "band": "Also qualified",
-    "reel": null,
+    "reel": {
+     "em": "https://player.vimeo.com/video/1217095598",
+     "th": "https://i.vimeocdn.com/video/2188697839-483c1f61248a30ef18ce4babad7f14b9944ef9c6580efb6168aaa464a74a69a8-d_640",
+     "t": "LA DCR - Day in the Life Series / Nova Grow Labs",
+     "u": "https://vimeo.com/1217095598",
+     "isreel": false
+    },
     "best": [
      {
       "em": "https://player.vimeo.com/video/1217095598",
@@ -7996,7 +8038,13 @@
     "kind": "Narrative brand films",
     "tag": "Narrative-style recruitment and brand films for universities and Midwest manufacturers",
     "band": "Also qualified",
-    "reel": null,
+    "reel": {
+     "em": "https://player.vimeo.com/video/1010811471",
+     "th": "https://i.vimeocdn.com/video/1928870378-2f21ea502a9555889c4669d0170fb422160c09b722ffa7f435ba2c98a3d1cea8-d_640",
+     "t": "BGSU Thompson Working Families Scholarship",
+     "u": "https://vimeo.com/1010811471",
+     "isreel": false
+    },
     "best": [
      {
       "em": "https://player.vimeo.com/video/1010811471",
