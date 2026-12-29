@@ -1,5 +1,5 @@
 {
- "_checked": "December 20, 2026",
+ "_checked": "December 29, 2026",
  "digitalbrew.com": {
   "team": "https://www.digitalbrew.com/who-we-are/",
   "people": [
@@ -808,6 +808,98 @@
    },
    {
     "n": "Gracie Markus",
+    "t": "Producer"
+   }
+  ]
+ },
+ "oxenfree.film": {
+  "team": "https://www.oxenfree.film/about",
+  "people": [
+   {
+    "n": "Arthur Goodman",
+    "t": "CEO, Executive Producer"
+   }
+  ]
+ },
+ "solimanproductions.com": {
+  "team": "https://www.solimanproductions.com/our-team",
+  "people": [
+   {
+    "n": "Riesa Pascal",
+    "t": "Managing Producer"
+   },
+   {
+    "n": "Michelle Bondzie",
+    "t": "Associate Producer"
+   }
+  ]
+ },
+ "mosaicmediafilms.com": {
+  "team": "https://mosaicmediafilms.com/about-us/",
+  "people": [
+   {
+    "n": "Juliette",
+    "t": "Executive Producer"
+   }
+  ]
+ },
+ "bennettcreative.co": {
+  "team": "https://www.bennettcreative.co/about",
+  "people": [
+   {
+    "n": "Rachelle",
+    "t": "COO & Executive Producer"
+   },
+   {
+    "n": "Jaclyn",
+    "t": "Executive Producer & Director of Operations"
+   },
+   {
+    "n": "Julie",
+    "t": "Marketing Manager & Producer"
+   }
+  ]
+ },
+ "johnsonmediaco.com": {
+  "team": "https://johnsonmediaco.com/about/",
+  "people": [
+   {
+    "n": "Aman Johnson",
+    "t": "Producer / Creative Director"
+   },
+   {
+    "n": "Lee Rothenflue",
+    "t": "Editor / Producer"
+   }
+  ]
+ },
+ "3rdandlamar.com": {
+  "team": "https://3rdandlamar.com/our-team/",
+  "people": [
+   {
+    "n": "Tony Stolfa",
+    "t": "Co-Founder + Head of Production"
+   }
+  ]
+ },
+ "revelator.tv": {
+  "team": "https://revelator.tv/about-us/",
+  "people": [
+   {
+    "n": "Chris Ohlson",
+    "t": "Executive Producer / Partner"
+   },
+   {
+    "n": "Samantha Page",
+    "t": "Producer"
+   }
+  ]
+ },
+ "stllstudios.com": {
+  "team": "https://stllstudios.com/about",
+  "people": [
+   {
+    "n": "Sue",
     "t": "Producer"
    }
   ]

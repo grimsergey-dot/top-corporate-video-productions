@@ -457,7 +457,87 @@ def houston():
     b.append(path(f'M0,{G+40} C 300,{G+30} 640,{G+50} 960,{G+38} S 1320,{G+32} {W},{G+44} L{W},{H} L0,{H} Z',C['ink']))
     return wrap(''.join(b),(1080,76,42))
 
+def orlando():
+    import math as m
+    b=[]; G=286
+    b.append(generic(131,G,C['far'],50,150,28,62,x0=380,x1=1240))
+    b.append(generic(132,G,C['mid'],36,110,26,56,x0=380,x1=1240,win=C['win'],skip=((520,600),(660,740),(860,940))))
+    # tallest tower with a stepped, pointed crown
+    tx=560; b.append(rect(tx-30,G-226,60,226,C['front']))
+    for k,(w,h) in enumerate(((48,14),(34,14),(20,14))): b.append(rect(tx-w/2,G-226-14*(k+1),w,14,C['front']))
+    b.append(poly([(tx-10,G-268),(tx,G-298),(tx+10,G-268)],C['front'])); b.append(windows(tx-26,G-218,52,212,C['win'],cols=6,rows=24,op=.35,seed=133))
+    # tower with a curved, tiered top
+    ax=700; b.append(rect(ax-28,G-196,56,196,C['mid2'])); b.append(path(f'M{ax-28},{G-196} Q{ax},{G-236} {ax+28},{G-196} Z',C['mid2']))
+    b.append(windows(ax-24,G-188,48,182,C['win'],cols=5,rows=20,op=.35,seed=134))
+    # slab tower
+    sx=900; b.append(rect(sx-34,G-170,68,170,C['front'])); b.append(windows(sx-30,G-162,60,156,C['win'],cols=7,rows=18,op=.35,seed=135))
+    # observation wheel
+    wx,wy,R=1120,G-118,104
+    b.append(f'<circle cx="{wx}" cy="{wy}" r="{R}" fill="none" stroke="{C["deep"]}" stroke-width="5"/>')
+    b.append(f'<circle cx="{wx}" cy="{wy}" r="{R-16}" fill="none" stroke="{C["deep"]}" stroke-width="2" opacity=".6"/>')
+    for i in range(16):
+        a=2*m.pi*i/16; x,y=wx+R*m.cos(a),wy+R*m.sin(a)
+        b.append(path(f'M{wx},{wy} L{x:.1f},{y:.1f}',"none",f' stroke="{C["deep"]}" stroke-width="1.6" opacity=".7"'))
+        b.append(rect(x-6,y-5,12,10,C['front'])) 
+    b.append(f'<circle cx="{wx}" cy="{wy}" r="9" fill="{C["deep"]}"/>')
+    b.append(poly([(wx-8,wy),(wx-46,G),(wx-34,G),(wx,wy+12)],C['deep'])); b.append(poly([(wx+8,wy),(wx+46,G),(wx+34,G),(wx,wy+12)],C['deep']))
+    # palms
+    for i,x in enumerate(list(range(30,360,66))+list(range(1270,1430,62))):
+        h=60+(i*29)%38
+        b.append(path(f'M{x},{G} Q{x+6},{G-h/2} {x+2},{G-h}',"none",f' stroke="{C["ink"]}" stroke-width="4"'))
+        for a in range(6):
+            ang=m.pi*(1.05+a*0.18); b.append(path(f'M{x+2},{G-h} q{14*m.cos(ang):.1f},{-10+6*a%3:.1f} {30*m.cos(ang):.1f},{22*m.sin(ang)+8:.1f}',"none",f' stroke="{C["ink"]}" stroke-width="3"'))
+    # lake with the tiered fountain
+    b.append(rect(0,G,W,H-G,'#3F2A9A')); b.append(waves(G+20,C['mid2']))
+    fx=300; 
+    for k,(w,h) in enumerate(((120,10),(84,10),(52,10),(24,12))): b.append(rect(fx-w/2,G+26-h*(k+1),w,h,C['pink'] if k%2 else C['win'],' opacity=".9"'))
+    b.append(path(f'M{fx},{G-18} Q{fx-30},{G-60} {fx-58},{G+6} M{fx},{G-18} Q{fx+30},{G-60} {fx+58},{G+6} M{fx},{G-18} L{fx},{G-66}',"none",f' stroke="{C["win"]}" stroke-width="3" opacity=".8"'))
+    # swan boats
+    for bx in (520,640):
+        b.append(path(f'M{bx-20},{G+50} L{bx+18},{G+50} Q{bx+20},{G+38} {bx+8},{G+40} Q{bx+12},{G+22} {bx+4},{G+20} Q{bx},{G+30} {bx+2},{G+40} L{bx-20},{G+40} Z',C['win']))
+    b.append(path(f'M0,{H-14} C 280,{H-28} 560,{H-8} 860,{H-20} S 1240,{H-26} {W},{H-10} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1300,84,40))
+
+def austin():
+    import math as m
+    b=[]; G=280
+    b.append(generic(141,G,C['far'],60,170,28,62,x0=360,x1=1300))
+    b.append(generic(142,G,C['mid'],40,130,26,56,x0=360,x1=1300,win=C['win'],skip=((520,600),(700,780),(900,990),(1080,1160))))
+    # capitol dome
+    cx=250; b.append(rect(cx-150,G-60,300,60,C['mid2'])); b.append(windows(cx-142,G-52,284,44,C['win'],cols=22,rows=3,op=.4,seed=143))
+    b.append(rect(cx-60,G-96,120,36,C['mid2'])); b.append(''.join(rect(cx-54+i*13,G-92,5,30,C['win'],' opacity=".45"') for i in range(9)))
+    b.append(rect(cx-46,G-112,92,16,C['mid2'])); b.append(path(f'M{cx-46},{G-112} Q{cx-46},{G-176} {cx},{G-180} Q{cx+46},{G-176} {cx+46},{G-112} Z',C['mid2']))
+    b.append(rect(cx-9,G-200,18,22,C['mid2'])); b.append(path(f'M{cx-9},{G-200} Q{cx},{G-212} {cx+9},{G-200} Z',C['mid2'])); b.append(rect(cx-1.5,G-226,3,16,C['deep']))
+    b.append(f'<circle cx="{cx}" cy="{G-228}" r="4" fill="{C["sun"]}"/>')
+    # stepped "owl" tower with a spire
+    ox=560; b.append(rect(ox-30,G-206,60,206,C['front']))
+    for k in range(4): b.append(poly([(ox-30+k*6,G-206-k*14),(ox-30+k*6,G-220-k*14),(ox+30-k*6,G-220-k*14),(ox+30-k*6,G-206-k*14)],C['front']))
+    b.append(poly([(ox-10,G-262),(ox,G-296),(ox+10,G-262)],C['front'])); b.append(rect(ox-1.2,G-316,2.4,22,C['deep']))
+    b.append(windows(ox-26,G-198,52,192,C['win'],cols=6,rows=22,op=.35,seed=144))
+    # stacked "Jenga" tower: offset blocks
+    jx=740; r=__import__('random').Random(145)
+    for k in range(11):
+        off=(-10,8,-4,12,-12,6,-6,10,-8,4,0)[k]; w=56+(k%3)*6
+        b.append(rect(jx-w/2+off,G-22*(k+1),w,21,C['mid2'] if k%2 else C['front']))
+        b.append(''.join(rect(jx-w/2+off+5+i*9,G-22*(k+1)+7,4,7,C['win'],' opacity=".4"') for i in range(int(w//9)-1)))
+    # clock tower (university)
+    ux=940; b.append(rect(ux-20,G-200,40,200,C['mid2'])); b.append(rect(ux-26,G-214,52,18,C['mid2'])); b.append(rect(ux-16,G-238,32,24,C['mid2']))
+    b.append(poly([(ux-16,G-238),(ux,G-256),(ux+16,G-238)],C['mid2'])); b.append(f'<circle cx="{ux}" cy="{G-226}" r="7" fill="{C["win"]}" opacity=".7"/>')
+    b.append(windows(ux-16,G-192,32,180,C['win'],cols=3,rows=20,op=.35,seed=146))
+    # slim tower
+    tx=1120; b.append(rect(tx-24,G-226,48,226,C['front'])); b.append(poly([(tx-24,G-226),(tx+24,G-246),(tx+24,G-226)],C['front'])); b.append(windows(tx-20,G-218,40,212,C['win'],cols=4,rows=24,op=.35,seed=147))
+    b.append(trees(148,G+4,C['mid2'],26,0,1440,10,20)); b.append(trees(149,G+4,C['pink'],6,0,1440,8,13))
+    # lake and arched bridge
+    b.append(rect(0,G,W,H-G,'#3F2A9A')); b.append(waves(G+26,C['mid2']))
+    b.append(rect(0,G+6,W,10,C['deep']))
+    for x in range(40,W,120): b.append(path(f'M{x},{G+16} Q{x+60},{G+44} {x+120},{G+16} L{x+120},{G+16} Z',"none",f' stroke="{C["deep"]}" stroke-width="7"'))
+    # bats over the bridge at dusk
+    for i,(x,y) in enumerate(((1180,150),(1214,132),(1250,160),(1290,140),(1236,108),(1320,124),(1160,120))):
+        s=.7+(i%3)*.15; b.append(path(f'M{x},{y} q{-8*s},{-6*s} {-16*s},{0} q{6*s},{-1*s} {8*s},{5*s} q{2*s},{-5*s} {8*s},{-5*s} q{6*s},{0} {8*s},{5*s} q{2*s},{-6*s} {8*s},{-5*s} q{-8*s},{-6*s} {-16*s},{0} Z',C['ink']))
+    b.append(path(f'M0,{H-12} C 300,{H-26} 620,{H-6} 900,{H-18} S 1260,{H-24} {W},{H-10} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1240,96,44))
+
 os.makedirs('../../assets/city',exist_ok=True)
-for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego),('las-vegas',lasvegas),('tampa',tampa),('cincinnati',cincinnati),('houston',houston)]:
+for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego),('las-vegas',lasvegas),('tampa',tampa),('cincinnati',cincinnati),('houston',houston),('orlando',orlando),('austin',austin)]:
     open(f'../../assets/city/{n}.svg','w').write(f())
 print('ok')

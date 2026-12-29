@@ -30,6 +30,8 @@ LOCS = [
     dict(key='las-vegas', slug='las-vegas', tab='Las Vegas', name='Las Vegas', short='Las Vegas', lat=36.1699, lon=-115.1398),
     dict(key='tampa', slug='tampa', tab='Tampa', name='Tampa', short='Tampa', lat=27.9506, lon=-82.4572),
     dict(key='cincinnati', slug='cincinnati', tab='Cincinnati', name='Cincinnati', short='Cincinnati', lat=39.1031, lon=-84.512),
+    dict(key='orlando', slug='orlando', tab='Orlando', name='Orlando', short='Orlando', lat=28.5384, lon=-81.3789),
+    dict(key='austin', slug='austin', tab='Austin', name='Austin', short='Austin', lat=30.2672, lon=-97.7431),
 ]
 SEO = json.load(open(os.path.join(HERE, 'seo.json'))) if os.path.exists(os.path.join(HERE, 'seo.json')) else {}
 
