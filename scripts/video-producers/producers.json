@@ -1,5 +1,5 @@
 {
- "_checked": "December 29, 2026",
+ "_checked": "December 30, 2026",
  "digitalbrew.com": {
   "team": "https://www.digitalbrew.com/who-we-are/",
   "people": [
@@ -901,6 +901,19 @@
    {
     "n": "Sue",
     "t": "Producer"
+   }
+  ]
+ },
+ "barkproductions.com": {
+  "team": "https://www.barkproductions.com/about",
+  "people": [
+   {
+    "n": "Brad Slaughter",
+    "t": "Co-founder, Producer"
+   },
+   {
+    "n": "Mark Schotte",
+    "t": "Co-founder, Producer"
    }
   ]
  }

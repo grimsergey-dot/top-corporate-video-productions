@@ -85,6 +85,16 @@ CITIES=[
       title='Best Corporate Video Production Companies in Austin (2026)',
       desc='Austin corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
       screened='about 590 companies screened, from more than 700 Google Maps listings in and around Travis County plus Clutch and search results'),
+ dict(key='Kansas City',slug='kansas-city',name='Kansas City',short='Kansas City',area='in the five core counties of the Kansas City metro: Jackson, Clay and Platte in Missouri, Wyandotte and Johnson in Kansas',snap='December 30, 2026',
+      h1='Best Corporate Video Production Companies in Kansas City',
+      title='Best Corporate Video Production Companies in Kansas City (2026)',
+      desc='Kansas City corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
+      screened='about 385 companies screened, from about 675 Google Maps results across Jackson, Clay, Platte, Wyandotte and Johnson Counties'),
+ dict(key='Jacksonville',slug='jacksonville',name='Jacksonville',short='Jacksonville',area='in Duval County, Florida (Jacksonville and the Beaches)',snap='December 30, 2026',
+      h1='Best Corporate Video Production Companies in Jacksonville',
+      title='Best Corporate Video Production Companies in Jacksonville (2026)',
+      desc='Jacksonville corporate video production companies ranked on clients, local work, activity, reviews and team. Every studio verified: real office, 11+ client videos in 3 years.',
+      screened='about 305 companies screened, from about 545 Google Maps results across Duval County'),
 ]
 def shell():
     h=open(os.path.join(ROOT,'government-video-production-companies/index.html')).read()
@@ -169,7 +179,7 @@ PLAY='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#
 def build_city(c,allc):
     S=SA.apply_overrides(dict(SA.load(SA.CITIES[c['key']]))); S={k:v for k,v in S.items() if k not in SA.EXCLUDE and v['works3y']>=11 and not v.get('gate')}
     P={k:SA.parts(d) for k,d in S.items()}; R=SA.mc(S); B=SA.bands(S,R)
-    rows=sorted(S,key=lambda k:-SA.total(P[k]))
+    rows=sorted(S,key=lambda k:(-round(SA.total(P[k]),1),sum(R[k])/len(R[k])))  # tie-break as score_all.py
     stage=0; band={}
     for k in rows:
         b=B[k]
@@ -293,7 +303,7 @@ def main():
     hub=(f'<section class="crh" style="padding-bottom:40px"><div class="chip eyebrow">City rankings · 2026</div><h1 class="disp">Best Corporate Video Production Companies by City</h1>'
          f'<p class="intro">Local rankings of corporate video production companies, built on the same rules in every city: a verified office, commissioned work for organizations, a team, and 11+ finished client videos in the last three years.</p></section>'
          f'<div class="crcities">{tiles}</div><section class="crsec"><div class="crnote"><a href="/city-rankings/methodology/">How we rank cities →</a></div></section>')
-    open(os.path.join(ROOT,'city-rankings','index.html'),'w').write(page('Best Corporate Video Production Companies by City (2026)','Local rankings of corporate video production companies in 14 US cities, from New York and Chicago to Orlando and Austin, built on the same verified rules.',SITE+'/city-rankings/','<a href="/">Ranking</a> / City rankings',hub))
+    open(os.path.join(ROOT,'city-rankings','index.html'),'w').write(page('Best Corporate Video Production Companies by City (2026)','Local rankings of corporate video production companies in 16 US cities, from New York and Chicago to Kansas City and Jacksonville, built on the same verified rules.',SITE+'/city-rankings/','<a href="/">Ranking</a> / City rankings',hub))
     md=open(RS+'/methodology_en.md').read()
     body='<section class="crh" style="padding-bottom:40px"><div class="chip eyebrow">City rankings</div><h1 class="disp">How We Rank Corporate Video Production Companies by City</h1></section><div class="prose" style="max-width:860px;font-size:17px;line-height:1.7">'+md2html(md)+'</div>'
     os.makedirs(os.path.join(ROOT,'city-rankings','methodology'),exist_ok=True)

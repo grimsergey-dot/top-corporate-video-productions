@@ -9185,5 +9185,354 @@
     ]
    }
   ]
+ },
+ "kansas-city": {
+  "name": "Kansas City",
+  "n": 4,
+  "top20": [
+   {
+    "d": "digitalbrew.com",
+    "n": "Digital Brew",
+    "r": 1
+   },
+   {
+    "d": "levitatemedia.com",
+    "n": "Levitate Media",
+    "r": 2
+   },
+   {
+    "d": "lavamedia.us",
+    "n": "Lava Media",
+    "r": 3
+   },
+   {
+    "d": "gisteo.com",
+    "n": "Gisteo",
+    "r": 4
+   },
+   {
+    "d": "dreamitreel.com",
+    "n": "DreamItReel",
+    "r": 5
+   },
+   {
+    "d": "bottlerocketmedia.net",
+    "n": "Bottle Rocket Media",
+    "r": 6
+   },
+   {
+    "d": "indigoprod.com",
+    "n": "Indigo Productions",
+    "r": 7
+   },
+   {
+    "d": "openlightfilms.com",
+    "n": "Open Light Films",
+    "r": 8
+   },
+   {
+    "d": "chroniclecinema.com",
+    "n": "Chronicle Cinema",
+    "r": 9
+   },
+   {
+    "d": "brandefy.com",
+    "n": "Brandefy",
+    "r": 10
+   },
+   {
+    "d": "storyfarm.com",
+    "n": "Storyfarm",
+    "r": 11
+   },
+   {
+    "d": "thesparkhouse.com",
+    "n": "Sparkhouse",
+    "r": 12
+   },
+   {
+    "d": "tigerhousefilms.com",
+    "n": "Tiger House Films",
+    "r": 13
+   },
+   {
+    "d": "sandwich.co",
+    "n": "Sandwich",
+    "r": 14
+   },
+   {
+    "d": "alchemycreative.tv",
+    "n": "ALCHEMYcreative",
+    "r": 15
+   },
+   {
+    "d": "greyskyfilms.com",
+    "n": "Grey Sky Films",
+    "r": 16
+   },
+   {
+    "d": "thejvstudio.com",
+    "n": "JV Studios",
+    "r": 17
+   },
+   {
+    "d": "cuttocreate.com",
+    "n": "Cut to Create",
+    "r": 18
+   },
+   {
+    "d": "atlanticpictures.com",
+    "n": "Atlantic Pictures",
+    "r": 19
+   },
+   {
+    "d": "snowypeakfilms.com",
+    "n": "Snowy Peak Films",
+    "r": 20
+   }
+  ],
+  "lavaRank": 3,
+  "st": [
+   {
+    "n": "Stellar Image Studios",
+    "u": "https://stellarimagestudios.org/",
+    "d": "stellarimagestudios.org",
+    "r": 1,
+    "s": "68.2",
+    "e": true,
+    "city": "Brookside",
+    "kind": "Corporate + nonprofit video",
+    "tag": "Brand, recruiting and mission videos for companies, nonprofits and public agencies",
+    "band": "Leader",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/929979978",
+      "th": "https://i.vimeocdn.com/video/1977331623-2632266372442c6ef3845c129aa61aa36d26100eb22afcab0a1f6874a012d182-d_640",
+      "t": "Tour of Advent Health's Birth Center",
+      "u": "https://vimeo.com/929979978",
+      "pl": "vimeo",
+      "c": "AdventHealth",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1012497586",
+      "th": "https://i.vimeocdn.com/video/1977320371-a7c25ae4047c7c500b7f9059a19114b0bed3db657b476950e27e3f89a60f475f-d_640",
+      "t": "USGBC - 20th Anniversary",
+      "u": "https://vimeo.com/1012497586",
+      "pl": "vimeo",
+      "c": "U.S. Green Building Council",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/968265187",
+      "th": "https://i.vimeocdn.com/video/1977322178-294ef551c646b87fe752ab03450dc8ece5706b7274c0c949798b6cc998fabe54-d_640",
+      "t": "Heart to Heart - Off Site Promo",
+      "u": "https://vimeo.com/968265187",
+      "pl": "vimeo",
+      "c": "Heart to Heart International",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1091259856",
+      "th": "https://i.vimeocdn.com/video/2024046266-576590354fd78aad56d41c4411d093e41ccd301ed9da343eafe2e8e84f56893c-d_640",
+      "t": "JE Dunn KUCC Groundbreaking",
+      "u": "https://vimeo.com/1091259856",
+      "pl": "vimeo",
+      "c": "JE Dunn Construction",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1194795773",
+      "th": "https://i.vimeocdn.com/video/2160534821-3809b581dfc8f67d932534a7a0e3135738568ae98baf6f017b19c31e3eb42800-d_640",
+      "t": "CityofKC VeteransCourt",
+      "u": "https://vimeo.com/1194795773",
+      "pl": "vimeo",
+      "c": "City of Kansas City, MO (Veterans Treatment Court)",
+      "y": 2026
+     }
+    ]
+   },
+   {
+    "n": "Two Seam Films",
+    "u": "https://twoseam.com/",
+    "d": "twoseam.com",
+    "r": 2,
+    "s": "61.2",
+    "e": false,
+    "city": "West Bottoms",
+    "kind": "Commercials",
+    "tag": "Director-led commercials for national food, beverage and footwear brands",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1187777392",
+      "th": "https://i.vimeocdn.com/video/2151869711-3802062d9b1444ccd172f1ab4e6375cb95965567d99677d7df511089374beda8-d_640",
+      "t": "Starbucks - Post Up With Us - Directed by Michael Martin",
+      "u": "https://vimeo.com/1187777392",
+      "pl": "vimeo",
+      "c": "Starbucks",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1029821917",
+      "th": "https://i.vimeocdn.com/video/1950234427-b3c21d12aaee1ef6ec374e73313c1bb3c91220b307d139fcbf64fffb6e2e42c2-d_640",
+      "t": "Domino's - Bacon Bandit - Directed by Michael Martin",
+      "u": "https://vimeo.com/1029821917",
+      "pl": "vimeo",
+      "c": "Domino's",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/954435418",
+      "th": "https://i.vimeocdn.com/video/1865285113-e2bccffc17b2bd2e40c315c3b237e273ec1bd78b2952d30f65f2ed323c6d36b6-d_640",
+      "t": "Crocs - Matty Matheson - Croc Sauce",
+      "u": "https://vimeo.com/954435418",
+      "pl": "vimeo",
+      "c": "Crocs",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1009875202",
+      "th": "https://i.vimeocdn.com/video/1927137194-ee6240433c62c0f2f38529281f4a20c23b1906793b755c9deebd66399d5a3dba-d_640",
+      "t": "Butterball - Duet - Directed by Michael Martin",
+      "u": "https://vimeo.com/1009875202",
+      "pl": "vimeo",
+      "c": "Butterball",
+      "y": 2024
+     },
+     {
+      "em": "https://player.vimeo.com/video/1098239936",
+      "th": "https://i.vimeocdn.com/video/2032789597-3f97bb97569ca0e81ed3a9b0fc38581dd50f1d02a15367caf9e1151143264c6f-d_640",
+      "t": "Boulevard - Creed of the Crop",
+      "u": "https://vimeo.com/1098239936",
+      "pl": "vimeo",
+      "c": "Boulevard Brewing Co.",
+      "y": 2025
+     }
+    ]
+   },
+   {
+    "n": "Bark Productions",
+    "u": "https://www.barkproductions.com/",
+    "d": "barkproductions.com",
+    "r": 3,
+    "s": "61.2",
+    "e": true,
+    "city": "Crossroads",
+    "kind": "Commercials + post",
+    "tag": "Broadcast commercials made with agencies, with its own post house 19 Below",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://player.vimeo.com/video/1247995442",
+      "th": "https://i.vimeocdn.com/video/2227928704-64cdf0e6e2c3054f6141f19c86074caeaaa0d7d0ae13f9609edad4e9effd04ad-d_640",
+      "t": "Children's Mercy Hospital / Built For Kids",
+      "u": "https://vimeo.com/1247995442",
+      "pl": "vimeo",
+      "c": "Children's Mercy Kansas City",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1094812205",
+      "th": "https://i.vimeocdn.com/video/2028470686-15f77631e5d9356a8c99500dc3557234c4ea37ad438721ddb130e2749f30945e-d_640",
+      "t": "Kansas City Chiefs / Chiefs Cab",
+      "u": "https://vimeo.com/1094812205",
+      "pl": "vimeo",
+      "c": "Kansas City Chiefs",
+      "y": 2025
+     },
+     {
+      "em": "https://player.vimeo.com/video/1194782512",
+      "th": "https://i.vimeocdn.com/video/2180878774-a76e64cce8f6adb5516f070d581042294482afec26e5a1371e6102b6d36dd9d3-d_640",
+      "t": "H&R Block: Tax Pro Anthem",
+      "u": "https://vimeo.com/1194782512",
+      "pl": "vimeo",
+      "c": "H&R Block",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/1245567407",
+      "th": "https://i.vimeocdn.com/video/2224729345-2538c814f18b677626e6e826d2fb07eefb555da6259f25b77edc93cdd30e2d23-d_640",
+      "t": "Arctic Cat",
+      "u": "https://vimeo.com/1245567407",
+      "pl": "vimeo",
+      "c": "Arctic Cat (Textron)",
+      "y": 2026
+     },
+     {
+      "em": "https://player.vimeo.com/video/983353233",
+      "th": "https://i.vimeocdn.com/video/1984962228-9bb2a298e4c9bf1c314de7b74b00909f7039e20ba4898021a832213272855338-d_640",
+      "t": "Paycom: Gymnastics",
+      "u": "https://vimeo.com/983353233",
+      "pl": "vimeo",
+      "c": "Paycom",
+      "y": 2024
+     }
+    ]
+   },
+   {
+    "n": "Focus + Films",
+    "u": "https://focusplusfilms.com/",
+    "d": "focusplusfilms.com",
+    "r": 4,
+    "s": "48.9",
+    "e": true,
+    "city": "Blue Springs",
+    "kind": "Small-business + nonprofit video",
+    "tag": "Short profiles and promos for local businesses, chambers and nonprofits",
+    "band": "Also qualified",
+    "reel": null,
+    "best": [
+     {
+      "em": "https://www.youtube.com/embed/7COU2raDmIM",
+      "th": "https://i.ytimg.com/vi/7COU2raDmIM/hqdefault.jpg",
+      "t": "The Humane Society Of Greater Kansas City",
+      "u": "https://www.youtube.com/watch?v=7COU2raDmIM",
+      "pl": "youtube",
+      "c": "Humane Society of Greater Kansas City",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube.com/embed/7vtU0NB6hTc",
+      "th": "https://i.ytimg.com/vi/7vtU0NB6hTc/hqdefault.jpg",
+      "t": "Meet Jill Hathaway, Regional Director with the @missourisbdcatumkc - ACE Award Nominee",
+      "u": "https://www.youtube.com/watch?v=7vtU0NB6hTc",
+      "pl": "youtube",
+      "c": "Missouri SBDC at UMKC (ACE Awards)",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube.com/embed/pV1u0fgmN5Q",
+      "th": "https://i.ytimg.com/vi/pV1u0fgmN5Q/hqdefault.jpg",
+      "t": "Ward Development Promotional",
+      "u": "https://www.youtube.com/watch?v=pV1u0fgmN5Q",
+      "pl": "youtube",
+      "c": "Ward Development",
+      "y": 2026
+     },
+     {
+      "em": "https://www.youtube.com/embed/6MEy8hvh59I",
+      "th": "https://i.ytimg.com/vi/6MEy8hvh59I/hqdefault.jpg",
+      "t": "One Light Culinary Experience / Kansas City, MO",
+      "u": "https://www.youtube.com/watch?v=6MEy8hvh59I",
+      "pl": "youtube",
+      "c": "One Light Culinary Experience",
+      "y": 2025
+     },
+     {
+      "em": "https://www.youtube.com/embed/H273yFw4nAI",
+      "th": "https://i.ytimg.com/vi/H273yFw4nAI/hqdefault.jpg",
+      "t": "Blue Springs Chamber of Commerce / 2024 Non-for-Profit Nominees",
+      "u": "https://www.youtube.com/watch?v=H273yFw4nAI",
+      "pl": "youtube",
+      "c": "Blue Springs Chamber of Commerce",
+      "y": 2024
+     }
+    ]
+   }
+  ]
  }
 }

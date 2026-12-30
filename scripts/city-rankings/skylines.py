@@ -537,7 +537,67 @@ def austin():
     b.append(path(f'M0,{H-12} C 300,{H-26} 620,{H-6} 900,{H-18} S 1260,{H-24} {W},{H-10} L{W},{H} L0,{H} Z',C['ink']))
     return wrap(''.join(b),(1240,96,44))
 
+def kansascity():
+    import math as m
+    b=[]; G=290
+    b.append(generic(151,G,C['far'],60,170,28,62,x0=380,x1=1380))
+    b.append(generic(152,G,C['mid'],40,130,26,56,x0=380,x1=1380,win=C['win'],skip=((600,700),(880,980),(1120,1220))))
+    # memorial tower on a hill with a flame on top
+    tx=210; b.append(path(f'M0,{G} Q{tx},{G-70} 420,{G} Z',C['mid2']))
+    b.append(rect(tx-22,G-262,44,228,C["front"])); b.append(rect(tx-30,G-270,60,12,C['front']))
+    b.append(path(f'M{tx-10},{G-270} Q{tx},{G-300} {tx+10},{G-270} Z',C['sun'])); b.append(path(f'M{tx-5},{G-276} Q{tx},{G-292} {tx+5},{G-276} Z',C['pink']))
+    # arched station hall
+    sx=650; b.append(rect(sx-120,G-80,240,80,C['mid2']))
+    for k in range(3): b.append(path(f'M{sx-90+k*60},{G} L{sx-90+k*60},{G-40} Q{sx-60+k*60},{G-78} {sx-30+k*60},{G-40} L{sx-30+k*60},{G} Z',C['win'],' opacity=".45"'))
+    b.append(rect(sx-130,G-92,260,12,C['mid2']))
+    # convention hall pylons with sculptures on top
+    for px in (860,940,1020,1100):
+        b.append(rect(px-6,G-210,12,210,C['front'])); b.append(f'<circle cx="{px}" cy="{G-222}" r="14" fill="{C["front"]}"/>'); b.append(rect(px-18,G-226,36,6,C['front']))
+    b.append(rect(840,G-90,280,34,C['mid2']))
+    # tall tower with a crown
+    cx=1240; b.append(rect(cx-30,G-240,60,240,C['front'])); b.append(poly([(cx-30,G-240),(cx,G-276),(cx+30,G-240)],C['front']))
+    for k in range(4): b.append(rect(cx-24+k*14,G-262+abs(1.5-k)*8,4,20,C['win'],' opacity=".5"'))
+    b.append(windows(cx-26,G-232,52,226,C['win'],cols=6,rows=26,op=.35,seed=153))
+    b.append(trees(154,G+4,C['mid2'],26,0,1440,10,20)); b.append(trees(155,G+4,C['pink'],6,0,1440,8,13))
+    # fountain plaza
+    b.append(rect(0,G,W,H-G,'#3F2A9A')); b.append(waves(G+24,C['mid2']))
+    for fx in (420,760,1180):
+        b.append(path(f'M{fx},{G+30} Q{fx-24},{G-20} {fx-44},{G+28} M{fx},{G+30} Q{fx+24},{G-20} {fx+44},{G+28} M{fx},{G+30} L{fx},{G-26}',"none",f' stroke="{C["win"]}" stroke-width="3" opacity=".8"'))
+    b.append(path(f'M0,{H-12} C 300,{H-26} 620,{H-6} 900,{H-18} S 1260,{H-24} {W},{H-10} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1300,90,42))
+
+def jacksonville():
+    import math as m
+    b=[]; G=270
+    b.append(generic(161,G,C['far'],60,170,28,62,x0=300,x1=1200))
+    b.append(generic(162,G,C['mid'],40,140,26,56,x0=300,x1=1200,win=C['win'],skip=((520,600),(760,860))))
+    # tall bank tower with a stepped crown
+    bx=640; b.append(rect(bx-32,G-250,64,250,C['front']))
+    for k in range(3): b.append(rect(bx-26+k*8,G-266-k*14,52-k*16,16,C['front']))
+    b.append(rect(bx-1.5,G-322,3,18,C['deep'])); b.append(windows(bx-28,G-242,56,236,C['win'],cols=6,rows=27,op=.35,seed=163))
+    # slab tower and round-top tower
+    sx=820; b.append(rect(sx-28,G-200,56,200,C['mid2'])); b.append(windows(sx-24,G-192,48,186,C['win'],cols=5,rows=21,op=.35,seed=164))
+    rx=440; b.append(rect(rx-24,G-180,48,180,C['mid2'])); b.append(path(f'M{rx-24},{G-180} Q{rx},{G-214} {rx+24},{G-180} Z',C['mid2']))
+    b.append(windows(rx-20,G-172,40,166,C['win'],cols=4,rows=19,op=.35,seed=165))
+    # river
+    b.append(rect(0,G,W,H-G,'#3F2A9A')); b.append(waves(G+30,C['mid2']))
+    # blue lift bridge: two towers and a lifted span
+    for tx in (1000,1220):
+        b.append(rect(tx-14,G-150,28,190,C['deep'])); b.append(rect(tx-20,G-158,40,12,C['deep']))
+        b.append(''.join(path(f'M{tx-14},{G-140+i*30} L{tx+14},{G-112+i*30} M{tx+14},{G-140+i*30} L{tx-14},{G-112+i*30}',"none",f' stroke="{C["win"]}" stroke-width="1.6" opacity=".5"') for i in range(5)))
+    b.append(rect(1014,G-110,192,14,C['deep']))
+    b.append(rect(860,G+8,140,10,C['deep'])); b.append(rect(1234,G+8,206,10,C['deep']))
+    for x in range(870,1000,26): b.append(rect(x,G+18,6,24,C['deep']))
+    # palms on the near bank
+    for i,x in enumerate(list(range(30,300,62))):
+        h=58+(i*31)%36
+        b.append(path(f'M{x},{G} Q{x+6},{G-h/2} {x+2},{G-h}',"none",f' stroke="{C["ink"]}" stroke-width="4"'))
+        for a in range(6):
+            ang=m.pi*(1.05+a*0.18); b.append(path(f'M{x+2},{G-h} q{14*m.cos(ang):.1f},{-10+6*a%3:.1f} {30*m.cos(ang):.1f},{22*m.sin(ang)+8:.1f}',"none",f' stroke="{C["ink"]}" stroke-width="3"'))
+    b.append(path(f'M0,{H-14} C 280,{H-28} 560,{H-8} 860,{H-20} S 1240,{H-26} {W},{H-10} L{W},{H} L0,{H} Z',C['ink']))
+    return wrap(''.join(b),(1320,80,40))
+
 os.makedirs('../../assets/city',exist_ok=True)
-for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego),('las-vegas',lasvegas),('tampa',tampa),('cincinnati',cincinnati),('houston',houston),('orlando',orlando),('austin',austin)]:
+for n,f in [('washington-dc',dc),('chicago',chicago),('new-york',nyc),('san-francisco',sf),('boston',boston),('atlanta',atlanta),('dallas',dallas),('san-diego',sandiego),('las-vegas',lasvegas),('tampa',tampa),('cincinnati',cincinnati),('houston',houston),('orlando',orlando),('austin',austin),('kansas-city',kansascity),('jacksonville',jacksonville)]:
     open(f'../../assets/city/{n}.svg','w').write(f())
 print('ok')

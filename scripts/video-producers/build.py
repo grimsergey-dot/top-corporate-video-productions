@@ -32,6 +32,7 @@ LOCS = [
     dict(key='cincinnati', slug='cincinnati', tab='Cincinnati', name='Cincinnati', short='Cincinnati', lat=39.1031, lon=-84.512),
     dict(key='orlando', slug='orlando', tab='Orlando', name='Orlando', short='Orlando', lat=28.5384, lon=-81.3789),
     dict(key='austin', slug='austin', tab='Austin', name='Austin', short='Austin', lat=30.2672, lon=-97.7431),
+    dict(key='kansas-city', slug='kansas-city', tab='Kansas City', name='Kansas City', short='Kansas City', lat=39.0997, lon=-94.5786),
 ]
 SEO = json.load(open(os.path.join(HERE, 'seo.json'))) if os.path.exists(os.path.join(HERE, 'seo.json')) else {}
 
