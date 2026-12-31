@@ -9,7 +9,7 @@ FACTS=['<b>38 of 829</b> YouTube videos give <b>98%</b> of views','<b>32 of 33</
 BYLINE='Lava Media research · Data: Dec 3, 2025 – Dec 3, 2026 · Updated Dec 31, 2026'
 PUBLISHED='2026-12-31'; MODIFIED='2026-12-31'; UPDATED_LABEL='Dec 31, 2026'
 TOP=['examples','lessons']; TOP_AFTER=None
-NOINDEX=True
+NOINDEX=False
 PERIOD='Data: Dec 3, 2025 – Dec 3, 2026'
 SERIES='B2B video research · 10 of 10'
 PR_LABELS=('promoted','organic by our rule')
@@ -79,4 +79,4 @@ def WSEL(C):
      'live':lambda:['7P7j5C8F3Cg','9HeHSbVE5o4','ow7i3Kr2lBs'],
      'website':lambda:['q3h3R45soc8','ow7i3Kr2lBs','37Yz8XbTBBQ','hrQ8-vDevIQ'],
      'messages':lambda:['IkxtSjeJVUc','GtZdeTNbYSA','qeUJMwAGMbU','NYxoTn8e83w']}
-COMMERCIALS=None
+COMMERCIALS=('/commercials/deloitte/','All Deloitte commercials','The McLaren and Olympics films, the unlisted public-sector spots and the YouTube ads are on a separate page:')

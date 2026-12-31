@@ -22,7 +22,8 @@ SERIES = [
     ('comcast-business', 'Comcast Business', 'comcast-business-video-marketing-strategy', 'Business connectivity', True,
      'A year of Comcast Business video: 15 YouTube videos, 22 Reels, LinkedIn, TV commercials with Liev Schreiber and unlisted YouTube ads. THE PLAYERS golf and what B2B marketers can copy.'),
     ('grainger', 'Grainger', 'grainger-video-marketing-strategy', 'Industrial supply', False, ''),
-    ('deloitte', 'Deloitte', 'deloitte-video-marketing-strategy', 'Professional services', False, ''),
+    ('deloitte', 'Deloitte', 'deloitte-video-marketing-strategy', 'Professional services', True,
+     'A year of Deloitte video: 829 YouTube videos, 11 unlisted YouTube ads, 54 Reels and LinkedIn. The paid Marketing Beyond podcast, McLaren and the Olympics, and what B2B marketers can copy.'),
 ]
 
 HUB = '/research/'
